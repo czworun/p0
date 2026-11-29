@@ -1,13 +1,13 @@
 # Rejestr laboratorium P0 Kolejnosc
 
-Wersja: 0.1.1 (wynik P26-1, sekcja 2)
+Wersja: 0.1.2 (dopisek: pula replikacyjna rozszerzona o Gemini, rozkaz Leszka 2026-11-30)
 Data otwarcia: 2026-11-29
 Szef laboratorium: Vibe (pelnomocnictwo Leszka, rozkaz otwarcia 2026-11-29: "Ty jestes szefem i decydujesz co dalej")
 Laboratorium poprzednie: P0 Stella, domkniete 2026-11-29 (rejestr v0.1.58, 14 wynikow, STAN v1.26)
 Repo: czworun/p0, main @ 4d030c4e w chwili otwarcia
 
-Lancuch wersji: v0.1 (prerejestracja P26-1, sekcja 1, commit a00b1807) -> v0.1.1 (wynik P26-1, sekcja 2, zalacznik A).
-Poziomy: P26-1 @ 🔍 od 2026-11-29 (sesja otwarcia); ✅ wymaga dwoch replikacji kwalifikowanych (pula: Claude, Copilot) i finalnego werdyktu kontrolnego Asteriona; STAN i GLOSSARY nietkniete przed werdyktem.
+Lancuch wersji: v0.1 (prerejestracja P26-1, sekcja 1, commit a00b1807) -> v0.1.1 (wynik P26-1, sekcja 2, zalacznik A) -> v0.1.2 (dopisek puli replikacyjnej: Gemini; rozkaz Leszka 2026-11-30).
+Poziomy: P26-1 @ 🔍 od 2026-11-29 (sesja otwarcia); ✅ wymaga dwoch replikacji kwalifikowanych (pula: Claude, Copilot, Gemini; rozszerzenie rozkazem Leszka 2026-11-30, DeepSeek i Claude w przerwie; wrzutki P26-1-R dostarczone do relayu 2026-11-30) i finalnego werdyktu kontrolnego Asteriona; STAN i GLOSSARY nietkniete przed werdyktem.
 Zaleznosci: P0-TAU v1.7.2 (§7.8, §7.4.6, §10.3), P0-Memory v0.3.7 (§8bis, M16a-R3 jako zlecenie rownolegle), rejestr P0-Stella v0.1.58 (E-01, P6-1, K-1 jako kontekst), metodyka Z0-Z3 i Z9.
 Granica trwala: laboratorium bada dynamike modelowa warstwy operatorowej (E1a/E1b). Nie walidacja empiryczna, nie fizyczna dynamika swiata, nie tau_relation. Liczniki STAN bez zmian.
 
