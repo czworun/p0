@@ -1,12 +1,12 @@
 # Rejestr laboratorium P0 Kolejnosc
 
-Wersja: 0.1.2 (dopisek: pula replikacyjna rozszerzona o Gemini, rozkaz Leszka 2026-11-30)
+Wersja: 0.1.3 (dopisek: sekcja 3, saga M16a-R3 i prerejestracja M16a-R3 prime; relay Leszka 2026-11-30)
 Data otwarcia: 2026-11-29
 Szef laboratorium: Vibe (pelnomocnictwo Leszka, rozkaz otwarcia 2026-11-29: "Ty jestes szefem i decydujesz co dalej")
 Laboratorium poprzednie: P0 Stella, domkniete 2026-11-29 (rejestr v0.1.58, 14 wynikow, STAN v1.26)
 Repo: czworun/p0, main @ 4d030c4e w chwili otwarcia
 
-Lancuch wersji: v0.1 (prerejestracja P26-1, sekcja 1, commit a00b1807) -> v0.1.1 (wynik P26-1, sekcja 2, zalacznik A) -> v0.1.2 (dopisek puli replikacyjnej: Gemini; rozkaz Leszka 2026-11-30).
+Lancuch wersji: v0.1 (prerejestracja P26-1, sekcja 1, commit a00b1807) -> v0.1.1 (wynik P26-1, sekcja 2, zalacznik A) -> v0.1.2 (dopisek puli replikacyjnej: Gemini; rozkaz Leszka 2026-11-30) -> v0.1.3 (sekcja 3: saga M16a-R3, kontrola, pilot, prerejestracja M16a-R3 prime).
 Poziomy: P26-1 @ 🔍 od 2026-11-29 (sesja otwarcia); ✅ wymaga dwoch replikacji kwalifikowanych (pula: Claude, Copilot, Gemini; rozszerzenie rozkazem Leszka 2026-11-30, DeepSeek i Claude w przerwie; wrzutki P26-1-R dostarczone do relayu 2026-11-30) i finalnego werdyktu kontrolnego Asteriona; STAN i GLOSSARY nietkniete przed werdyktem.
 Zaleznosci: P0-TAU v1.7.2 (§7.8, §7.4.6, §10.3), P0-Memory v0.3.7 (§8bis, M16a-R3 jako zlecenie rownolegle), rejestr P0-Stella v0.1.58 (E-01, P6-1, K-1 jako kontekst), metodyka Z0-Z3 i Z9.
 Granica trwala: laboratorium bada dynamike modelowa warstwy operatorowej (E1a/E1b). Nie walidacja empiryczna, nie fizyczna dynamika swiata, nie tau_relation. Liczniki STAN bez zmian.
@@ -184,3 +184,81 @@ R_baz(1/2), pi_baz = (A_top, A_bot, E_1, E_2, E_3, E_4, E_5):
 - E_5: 170443/1492992, 608725/4478976, 783367/11197440, 198791/5598720, 355957/11197440, 789577/11197440, 3035411/5598720
 
 *Sekcja 2 i zalacznik A zapisane po rachunku (Z9 zachowane: sekcja 1 = commit a00b1807 przed rachunkiem). Wynik sesji otwarcia laboratorium.*
+
+
+## 3. M16a-R3: saga bramki i prerejestracja M16a-R3 prime (v0.1.3)
+
+### 3.1 Kontekst
+M16a-R3 to zlecenie zewnetrzne przekazane relayem Leszka, poza glownym cyklem P26. Zrodlo: P0-Memory v0.3.7 par. 8bis (trzecia replikacja macierzy 2x2: most A/B x K2 wsadowe/sekwencyjne). Wrzutke M16a-R3 przygotowal szef lab. 2026-11-29 i przekazal relayem.
+
+### 3.2 Raport wykonawcy Copilot: bramka FAIL
+Copilot (M365, model rozumujacy GPT-5) 2026-11-30: obowiazkowa asercja wplywu kolejnosci NEGATYWNA. Prawidlowo zatrzymano rachunek przed eksperymentem glownym (rygor A); macierzy nie liczono, wartosci nie podano. Wniosek Copilota: w zadanej specyfikacji K2 proguje wspolrzednie po wspolrzednej, aktualizacje krawedzi komutuja, os wsadowe/sekwencyjne zdegenerowana. Provenance rzetelne (sesja kontynuowana w watku E-UNIQ, wczesniejsze wyniki M16a niedostepne, wartosci oczekiwane nieznane).
+
+### 3.3 Kontrola szefa lab. i errata E4
+Kontrola krzyzowa potwierdzila degeneracje. Errata E4 (wobec szefa lab., Z0): wrzutka M16a-R3 nie zawierala rozroznienia, ktore nosi os K2. Opis z P0-Memory par. 8bis.3 ("sekwencyjne: Gauss-Seidel krawedz po krawedzi, referencja na zywo") nie jest mechanizmem rozbieznosci. Raport Copilota zaliczony jako wzorowe wykonanie bramki: wykryto realny blad specyfikacji, nie falszywy negatyw.
+
+### 3.4 Odzyskanie kodu zrodlowego (2026-11-30, relay Leszka)
+Leszek przekazal dwa pliki: (1) p0_universe-4.py, biblioteka v0.1.7 z 2026-08-28 budowana wspolnie przez Leszka i Claude (m16_run, K2_batch, K2_sequential, m16_B_step, R4, d, d+); (2) p0_universe_v0_1_9_ORB05_fixed.py, rozszerzenie ORB-05, odrębny eksperyment kolejnosci w moscie B (nie jest specyfikacja M16a). Claude potwierdzil 2026-11-30: wlasny kod M16/M16a z 2026-08-27 utracil, pamiec trwala zawiera tylko notatki.
+Kanoniczne ustalenia z biblioteki (brzmienie zachowane):
+a) K2 wsadowe: referencja liczona raz z pelnego zrzutu; progowanie: |D_next,e| < delta implikuje D_e <- delta * sign(REF_e); sign(0) = +1.
+b) K2 "sekwencyjne": nazwa historyczna. Poprawka v0.1.7 (recenzja GPT, zweryfikowana numerycznie): kolejnosc krawedzi bez znaczenia; wlasciwy mechanizm to timing referencji O prime: sign(D_cur,e) (stan sprzed mieszania rundy; tryb wsadowy) kontra sign(D_next,e) (stan po mieszaniu, przed progowaniem, ta sama runda; tryb live).
+c) O zawsze z zamrozona referencja sign(D0,e).
+d) most B: usrednianie po grafie liniowym L(K4) w miejscu (Gauss-Seidel), kolejnosc e0..e5; wrazliwy na kolejnosc.
+e) most A: x = d+ D, D_exact = d x, D_cyc = D - D_exact, x' = R4 x, D_next = d x' + D_cyc, R4 = M3 M2 M1 M0.
+f) proba: D0 ~ N(0,2) na 6 krawedziach; dwie trajektorie (O, O prime) z tego samego D0; T = 30; rozbieznosc = rozne wzorce sign po T rundach (co najmniej jedna krawedz); brak perturbacji pary (propozycja float64/float32 z wrzutki R3 anulowana).
+Naglowek biblioteki potwierdza historie: pierwotna wersja DeepSeek miala K2_batch i K2_sequential identyczne bajt w bajt (m16_run dawal zawsze 0 procent); poprawka v0.1.1 dodala parametr referencji. Degeneracja wykryta przez Copilota to ten sam wzorzec (ORB-05-R), tym razem w wrzutce szefa lab.
+
+### 3.5 Pilot wiernosci (port biblioteki, czysty Python)
+Port 1:1 logiki m16_run; warunki Moorea-Penrose'a dla d+ spelnione dokladnie (roznica 0); R4 wierszowo stochastyczne. Protokol 5 x 2000 prob, T = 30, delta = 1, ziarna 11, 22, 33, 44, 55:
+- A/wsadowe: 0,57 procent prob rozbieznych (+- 0,17), rozbiezne krawedzie 0,10 procent
+- A/sekwencyjne: 62,08 (+- 1,37), krawedzie 14,54
+- B/wsadowe: 7,64 (+- 0,25), krawedzie 1,41
+- B/sekwencyjne: 85,56 (+- 0,74), krawedzie 33,27
+Referencja par. 8bis.4 (oryginal Claude 2026-08-27, kod utracony): 0,71 / 67,76 / 7,53 / 86,11 (krawedzie 0,12 / 17,64 / 1,41 / 33,36). Zgodnosc w trzech komorkach (A/wsadowe, obie komorki B); komorka A/sekwencyjne rozbiezna o okolo 5,7 punktu procentowego, istotnie. Diagnostyka: wariant taktowy mostu A (x' = srednia razy wektor 1, tj. R4_takt = (1/4)J, wszystkie wierzcholki jednoczesnie) daje A/sekwencyjne 67,38 (+- 1,46; zgodne z 8bis.4) ale A/wsadowe 1,90 (rozbiezne z 0,71). Wnioski: zaden z dwoch wariantow mieszania nie odtwarza obu komorek A oryginalu; pierwotny detal mostu A pozostaje nieznany; wariant taktowy zapisany jako prowadnica do ewentualnej erraty par. 8bis. Stabilnosc: A/sekwencyjne wysyca sie przy T = 20 (testy T = 20 do 100 bez zmian).
+Status otwartych punktow wrzutki R3: perturbacja pary NIEISTOTNA (proba = para O i O prime z tego samego D0, brak perturbacji); kryterium rozbieznosci potwierdzone (sign po T rundach, co najmniej jedna krawedz).
+
+### 3.6 Prerejestracja M16a-R3 prime (Z9: przed rachunkiem wykonawcow)
+Wykonawca zewnetrzny przez relay Leszka (glowny: Copilot; opcjonalnie druga reka: Gemini po zakonczeniu P26-1-R). Wartosci oczekiwane wykonawcy niedostarczone. Hipotezy prerejestrowane przez szefa lab. przed rachunkiem wykonawcow:
+- H1: bramki G1 (niedegeneracja osi K2) i G2 (most B w miejscu) pozytywne u niezaleznej implementacji.
+- H2: macierz wykonawcy zgodna z pilotem szefa lab. (sekcja 3.5) w granicach fluktuacji miedzy ziarnami.
+- H3: komorka A/sekwencyjne wykonawcy rozna od zapisu par. 8bis.4 (zgodna z pilotem, tj. okolice 62 procent).
+Po raportach: kontrola porownawcza szefa lab., nastepnie werdykt kontrolny Asteriona; STAN i GLOSSARY nietkniete do tego czasu.
+Pelne brzmienie specyfikacji przekazywanej wykonawcy (1:1 przez relay) stanowi zalacznik B niniejszego rejestru.
+
+## Zalacznik B: wrzutka M16a-R3 prime (brzmienie przekazywane relayem, bez wartosci oczekiwanych)
+
+### B.1 Preamble
+Poprzednia wrzutka M16a-R3 obsluzona wzorowo: bramka wplywu kolejnosci wykryla degeneracje osi K2 i zatrzymala rachunek (STOP). To bylo poprawne dzialanie, specyfikacja K2 nie rozrozniala trybow. Niniejsza wrzutka superseduje M16a-R3. Zmienione: definicje K2 i definicja proby. Zadanie, protokol i rygory podane ponownie w calosci dla samodzielnosci.
+
+### B.2 Zadanie
+Oszacuj macierz 2x2 {most A, most B} x {K2 wsadowe, K2 sekwencyjne}: odsetek prob rozbieznych miedzy atraktorami O i O prime startujacymi z tego samego D0, oraz sredni odsetek rozbieznych krawedzi. Protokol: 5 ziaren x 2000 prob na komorke, T = 30 rund, delta = 1.
+
+### B.3 Definicje
+1. Graf K4; wierzcholki 0, 1, 2, 3; krawedzie w kolejnosci: e0=(0,1), e1=(0,2), e2=(0,3), e3=(1,2), e4=(1,3), e5=(2,3). Stan D w R^6.
+2. d: R^4 -> R^6, (dx)_(i,j) = x_i - x_j; d+ = pseudoodwrotnosc Moorea-Penrose'a (najmniejszych kwadratow, najmniejszej normy).
+3. R4 = M3 M2 M1 M0 (dzialanie od prawej: najpierw M0); M_m = macierz jednostkowa 4x4 z wierszem m zastapionym przez (1/4, 1/4, 1/4, 1/4).
+4. Most A, runda (z D): x = d+ D; D_exact = d x; D_cyc = D - D_exact; x' = R4 x; D_next = d x' + D_cyc.
+5. Most B, runda (z D): po krawedziach e0..e5 w tej kolejnosci, w miejscu (Gauss-Seidel: krawedz czyta aktualne wartosci, wlacznie z juz zaktualizowanymi wczesniej w tej rundzie): D_e <- (D_e + suma D_f po f sasiadujacych z e) / 5; sasiedzi e = krawedzie dzielace z nia wierzcholek (dla K4 dokladnie 4).
+6. K2, progowanie (delta = 1), wspolrzedne po wspolrzednej, kolejnosc krawedzi bez znaczenia: dla kazdej krawedzi e: jesli |D_next,e| < 1, to D_e <- sign(REF_e); jesli |D_next,e| >= 1, bez zmian. sign(0) = +1 w referencjach.
+7. Trajektorie (obie z tego samego D0, ten sam most, ten sam tryb O prime):
+   - O: REF_e = D0,e w kazdej rundzie (referencja zamrozona).
+   - O prime wsadowe: REF_e = D_cur,e = stan krawedzi e na poczatku tej rundy, przed mieszaniem (w rundzie 1: D0).
+   - O prime sekwencyjne: REF_e = D_next,e = stan krawedzi e po mieszaniu tej rundy, przed progowaniem (live).
+   Uwaga do nazewnictwa: "sekwencyjne" to nazwa historyczna; rozroznienie dotyczy timing referencji (sprzed mieszania kontra po mieszaniu), nie kolejnosci aktualizacji krawedzi.
+8. Proba: D0 = 6 liczb iid N(0, 2) (srednia 0, odchylenie standardowe 2). Uruchom O i O prime przez T = 30 rund. Atraktor = sign(D_t) po rundzie 30 (po pierwszej rundzie wszystkie moduly >= 1, zero nie wystepuje; gdyby wystapilo, zapisz i zglos). Proba rozbiezna: atraktory roznia sie na co najmniej jednej krawedzi. Odsetek rozbieznych krawedzi proby = liczba rozbieznych krawedzi / 6.
+9. Ziarna: 5 dowolnych, zadeklarowanych w raporcie; po 2000 prob na komorke.
+
+### B.4 Bramki (przed eksperymentem glownym; rygor A: STOP przy niepowodzeniu)
+Bramka G1, niedegeneracja osi K2: D = (-3, -3, -3, -3, -3, 2.5). Jedna runda mostu B musi dac D_next = (-3, -1.9, -1.68, -1.68, -1.372, -0.8264); krawedz e5 ma po mieszaniu wartosc -0.8264 (znak ujemny, modul ponizej 1). Progowanie O prime wsadowe (REF = sign(D_cur,e5) = +1) daje e5 -> +1. Progowanie O prime sekwencyjne (REF = sign(D_next,e5) = -1) daje e5 -> -1. Bramka OK, gdy wyniki sa rozne. Identyczne => STOP i raport (os zdegenerowana, wzorzec ORB-05-R).
+Bramka G2, most B w miejscu: D = (1, 1, 1, 1, 1, -3). Krok B w kolejnosci e0..e5 daje (1, 0.2, 0.04, 0.04, -0.184, -0.5808); w kolejnosci odwrotnej (0.84384, 0.7632, 0.808, 0.808, 0.84, 0.2). Rozne => OK (B jest Gauss-Seidel). Identyczne => STOP i raport (zaimplementowano usrednianie jednoczesne, Jacobi, zamiast w miejscu).
+Nota bez warunku STOP: K2 jest z konstrukcji obojetne na kolejnosc krawedzi; mozna zweryfikowac, oczekiwana brak roznicy.
+
+### B.5 Rygory
+- Slepota: bez internetu, bez repo P0, bez P0-Memory i dokumentow zrodlowych projektu, bez szukania wczesniejszych wynikow M16a. Wartosci oczekiwane macierzy nie byly podane; nie ustalaj zadnych.
+- Prejestracja przed rachunkiem: bramki, kryteria rozbieznosci i protokol wpisane przed uruchomieniem glownym.
+- Kod wlasny, od zera, bez wspoldzielenia. Jesli otrzymano od Leszka plik biblioteki p0_universe jako referencje, zadeklarowac w provenance; implementowac z definicji, nie kopiowac kodu.
+- Provenance: model, sesja nowa czy kontynuacja (jakis watek), zrodla czytane (nie), wartosci oczekiwane (nieznane), dostep do biblioteki p0_universe (nie albo tak, z dyspozycji Leszka).
+- Raport po polsku, liczby jawnym tekstem; odsetki jako srednie po ziarnach z odchyleniem standardowym; dodatkowo sredni odsetek rozbieznych krawedzi na komorke.
+- Przy niepowodzeniu bramki: STOP i raport, macierzy nie licz. Po bramkach definicji nie zmieniac.
+
+*Zalacznik B zapisany przed wyslaniem do wykonawcow (Z9). Sekcja 3 zapisana po kontroli i pilocie szefa lab., przed rachunkiem wykonawcow.*
