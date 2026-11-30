@@ -333,6 +333,14 @@ Dla porównania, wcześniej zgłoszone (wersja 0.3.2.1, bez jawnego trybu K₂):
 
 Status: 🔍 (wyniki numeryczne, w pełni odtwarzalne dla obu autorów po ujawnieniu czwartego parametru; interpretacja fizyczna pozostaje 💡).
 
+8bis.6. Nota o trzeciej replikacji — M16a-R3 prime (2026-11-30)
+
+Nota dopisana na podstawie werdyktu kontrolnego Asteriona (2026-11-30, relay L. Papiernika; rejestr laboratorium P0-Kolejność v0.1.9, §3.12, commit 39fc3f75):
+
+„M16a-R3 prime — macierz §8bis.4 potwierdzona w zakresie numerycznym. Ślepa implementacja Copilota, wykonana od zera z prerejestrowanej specyfikacji, odtworzyła cztery komórki i osiem pozycji raportowanych w §8bis.4 w granicach fluktuacji między ziarnami. Port biblioteki po erracie E5 jest zgodny z implementacją Copilota i wynikami §8bis.4; port stanowi kontrolę, nie niezależną replikację. E5 wykazała błąd wcześniejszego portu mostu A, przez co wcześniejszy pilot i oparta na nim kampania wariantów mostu A zostały unieważnione. Wynik potwierdza macierz numeryczną w zadanym protokole; nie rozstrzyga kanoniczności mostu ani interpretacji pamięci strukturalnej. Rozliczenie Geminiego pozostaje opcjonalne i nie blokuje zamknięcia M16a-R3 prime."
+
+Rozstrzygnięcia werdyktu: W1 zaliczenie replikacji (niezależnym wykonaniem Copilot; port po E5 jako kontrola, nie trzecia ręka); W2 kontrola szefa laboratorium rzetelna, przy utrzymaniu nieważności kampanii wariantów mostu A zależnej od błędnego portu; W3 rozliczenie Geminiego odroczone i nieblokujące; W4 nota niniejsza.
+
 ---
 
 8ter. Zasada separacji realizacji i struktury — 💡
