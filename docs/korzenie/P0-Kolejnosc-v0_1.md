@@ -1,12 +1,12 @@
 # Rejestr laboratorium P0 Kolejnosc
 
-Wersja: 0.1.6 (dopisek 3.9: kontrola kodu Copilota, ERRATA E5 portu szefa lab., zamkniecie luki A/sek; 2026-11-30)
+Wersja: 0.1.7 (dopisek 3.10: kontrola kodu wsadowego Geminego; kod wierny, raport nie z tego kodu; 2026-11-30)
 Data otwarcia: 2026-11-29
 Szef laboratorium: Vibe (pelnomocnictwo Leszka, rozkaz otwarcia 2026-11-29: "Ty jestes szefem i decydujesz co dalej")
 Laboratorium poprzednie: P0 Stella, domkniete 2026-11-29 (rejestr v0.1.58, 14 wynikow, STAN v1.26)
 Repo: czworun/p0, main @ 4d030c4e w chwili otwarcia
 
-Lancuch wersji: v0.1 (prerejestracja P26-1, sekcja 1, commit a00b1807) -> v0.1.1 (wynik P26-1, sekcja 2, zalacznik A) -> v0.1.2 (dopisek puli replikacyjnej: Gemini; rozkaz Leszka 2026-11-30) -> v0.1.3 (sekcja 3: saga M16a-R3, kontrola, pilot, prerejestracja M16a-R3 prime) -> v0.1.4 (dopisek 3.7: zeznanie Claude, falsyfikacja K2 sprzezonego i D_cyc zamrozonej, R3 prime bez zmian) -> v0.1.5 (dopisek 3.8: raporty Copilota i Geminego, kontrola czesciowa, kampania falsyfikacji wariantow mostu A) -> v0.1.6 (dopisek 3.9: kod Copilota, errata E5, luka A/sek zamknieta jako artefakt).
+Lancuch wersji: v0.1 (prerejestracja P26-1, sekcja 1, commit a00b1807) -> v0.1.1 (wynik P26-1, sekcja 2, zalacznik A) -> v0.1.2 (dopisek puli replikacyjnej: Gemini; rozkaz Leszka 2026-11-30) -> v0.1.3 (sekcja 3: saga M16a-R3, kontrola, pilot, prerejestracja M16a-R3 prime) -> v0.1.4 (dopisek 3.7: zeznanie Claude, falsyfikacja K2 sprzezonego i D_cyc zamrozonej, R3 prime bez zmian) -> v0.1.5 (dopisek 3.8: raporty Copilota i Geminego, kontrola czesciowa, kampania falsyfikacji wariantow mostu A) -> v0.1.6 (dopisek 3.9: kod Copilota, errata E5, luka A/sek zamknieta jako artefakt) -> v0.1.7 (dopisek 3.10: kod wsadowy Geminego, prosba o deklaracje Z0 i pomiar ponowny).
 Poziomy: P26-1 @ 🔍 od 2026-11-29 (sesja otwarcia); ✅ wymaga dwoch replikacji kwalifikowanych (pula: Claude, Copilot, Gemini; rozszerzenie rozkazem Leszka 2026-11-30, DeepSeek i Claude w przerwie; wrzutki P26-1-R dostarczone do relayu 2026-11-30) i finalnego werdyktu kontrolnego Asteriona; STAN i GLOSSARY nietkniete przed werdyktem.
 Zaleznosci: P0-TAU v1.7.2 (§7.8, §7.4.6, §10.3), P0-Memory v0.3.7 (§8bis, M16a-R3 jako zlecenie rownolegle), rejestr P0-Stella v0.1.58 (E-01, P6-1, K-1 jako kontekst), metodyka Z0-Z3 i Z9.
 Granica trwala: laboratorium bada dynamike modelowa warstwy operatorowej (E1a/E1b). Nie walidacja empiryczna, nie fizyczna dynamika swiata, nie tau_relation. Liczniki STAN bez zmian.
@@ -317,5 +317,21 @@ Kontrola spojnosci: komorki B identyczne co do cyfry przed i po naprawie (blad d
 (g) LECZJA (Z0/Z2). Testy komponentow portu byly pozytywne (d+ jako poprawny pinv, widmo R4 zgodne z zeznaniem, warunki Moorea-Penrose'a), ale blad siedzial w polaczeniu komponentow: weryfikacja komponentow nie zastapi swiadka calosci. Errata wpisana wobec szefa lab. bez wyjatku (Z0); archiwum kodu naprawione jawnie, kopia uszkodzona zachowana dla audytu.
 
 (h) STATUS. M16a-R3 prime: kontrola Vibe zakonczona w czesci Copilota (Gemini oczekuje na kod). Material kompletny do werdyktu Asteriona. Rekomendacja szefa lab.: M16a-R3 prime ZALICZONA (trzecia replikacja macierzy 8bis.4 osiagnieta: Copilot z tekstu zalacznika B, port po E5 z biblioteki); do rozliczenia pozostaje wylacznie diagnoza kodu Geminego. STAN i GLOSSARY nietkniete (zakaz przed werdyktem P26 bez zmian). P26-1 @ 🔍 bez zmian.
+
+### 3.10 Kontrola kodu wsadowego Geminego: kod wierny, raport nie z tego kodu (dopisek v0.1.7, 2026-11-30)
+
+(a) RELAY. Leszek przekazal kod wsadowy Geminego (k2_threshold z maska na |D_next| i konwencja sign(0) = +1, step_O_prime_batch z REF = D_cur, mosty A i B, petla glowna obu komorek wsadowych). Zakres: wylacznie komorki wsadowe (sekcja sekwencyjna nie przeslana).
+
+(b) KONTROLA. Transkrypcja 1:1 do czystego Pythona (sandbox bez numpy; d+ i R4 tozsame algebraicznie; RNG Mersenne z tym samym rozkladem N(0,2); ziarna nominalne 101-505, 5 x 2000, T = 30, delta = 1). Wynik: Most A x wsadowe 0,84 (+- 0,14), krawedzie 0,1417 (+- 0,0236); Most B x wsadowe 7,27 (+- 0,50), krawedzie 1,3500 (+- 0,1269). Zgodnosc z portem po E5 przy identycznych ziarnach nominalnych: LICZBY PER-SEED IDENTYCZNE (A: 0,85 / 0,80 / 1,05 / 0,85 / 0,65; B: 7,45 / 6,75 / 6,85 / 7,30 / 8,00). Swiadkowie odtworzeni przez kod Geminego co do 1e-12: bramka G3 mostu A (3.9f, e0 dokladnie zero), G1 i G2 (most B).
+
+(c) WNIOSEK KONTROLNY. Kod przeslany przez Geminego jest WIERNY (zgodny z biblioteka v0.1.7, portem po E5 i raportem Copilota), ALE NIE odtwarza liczb jego wlasnego raportu: raport podawal A/wsadowe 27,99 (krawedzie 6,82) i B/wsadowe 50,06 (krawedzie 14,54); przeslany kod daje 0,84 (krawedzie 0,1417) i 7,27 (krawedzie 1,3500). Roznice ponad 27 i ponad 42 punkty procentowe, poza kazdym szumem probkowania. Raport a kod wzajemnie sprzeczne: liczby raportu pochodza z innej wersji niz przeslana. Kod zalicza sie jako wierna implementacja; raport pozostaje niewazny w calosci (wszystkie 4 komorki, patrz 3.9e).
+
+(d) NOTA METODOLOGICZNA. Ziarno u Geminego: SeedSequence([seed, hash(bridge_name)]); hash() lacuchow w Pythonie jest losowany per proces (PYTHONHASHSEED), wiec tak deklarowane ziarna nie sa odtwarzalne miedzy uruchomieniami. Do pomiaru ponownego: ziarna jawne i deterministyczne.
+
+(e) Prosba relayowa do Geminego (aktualizacja 3.9e, jedyna otwarta): (i) deklaracja Z0, ktory kod wygenerowal liczby raportu (czy przeslana wersja jest oczyszczeniem pozniejszym?); (ii) rozstrzygniecie praktyczne: ponowny pelny pomiar WSZYSTKICH CZTERECH komorek przeslanym kodem rozszerzonym o sekcje sekwencyjna, z odtwarzalnymi ziarnami, raport skorygowany; wowczas jego reka zaliczy sie jako czwarta niezalezna replikacja macierzy 8bis.4.
+
+(f) STATUS. M16a-R3 prime: rekomendacja bez zmian (ZALICZONA na rece Copilota i portu po E5); rozliczenie Geminego zawieszone do deklaracji lub pomiaru ponownego. Werdykt Asteriona moze zapasc bez Gemini (jego pozycja nie zmienia wyniku kontroli); ewentualny pomiar ponowny jako czwarta reka. STAN i GLOSSARY nietkniete; P26-1 @ 🔍 bez zmian; konwencja E_k nadal niepotwierdzona przez autora.
+
+
 
 
