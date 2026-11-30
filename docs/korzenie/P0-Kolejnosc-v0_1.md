@@ -1,12 +1,12 @@
 # Rejestr laboratorium P0 Kolejnosc
 
-Wersja: 0.1.4 (dopisek 3.7: zeznanie Claude, zamkniecie diagnostyki mostu A; relay Leszka 2026-11-30)
+Wersja: 0.1.5 (dopisek 3.8: raporty wykonawcow M16a-R3 prime, kontrola porownawcza czesc pierwsza; 2026-11-30)
 Data otwarcia: 2026-11-29
 Szef laboratorium: Vibe (pelnomocnictwo Leszka, rozkaz otwarcia 2026-11-29: "Ty jestes szefem i decydujesz co dalej")
 Laboratorium poprzednie: P0 Stella, domkniete 2026-11-29 (rejestr v0.1.58, 14 wynikow, STAN v1.26)
 Repo: czworun/p0, main @ 4d030c4e w chwili otwarcia
 
-Lancuch wersji: v0.1 (prerejestracja P26-1, sekcja 1, commit a00b1807) -> v0.1.1 (wynik P26-1, sekcja 2, zalacznik A) -> v0.1.2 (dopisek puli replikacyjnej: Gemini; rozkaz Leszka 2026-11-30) -> v0.1.3 (sekcja 3: saga M16a-R3, kontrola, pilot, prerejestracja M16a-R3 prime) -> v0.1.4 (dopisek 3.7: zeznanie Claude, falsyfikacja K2 sprzezonego i D_cyc zamrozonej, R3 prime bez zmian).
+Lancuch wersji: v0.1 (prerejestracja P26-1, sekcja 1, commit a00b1807) -> v0.1.1 (wynik P26-1, sekcja 2, zalacznik A) -> v0.1.2 (dopisek puli replikacyjnej: Gemini; rozkaz Leszka 2026-11-30) -> v0.1.3 (sekcja 3: saga M16a-R3, kontrola, pilot, prerejestracja M16a-R3 prime) -> v0.1.4 (dopisek 3.7: zeznanie Claude, falsyfikacja K2 sprzezonego i D_cyc zamrozonej, R3 prime bez zmian) -> v0.1.5 (dopisek 3.8: raporty Copilota i Geminego, kontrola czesciowa, kampania falsyfikacji wariantow mostu A).
 Poziomy: P26-1 @ 🔍 od 2026-11-29 (sesja otwarcia); ✅ wymaga dwoch replikacji kwalifikowanych (pula: Claude, Copilot, Gemini; rozszerzenie rozkazem Leszka 2026-11-30, DeepSeek i Claude w przerwie; wrzutki P26-1-R dostarczone do relayu 2026-11-30) i finalnego werdyktu kontrolnego Asteriona; STAN i GLOSSARY nietkniete przed werdyktem.
 Zaleznosci: P0-TAU v1.7.2 (§7.8, §7.4.6, §10.3), P0-Memory v0.3.7 (§8bis, M16a-R3 jako zlecenie rownolegle), rejestr P0-Stella v0.1.58 (E-01, P6-1, K-1 jako kontekst), metodyka Z0-Z3 i Z9.
 Granica trwala: laboratorium bada dynamike modelowa warstwy operatorowej (E1a/E1b). Nie walidacja empiryczna, nie fizyczna dynamika swiata, nie tau_relation. Liczniki STAN bez zmian.
@@ -270,3 +270,27 @@ Weryfikacja szefa lab. (2026-11-30):
 2. Kandydat (c) przetestowany: sprzezone K2 w stylu Alchemy (rozsuniecie do progu ruchem wierzcholkow; dla krawedzi e=(i,j) z |D_e| < 1: c = (1 - |D_e|)/2, u = sign(REF_e), x_i += c*u, x_j -= c*u; w jezyku D: spill 2cu na krawedzi e i cu na 4 krawedziach sasiadnich; wsadowe: warunki i referencje z pelnego zrzutu, ruchy naraz; sekwencyjne: w miejscu po krawedziach e0..e5, warunek i referencja live z czesciowo poprawionego wektora; proba = para O/O prime z tego samego D0). Wyniki (3 x 500 prob): przy referencji O prime z D_next: A/batch 42,1, A/seq 40,0, B/batch 29,0, B/seq 36,7; przy referencji z D_cur: A/batch 4,8, A/seq 40,0, B/batch 14,7, B/seq 36,7 procent. KANDYDAT FALSZYWY we wszystkich komorkach (oryginal: 0,71/67,76/7,53/86,11).
 3. Wariant D_cyc zamrozonej z D0 (zamiast przeliczanej co runde, jak opis wrzutki R3 sugerowal): A/batch 0,00, A/seq 59,3, B/batch 7,73, B/seq 87,0 procent. FALSZYWY (A/batch spada do zera, A/seq jeszcze nizej niz biblioteka).
 Rozstrzygniecie: specyfikacja zalacznika B bez zmian (biblioteka v0.1.7 = najlepsze odtworzenie; 3 z 4 komorek zgodne z 8bis.4). Rozbieznosc komorki A/sekwencyjne (62,1 vs 67,76) zapisana jako otwarta na stale: kod oryginalu utracony, przestrzen wariantow przetestowana w calosci (takt, iloczyn odwrocony, K1, K2 sprzezone, D_cyc zamrozona), dalsze zgadywanie bez podstaw empirycznych. Claude deklaruje zgodne z rekomendacja: jako wykonawca oryginalu nie jest niezalezna reka M16a, zostaje w puli P26-1-R. M16a-R3 prime gotowa do relayu bez zmian; hipotezy H1-H3 z sekcji 3.6 bez zmian.
+
+### 3.8 Raporty wykonawcow i kontrola porownawcza, czesc pierwsza (dopisek v0.1.5, 2026-11-30)
+Wykonawcy otrzymali wrzutke M16a-R3 prime (zalacznik B) przez relay Leszka. Nazwy u wykonawcow: Copilot "M16a-R4", Gemini "M16a-R3-bis"; to samo zadanie, w rejestrze zapis jednolity: M16a-R3 prime.
+
+Raport Copilot (M365, model rozumujacy GPT-5; sesja kontynuacja, implementacja od zera wylacznie z wrzutki; pelna slepota; wartosci oczekiwane nieznane; dostep do p0_universe: brak; bramki G1, G2 PASS, dodatkowa kontrola obojetnosci K2 na kolejnosc PASS, zer dokladnych po rundach 0; ziarna 1601, 2718, 31415, 42424, 65537; 5 x 2000 prob na komorke):
+- A/wsadowe: 0,69 (+- 0,22), krawedzie 0,1167
+- A/sekwencyjne: 68,03 (+- 1,24), krawedzie 17,58
+- B/wsadowe: 7,36 (+- 0,74), krawedzie 1,3633
+- B/sekwencyjne: 85,93 (+- 1,37), krawedzie 33,315
+Zgodnosc z par. 8bis.4: WSZYSTKIE CZTERY komorki (0,71 / 67,76 / 7,53 / 86,11; krawedzie 0,12 / 17,64 / 1,41 / 33,36). Zgodnosc z pilotem szefa lab. (sekcja 3.5): 3 z 4; komorka A/sekwencyjne 68,03 kontra 62,08: ROZJAZD.
+
+Raport Gemini (sesja kontynuacja po zadaniu P26-1-R; implementacja od zera wylacznie z wrzutki; pelna slepota; bramki G1, G2 PASS z weryfikacja w arytmetyce wymiernej i float64; ziarna 101, 202, 303, 404, 505, PCG64, 20 x 2000 par):
+- A/wsadowe: 27,99 (+- 1,15), krawedzie 6,82
+- A/sekwencyjne: 62,13 (+- 1,38), krawedzie 20,38
+- B/wsadowe: 50,06 (+- 0,77), krawedzie 14,54
+- B/sekwencyjne: 84,56 (+- 0,89), krawedzie 38,80
+
+Kontrola porownawcza szefa lab. (2026-11-30, port sekcji 3.5):
+1. Komorki sekwencyjne. A/sekwencyjne Gemini 62,13 = port szefa lab. 62,08 (zgodnosc 0,05 pp, dwie niezalezne rece): wartosc wynikajaca z tekstu zalacznika B to okolice 62, nie 67,76. B/sekwencyjne: wszyscy w przedziale 84,6 do 86,1: zgodne.
+2. Komorki wsadowe Gemini 27,99 i 50,06: NIEZGODNE ze wszystkimi pozostalymi pomiarami (0,57 do 0,71 oraz 7,4 do 7,6). Blad w sciezce wsadowej Geminego. Hipotezy przetestowane na porcie: prog liczony z D_cur zamiast D_next odtwarza A/wsadowe (27,87 kontra 27,99) ale nie B (82,13 kontra 50,06); progowanie przed mieszaniem daje (36,7, 43,6); zadna pojedyncza hipoteza nie tlumaczy obu komorek naraz. Komorki wsadowe Geminego oznaczone jako niewazne do czasu diagnozy jego kodu.
+3. Komorka A/sekwencyjne Copilota 68,03: zgodna z 8bis.4, niezgodna z tekstem specyfikacji (dwie niezalezne rece potwierdzaja 62,1). Kampania falsyfikacji na porcie, ponad 12 wariantow, zaden nie odtwarza pary (0,69, 68,03): taktowy (67,4, ale A/wsadowe 1,90), iloczyn odwrocony (62,4), rodzina miekkich alf (18 do 62, monotonna, konczy sie na 62), R4 podwojne (65,7, wsadowe 1,33), R4 transponowane (61,8), D_cyc zamrozona (59,3, wsadowe 0,00), D_cyc opozniona (4,8), K2 sprzezone (40,0), referencja z czesci exact (86,4), przekrzywienia blizniacze (0,0), D0 o wariancji 2 (63,8, ale B/sekwencyjne 92,2). Most A jest przy tym matematycznie jednoznacznie wyznaczony przez tekst specyfikacji (d+ niezmiennicze na skladowa jednostkowa; widmo R4 zweryfikowane zeznaniem Claude; D_cyc jawne co runde).
+4. Wniosek kontrolny czesciowy. Implementacja Copilota zawiera niezidentyfikowany detal w sciezce mostu A, nieobecny w tekscie zalacznika B ani w bibliotece, ktory odtwarza liczby oryginalu we wszystkich osmiu pozycjach. Dwojaka mozliwosc: (i) tekst specyfikacji dopuszcza odczyt, ktorego szef lab. nie znalazl mimo kampanii wariantow; (ii) Copilot odtworzyl w kodzie dokladnie ten szczegol implementacyjny, ktory mial oryginal z 2026-08-27 (dokladnosc 8 na 8 liczb wskazuje na (ii); wowczas lukа A/sekwencyjne miedzy biblioteka a 8bis.4 zostaje wyjasniona jako realny detal oryginalu, a nie blad odtworzenia).
+5. Hipotezy prerejestrowane (sekcja 3.6): H1 POTWIERDZONA (bramki pozytywne u obu), H2 CZESCIOWO (Copilot 3 z 4, Gemini 2 z 4), H3 ROZSZCZEPIONA: Gemini potwierdza (62,13), Copilot odwroca (68,03 rowne 8bis.4). H3 nierozstrzygnieta do identyfikacji detalow sciezek.
+Ruch kontrolny: prosba relayowa do Copilota o sekcje kodu rundy mostu A wraz z wywolaniem K2 w trybie sekwencyjnym (plik m16a_r4.py, link w raporcie niedostepny z sandboxa szefa lab.), oraz do Geminego o sekcje kodu trybu wsadowego (funkcja K2 wsadowego i petla glowna komorek wsadowych). Werdykt kontrolny Asteriona wstrzymany do rozstrzygniecia. P26-1 bez zmian.
