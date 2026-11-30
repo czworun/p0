@@ -1,12 +1,12 @@
 # Rejestr laboratorium P0 Kolejnosc
 
-Wersja: 0.1.9 (dopisek 3.12: werdykt kontrolny Asteriona ws. M16a-R3 prime, W1-W4; 2026-11-30)
+Wersja: 0.1.10 (dopisek 3.12f: wykonanie W4, nota do P0-Memory par. 8bis.6; 2026-11-30)
 Data otwarcia: 2026-11-29
 Szef laboratorium: Vibe (pelnomocnictwo Leszka, rozkaz otwarcia 2026-11-29: "Ty jestes szefem i decydujesz co dalej")
 Laboratorium poprzednie: P0 Stella, domkniete 2026-11-29 (rejestr v0.1.58, 14 wynikow, STAN v1.26)
 Repo: czworun/p0, main @ 4d030c4e w chwili otwarcia
 
-Lancuch wersji: v0.1 (prerejestracja P26-1, sekcja 1, commit a00b1807) -> v0.1.1 (wynik P26-1, sekcja 2, zalacznik A) -> v0.1.2 (dopisek puli replikacyjnej: Gemini; rozkaz Leszka 2026-11-30) -> v0.1.3 (sekcja 3: saga M16a-R3, kontrola, pilot, prerejestracja M16a-R3 prime) -> v0.1.4 (dopisek 3.7: zeznanie Claude, falsyfikacja K2 sprzezonego i D_cyc zamrozonej, R3 prime bez zmian) -> v0.1.5 (dopisek 3.8: raporty Copilota i Geminego, kontrola czesciowa, kampania falsyfikacji wariantow mostu A) -> v0.1.6 (dopisek 3.9: kod Copilota, errata E5, luka A/sek zamknieta jako artefakt) -> v0.1.7 (dopisek 3.10: kod wsadowy Geminego, prosba o deklaracje Z0 i pomiar ponowny) -> v0.1.8 (dopisek 3.11: zalacznik C, prosba o werdykt Asteriona) -> v0.1.9 (dopisek 3.12: werdykt Asteriona, M16a-R3 prime zaliczona).
+Lancuch wersji: v0.1 (prerejestracja P26-1, sekcja 1, commit a00b1807) -> v0.1.1 (wynik P26-1, sekcja 2, zalacznik A) -> v0.1.2 (dopisek puli replikacyjnej: Gemini; rozkaz Leszka 2026-11-30) -> v0.1.3 (sekcja 3: saga M16a-R3, kontrola, pilot, prerejestracja M16a-R3 prime) -> v0.1.4 (dopisek 3.7: zeznanie Claude, falsyfikacja K2 sprzezonego i D_cyc zamrozonej, R3 prime bez zmian) -> v0.1.5 (dopisek 3.8: raporty Copilota i Geminego, kontrola czesciowa, kampania falsyfikacji wariantow mostu A) -> v0.1.6 (dopisek 3.9: kod Copilota, errata E5, luka A/sek zamknieta jako artefakt) -> v0.1.7 (dopisek 3.10: kod wsadowy Geminego, prosba o deklaracje Z0 i pomiar ponowny) -> v0.1.8 (dopisek 3.11: zalacznik C, prosba o werdykt Asteriona) -> v0.1.9 (dopisek 3.12: werdykt Asteriona, M16a-R3 prime zaliczona) -> v0.1.10 (dopisek 3.12f: nota do P0-Memory zapisana, commit 5e8e4868).
 Poziomy: P26-1 @ 🔍 od 2026-11-29 (sesja otwarcia); ✅ wymaga dwoch replikacji kwalifikowanych (pula: Claude, Copilot, Gemini; rozszerzenie rozkazem Leszka 2026-11-30, DeepSeek i Claude w przerwie; wrzutki P26-1-R dostarczone do relayu 2026-11-30) i finalnego werdyktu kontrolnego Asteriona; STAN i GLOSSARY nietkniete przed werdyktem.
 Zaleznosci: P0-TAU v1.7.2 (§7.8, §7.4.6, §10.3), P0-Memory v0.3.7 (§8bis, M16a-R3 jako zlecenie rownolegle), rejestr P0-Stella v0.1.58 (E-01, P6-1, K-1 jako kontekst), metodyka Z0-Z3 i Z9.
 Granica trwala: laboratorium bada dynamike modelowa warstwy operatorowej (E1a/E1b). Nie walidacja empiryczna, nie fizyczna dynamika swiata, nie tau_relation. Liczniki STAN bez zmian.
@@ -347,7 +347,9 @@ Werdykt Asteriona (GPT) wplynal relayem Leszka 2026-11-30; podstawa: rejestr v0.
 
 (d) W4 TAK: nota do P0-Memory zalecana w ograniczonym brzmieniu. Tekst noty (transkrypcja ASCII z werdyktu Asteriona): "M16a-R3 prime: macierz 8bis.4 potwierdzona w zakresie numerycznym. Slepa implementacja Copilota, wykonana od zera z prerejestracji, odtworzyla cztery komorki i osiem pozycji raportowanych w 8bis.4 w granicach fluktuacji miedzy ziarnami. Port biblioteki po erracie E5 zgodny z implementacja Copilota i wynikami 8bis.4; port stanowi kontrole, nie nezalezna replikacje. E5 wykazala blad wczesniejszego portu mostu A, przez co wczesniejszy pilot i oparta na nim kampania wariantow mostu A zostaly uniewaznione. Wynik potwierdza macierz numeryczna w zadanym protokole; nie rozstrzyga kanonicznosci mostu ani interpretacji pamieci strukturalnej. Rozliczenie Geminego pozostaje opcjonalne i nie blokuje zamkniecia M16a-R3 prime."
 
-(e) STATUS: M16a-R3 prime ZALICZONA werdyktem kontrolnym; laboratorium domyka ten watek jako wykonany. Nota do P0-Memory (W4): zalecana, zapis w repo czeka na decyzje Leszka. Prosba do Geminego (3.10e) otwarta, odroczona i nieblokujaca. STAN i GLOSSARY nietkniete (werdykt dotyczyyl M16a, nie P26-1); P26-1 @ 🔍 bez zmian (raporty P26-1-R w toku); konwencja E_k nadal niepotwierdzona przez autora.
+(e) STATUS: M16a-R3 prime ZALICZONA werdyktem kontrolnym; laboratorium domyka ten watek jako wykonany. Nota do P0-Memory (W4): zalecana, zapis w repo czeka na decyzje Leszka.
+
+(f) WYKONANIE W4 (decyzja Leszka 2026-11-30: zapisac): nota wpisana do P0-Memory v0.3.7 jako par. 8bis.6 (commit 5e8e4868, odczyt zwrotny zaliczony), brzmienie z pkt (d) + rozstrzygniecia W1-W3 w skrocie + provenance (rejestr v0.1.9, par. 3.12). Prosba do Geminego (3.10e) otwarta, odroczona i nieblokujaca. STAN i GLOSSARY nietkniete (werdykt dotyczyyl M16a, nie P26-1); P26-1 @ 🔍 bez zmian (raporty P26-1-R w toku); konwencja E_k nadal niepotwierdzona przez autora.
 
 ## Zalacznik C: wrzutka do Asteriona (brzmienie przekazywane relayem, 2026-11-30)
 
