@@ -1,6 +1,6 @@
-# Korzeń: P₀-TAU — adnotacja szefa lab. (v1.7.2, program 2026-09-22..27, korekta recenzyjna v1.7.2)
+# Korzeń: P₀-TAU — adnotacja szefa lab. (v1.7.3, program 2026-09-22..27, korekta recenzyjna v1.7.2; errata uzupełniająca §7.8 v1.7.3, 2026-11-30, po decyzji autora)
 
-**Dokument:** „P₀-TAU — czas relacyjny" v1.7.2 (status nagłówka: korekta §7.8 — konwencja, cytat, P27 zamknięte). Data: 2026-09-27; historia §12: v0.1–v0.2 (09-22), v1.0–v1.5 (09-25), v1.6–v1.6.5 (09-26), v1.6.6/v1.7/v1.7.1/v1.7.2 (09-27, cztery wersje jednego dnia). Nowszy chronologicznie niż wszystkie dotąd wpięte korzenie (Memory 09-07/08, Net i SERC 09-13) i pierwszy dokument serii, który czyta wpięty wczoraj korpus jako zależność (pośrednio: M16a §8bis.4 z Memory, §7.5 most TAU↔Memory jawny). Recenzje wielomodelowe W TREŚCI, datowane 2026-09-27: Claude (wykrył błąd α_crit = 4/3 → 3/2; doprowadził do usunięcia fałszywego cytatu Dehn/Radin), GPT (adnotacje zakresu Tw. 7.8.7.1 i 7.8.7.2; zastrzeżenie do P10-alt). Zależności: P₀-TETRA-20 v0.2.4 (poza repo), P₀-Centroid v5.1 (w repo v5.2-audit), P₀-Scalar v0.3.5 §2.4 (poza repo; w kolejce wpięć), P₀-Memory v0.3.7 §8bis.4 (w repo), SERC⁺⁻ Tom 0, p0-memory, s4-rep, p0-axis, p0-net, p0-wave (warstwa notatników roboczych p0-*, poza repo; p0-axis w kolejce zależności jako Axis). Poza kolejką główną (kolejka przewidywała Scalar) — dostawa wg decyzji Leszka; przy wpięciu Scalar i Axis rozliczyć odsyłacze TAU (vide Mosty). Deklarowana pozycja: program badawczy czasu relacyjnego τ — wspólny czas relacji jako własność PARY, nie obiektu; formalna pozycja (kandydatura filarna, relacja do sesji warsztatowych pnia noszących tę samą nazwę TAU) — uregulowanie przy PILLARS-TABLE i scaleniu pnia.
+**Dokument:** „P₀-TAU — czas relacyjny" v1.7.3 (status nagłówka: korekta §7.8 — konwencja, cytat, P27 zamknięte; errata uzupełniająca v1.7.3, 2026-11-30 — wzór E_k, potwierdzenie pierwotnej intencji autora). Data: 2026-09-27; errata 2026-11-30; historia §12: v0.1–v0.2 (09-22), v1.0–v1.5 (09-25), v1.6–v1.6.5 (09-26), v1.6.6/v1.7/v1.7.1/v1.7.2 (09-27, cztery wersje jednego dnia). Nowszy chronologicznie niż wszystkie dotąd wpięte korzenie (Memory 09-07/08, Net i SERC 09-13) i pierwszy dokument serii, który czyta wpięty wczoraj korpus jako zależność (pośrednio: M16a §8bis.4 z Memory, §7.5 most TAU↔Memory jawny). Recenzje wielomodelowe W TREŚCI, datowane 2026-09-27: Claude (wykrył błąd α_crit = 4/3 → 3/2; doprowadził do usunięcia fałszywego cytatu Dehn/Radin), GPT (adnotacje zakresu Tw. 7.8.7.1 i 7.8.7.2; zastrzeżenie do P10-alt). Zależności: P₀-TETRA-20 v0.2.4 (poza repo), P₀-Centroid v5.1 (w repo v5.2-audit), P₀-Scalar v0.3.5 §2.4 (poza repo; w kolejce wpięć), P₀-Memory v0.3.7 §8bis.4 (w repo), SERC⁺⁻ Tom 0, p0-memory, s4-rep, p0-axis, p0-net, p0-wave (warstwa notatników roboczych p0-*, poza repo; p0-axis w kolejce zależności jako Axis). Poza kolejką główną (kolejka przewidywała Scalar) — dostawa wg decyzji Leszka; przy wpięciu Scalar i Axis rozliczyć odsyłacze TAU (vide Mosty). Deklarowana pozycja: program badawczy czasu relacyjnego τ — wspólny czas relacji jako własność PARY, nie obiektu; formalna pozycja (kandydatura filarna, relacja do sesji warsztatowych pnia noszących tę samą nazwę TAU) — uregulowanie przy PILLARS-TABLE i scaleniu pnia.
 
 **Co bada:** czy relacja ma wspólny czas τ i czy da się go zmierzyć. Cztery miary τ rozdzielone (§2): τ_period ✅ (K₄ 0,500; ikosaedr 0,448; skala 1/√λ_min), τ_relax 🔍 (podejście nieudane), τ_mix ❌ (P6), τ_relation ❌ — niezdefiniowane operacyjnie, NIE zmierzone (§4A jawnie); zasada: stwierdzenia o τ zawężać do miary, którą zmierzono. Aksjomat sekwencyjności §1.1 (fenomenologiczny, niefalsyfikowalny, motywacyjny): relacja jest sekwencyjna — kto mówi, kto słucha, kiedy; formalizacje symetryczne (ODE ciągłe, Verlet) to niewłaściwa klasa obiektu; M_m (z P₀-Centroid §1; Gauss-Seidel, kolejność jako część definicji) właściwa. Warstwy sekwencji i liczby pierwsze (§1.2, rozszczepienie v1.6.6): warstwa aktualizacji (harmonogram → P22) vs warstwa czasowa (hierarchia okresów → P10 ❌, P10-alt 💡: w 5K₄ warstwy k ∈ {2,3,5} pierwsze miałyby przetrwać uśrednienie dłużej niż k ∈ {1,4}; zastrzeżenie GPT: 1 struktura z 5 warstwami to za mało, by oddzielić pierwszość od liczby warstw). Hierarchia fraktalna poziomów (§3): K₄ → ikosaedr → K₄ wyższego rzędu, ta sama struktura, skala rośnie, τ się zmienia, fraktal (verbatim); analogia poziomów: galaktyka → układ → planeta → księżyc, od najwolniejszych do najszybszych τ, im wyższy poziom, tym więcej relacji do uzgodnienia. Obiekt nowy v1.7: 5K₄ (pięciokątna bipiramida; 5 foremnych czworościanów wokół wspólnej osi). Zmierzono (§4): widma L_cyc (K₄ λ={4,4,6}, dim V_cyc=3, z etykietą 3p = T₂g; ikosaedr λ = {4.9784, 6^×2, 7.3333^×3, 7.6, 8.0883, 10^×11}, dim 19); INC-08: 22 atraktory, korelacje średnia −0.0007, brak synchronizacji bez sprzężenia; INC-10c: selekcja modów (ikosaedr: ω = 2.765, 3.157 dominujące).
 
@@ -33,7 +33,7 @@
 **Uwagi redakcyjne (verbatim):** oryginał kończy się bez końcowego EOL (ostatnie zdanie o P26 gotowe do uruchomienia); 21 510 B, 456 linii wg wc -l (odczyt narzędziowy 457 — ostatnia bez EOL), md5 47b4e14a6fa646574a2116cea6246c7c (kopia robocza); tytuł „P₀-TAU — czas relacyjny", wersja nagłówkowa „1.7.2 (korekta §7.8 — konwencja, cytat, P27 zamknięte)"; data 2026-09-27 wspólna czterem wersjom jednego dnia (§12); status nagłówka jako mapa problemów z jawnymi statusami (RZADKI format — dokument otwiera się od stanu problemów, potem treść) — zachowane verbatim; NIEZGODNOŚĆ LICZEBNIKA §11: „Sześć twierdzeń ✅" wobec siedmiu nazw w nawiasie (Tw. 0.2.1, 7.3.1, 7.3.2, 7.3.6, 7.4.6, 7.8.7.1, 7.8.7.2 — v1.7.2 dodało siódme nie aktualizując liczebnika) — verbatim, do noty erratowej u autora; notacja LaTeX w delimiterach dolarowych wzdłuż całego dokumentu (jak w Net v0.6.1, inaczej niż w SERC/Memory z notacją unikodową); dwie notacje deficytu w jednym dokumencie (7,36° w prozie, 7.356° w rachunku §7.8.1) — zachowane; sekcja 4A (numeracja z literą — jedyna taka w serii); polski przecinek dziesiętny (7,356; 0,12383) i kropki w tabelach numerycznych (4.9784) — obie konwencje obecne, zachowane verbatim; jedno \boxed (§7.8.2); słownictwo charakterystyczne: bipiramida, styk, apex, deficyt dysklinacyjny; UWAGA: w nagłówku §7.8 oryginału litera cyrylicka w słowie bipiramida (glitch autorski, zachowany verbatim).
 P₀-TAU — czas relacyjny
 
-Wersja: 1.7.2 (korekta §7.8 — konwencja, cytat, P27 zamknięte)
+Wersja: 1.7.3 (errata uzupełniająca §7.8 — jawny wzór E_k, potwierdzenie pierwotnej intencji autora; korekta v1.7.2 zachowana)
 Status: 🔍 §1.1 aksjomat fenomenologiczny;
 §1.2 hipoteza strukturalna (rozszczepiona P10/P10-alt);
 §0.2 adnotacja zakresu (równowaga α);
@@ -44,8 +44,9 @@ Status: 🔍 §1.1 aksjomat fenomenologiczny;
 §7.7 P21 zamknięte, P22/P23 otwarte;
 P10 ❌ vs P10-alt 💡;
 P24 otwarte (wymaga decyzji autora);
-P26 gotowe do uruchomienia;
-P27 zamknięte ✅ (Tw. 7.8.7.2)
+P26 wykonane w laboratorium P0-Kolejność (P26-1 ✅ 2026-11-30);
+P27 zamknięte ✅ (Tw. 7.8.7.2);
+§7.8 domknięty definicyjnie — errata v1.7.3 (jawny wzór E_k, potwierdzenie pierwotnej intencji autora 2026-11-30)
 
 Data: 2026-09-27
 Zależności: P₀-TETRA-20 v0.2.4, P₀-Centroid v5.1, P₀-Scalar v0.3.5 §2.4, P₀-Memory v0.3.7 §8bis.4, SERC+−, Tom 0, p0-memory, s4-rep, p0-axis, p0-net, p0-wave
@@ -55,6 +56,8 @@ Zmiana v1.7.1 → v1.7.2. Trzy korekty mechaniczne, wszystkie w §7.8:
 1. Usunięcie fałszywego cytatu Dehn/Radin. Cytat Radin 1997 nie potwierdza się; Dehn 1900 nie implikuje niemożności trybułacji. Prawdziwe uzasadnienie: elementarny rachunek kątowy (znany od Arystotelesa).
 2. Tw. 7.8.7.1 z jawnym zakresem α — $\alpha > 0$.
 3. Tw. 7.8.7.2 NOWE — P27 zamknięte: $c_m = 4/3$ dla wszystkich $m \geq 3$; korekta $\alpha_{\rm crit} = 3/2$ (nie 4/3 — Claude wykrył błąd w v1.7.1).
+
+Zmiana v1.7.2 → v1.7.3 (2026-11-30). Errata uzupełniająca §7.8: nowa podsekcja 7.8.2a z jawnym wzorem operatora wierzchołków równikowych $E_k$. Potwierdzenie pierwotnej intencji tetraedralnej autora (Leszek Papiernik, adnotacja zatwierdzająca 2026-11-30) po rundzie dyskusyjnej czterech modeli (rejestr P0-Kolejność v0.1.24, §3.25–3.26; projekt erraty v0.1.25, załącznik F). P26-1 wykonane i dwukrotnie zreplikowane dla tego operatora; wyniki bez zmian.
 
 Adnotacja do Tw. 7.8.7.2 (GPT). Twierdzenie dotyczy wyłącznie mnożnika zaniku różnicy na wspólnej osi, nie pełnego widma operatora ani stabilności całego układu.
 
@@ -310,6 +313,20 @@ Rachunek. Dla $A_{\rm top}$: $A_{\rm top}' = (1-\alpha)A_{\rm top} + \frac{\alph
 
 Krytyczne α dla styku (exclude-self): $\alpha_{\rm crit}^{\rm styk} = 3/2$.
 
+7.8.2a Errata uzupełniająca: operator wierzchołków równikowych $E_k$ (NOWE v1.7.3, 2026-11-30)
+
+Konwencja bazowa §7.8 (exclude-self: w $T_k$ wierzchołek widzi trzech pozostałych członków; uśrednianie po czworościanach zawierających wierzchołek) obowiązuje globalnie, dla każdego wierzchołka modelu B, nie tylko dla apexów. Brak jawnego wzoru dla wierzchołków równikowych w wersjach do v1.7.2 był luką redakcyjną. Autor potwierdza (2026-11-30): pierwotna intencja konwencji była tetraedralna i globalna; poniższy wzór wypełnia lukę, nie zmienia definicji ani wyników.
+
+Wyprowadzenie. $E_k$ należy do dokładnie dwóch czworościanów: $T_{k-1} = \{A_{\rm top}, A_{\rm bot}, E_{k-1}, E_k\}$ oraz $T_k = \{A_{\rm top}, A_{\rm bot}, E_k, E_{k+1}\}$ (indeksy mod 5). Po exclude-self w $T_{k-1}$ widzi $\{A_{\rm top}, A_{\rm bot}, E_{k-1}\}$, w $T_k$ widzi $\{A_{\rm top}, A_{\rm bot}, E_{k+1}\}$. Równa średnia po dwóch czworościanach zbiera 6 udziałów: $A_{\rm top}$ dwa, $A_{\rm bot}$ dwa, $E_{k-1}$ jeden, $E_{k+1}$ jeden. Stąd:
+
+$E_k' = (1-\alpha)E_k + \frac{\alpha}{6}\left[2A_{\rm top} + 2A_{\rm bot} + E_{k-1} + E_{k+1}\right].$
+
+Kontrola spójności. Ta sama procedura odtwarza wzór źródłowy apexów §7.8.2 verbatim: $A_{\rm top}' = (1-\alpha)A_{\rm top} + \frac{\alpha}{15}[5 A_{\rm bot} + 2\sum_k E_k]$ (5 czworościanów razy 3 widziane członki, razem 15 udziałów). Mnożnik osiowy $1-4\alpha/3$, Tw. 7.8.7.1 i Tw. 7.8.7.2 bez zmian; odczyt grafowy (równe wagi 4 sąsiadów grafowych) dawałby mnożnik $1-7\alpha/6$, sprzeczny ze wzorem boxed §7.8.2, więc konwencja tetraedralna była jedyną zgodną z wzorami źródłowymi.
+
+Uogólnienie na mK₄. W mK₄ ($m \geq 3$) każdy wierzchołek równikowy należy do dokładnie dwóch czworościanów, więc wzór na $E_k$ jest lokalnie niezmienny względem $m$; wzór apexów uogólnia się do $A_{\rm top}' = (1-\alpha)A_{\rm top} + \frac{\alpha}{3m}[m A_{\rm bot} + 2\sum_k E_k]$, a $c_m = 4/3$ pozostaje uniwersalne (Tw. 7.8.7.2 jako własność strukturalna konstrukcji, nie przypadek $m=5$).
+
+Adnotacja historyczna. Eksperyment P26-1 (sekwencyjna dynamika modelu B na 5K₄, laboratorium P0-Kolejność) był prerejestrowany z powyższym wzorem jako jawnym domknięciem konwencji (rejestr docs/korzenie/P0-Kolejnosc-v0_1.md, commit a00b1807, 2026-11-29) i wykonany oraz dwukrotnie zreplikowany dokładnie dla tego operatora (cykl zamknięty 2026-11-30, pula replikacyjna Z1 2/2, finalny werdykt kontrolny Asteriona; rejestr §3.23–3.26). Wyniki P26-1 obowiązują wprost dla modelu B §7.8 po niniejszej erracie; nowy rachunek nie jest wymagany. Potwierdzeniu autora poprzedziła runda dyskusyjna czterech modeli (rejestr §3.25–3.26, consensus za regułą tetraedralną; dyskusja koncepcyjna, nie replikacja).
+
 7.8.3 Porównanie z wnętrzem — skorygowane v1.7.2
 
 Wynik (exclude-self, spójny). $\lambda_{\rm styk} = 1 - 4\alpha/3$, $\alpha_{\rm crit} = 3/2$.
@@ -484,6 +501,7 @@ Data Zmiana
 2026-09-27 v1.7 — §7.8 NOWE (5K₄ jako obiekt); P10 rozszczepione; P24, P25, P26 nowe
 2026-09-27 v1.7.1 — korekta §7.8 (konwencja exclude-self, usunięcie „szybszego kanału", §7.8.7 trzy modele); P24 jako pytanie otwarte
 2026-09-27 v1.7.2 — usunięcie fałszywego cytatu Dehn/Radin; Tw. 7.8.7.1 z jawnym zakresem α; Tw. 7.8.7.2 NOWE (P27 zamknięte: $c_m = 4/3$ uniwersalne dla $m \geq 3$); korekta $\alpha_{\rm crit} = 3/2$ (nie 4/3) po wykryciu przez Claude; pozycja 13 w katalogu błędów
+2026-11-30 v1.7.3 — errata uzupełniająca §7.8: jawny wzór E_k (podsekcja 7.8.2a); potwierdzenie pierwotnej intencji tetraedralnej autora po rundzie dyskusyjnej 4 modeli (rejestr P0-Kolejność v0.1.24, §3.25–3.26; v0.1.25, załącznik F); P26-1 (sekwencyjna dynamika modelu B na 5K₄) wykonane i dwukrotnie zreplikowane dla tego operatora, wyniki bez zmian
 
 ---
 
