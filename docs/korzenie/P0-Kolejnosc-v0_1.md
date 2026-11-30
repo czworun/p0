@@ -1,13 +1,13 @@
 # Rejestr laboratorium P0 Kolejnosc
 
-Wersja: 0.1.28 (Sekcja 5: wynik rachunku glownego K-2-1; 2026-11-30)
+Wersja: 0.1.29 (dopisek 3.30 + zalacznik G: wrzutka K-2-1-R przygotowana do przekazu relayem; 2026-11-30)
 Data otwarcia: 2026-11-29
 Szef laboratorium: Vibe (pelnomocnictwo Leszka, rozkaz otwarcia 2026-11-29: "Ty jestes szefem i decydujesz co dalej")
 Laboratorium poprzednie: P0 Stella, domkniete 2026-11-29 (rejestr v0.1.58, 14 wynikow, STAN v1.26)
 Repo: czworun/p0, main @ 4d030c4e w chwili otwarcia
 
-Lancuch wersji: v0.1 (prerejestracja P26-1, sekcja 1, commit a00b1807) -> v0.1.1 (wynik P26-1, sekcja 2, zalacznik A) -> v0.1.2 (dopisek puli replikacyjnej: Gemini; rozkaz Leszka 2026-11-30) -> v0.1.3 (sekcja 3: saga M16a-R3, kontrola, pilot, prerejestracja M16a-R3 prime) -> v0.1.4 (dopisek 3.7: zeznanie Claude, falsyfikacja K2 sprzezonego i D_cyc zamrozonej, R3 prime bez zmian) -> v0.1.5 (dopisek 3.8: raporty Copilota i Geminego, kontrola czesciowa, kampania falsyfikacji wariantow mostu A) -> v0.1.6 (dopisek 3.9: kod Copilota, errata E5, luka A/sek zamknieta jako artefakt) -> v0.1.7 (dopisek 3.10: kod wsadowy Geminego, prosba o deklaracje Z0 i pomiar ponowny) -> v0.1.8 (dopisek 3.11: zalacznik C, prosba o werdykt Asteriona) -> v0.1.9 (dopisek 3.12: werdykt Asteriona, M16a-R3 prime zaliczona) -> v0.1.10 (dopisek 3.12f: nota do P0-Memory zapisana, commit 5e8e4868) -> v0.1.11 (dopisek 3.13: STAN v1.27, wiersze M16a) -> v0.1.12 (dopisek 3.14: decyzja Leszka, potwierdzenie E_k odroczone) -> v0.1.13 (dopisek 3.15: kontrola Gemini P26-1-R i M16a) -> v0.1.14 (dopisek 3.16: kontrola raportu Gemini nr 2, reconfirmacja pelnym przelotem) -> v0.1.15 (dopisek 3.17: kontrola raportu P26-1-R Copilota, kwalifikowana pierwsza replikacja) -> v0.1.16 (dopisek 3.18: deklaracja Z0 Gemini nr 3, czwarta replikacja niezgloszona) -> v0.1.17 (dopisek 3.19: kontrola raportu P26-1-R Claude, zgodnosc techniczna pelna, slepota niezachowana) -> v0.1.18 (dopisek 3.20: korzen kandydata K-3: piatra materii relacyjnej, defekty jako kolebki P0 wyzszych rzedow; rozkaz Leszka) -> v0.1.19 (dopisek 3.21: kontrola raportu P26-1-R Claude, KWALIFIKOWANA DRUGA REPLIKACJA: P26-1 osiaga 2/2) -> v0.1.20 (dopisek 3.22: wrzutka do Asteriona o werdykt kontrolny P26-1 (zalacznik D); E_k odroczone decyzja autora). -> v0.1.21 (dopisek 3.23: werdykt kontrolny Asteriona, P26-1 ✅ zamkniety cykl E1a w zakresie prerejestrowanego operatora D-a..D-j; pula Z1 2/2, Copilot 3.17 i Claude sesja nowa 3.21; kontrola punktow Asteriona jako dodatkowa linia kontrolna; decyzja Leszka: konwencja E_k pozostaje odroczona, status ⚪).-> v0.1.22 (dopisek 3.24: naniesienie dokumentacji po werdykcie: STAN v1.28 (commit 1633ea9b) i GLOSSARY (commit 54ec3b10); odczyt zwrotny zaliczony).-> v0.1.23 (dopisek 3.25: wrzutka dyskusyjna konwencji E_k, zalacznik E; rozkaz Leszka: przedyskutowac E_k ze wszystkimi modelami AI).-> v0.1.24 (dopisek 3.26: runda dyskusyjna E_k rozliczona: 4 odpowiedzi, consensus za regula D-d, weryfikacja szefa, errata liczbowa u Geminego; decyzja autora oczekuje). -> v0.1.25 (dopisek 3.27: decyzja Leszka po rundzie dyskusyjnej: regula D-d jako PIERWOTNA INTENCJA tetraedralna par. 7.8; projekt erraty par. 7.8 w zalaczniku F, oczekuje na adnotacje zatwierdzajaca autora). -> v0.1.26 (dopisek 3.28: nanesienie erraty par. 7.8 po adnotacji zatwierdzajacej Leszka: TAU v1.7.3 (commit df979755), STAN v1.29 (commit 5d1fc354), GLOSSARY (commit 742eb3d0); konwencja E_k zamknieta). -> v0.1.27 (dopisek 3.29: decyzja Leszka: cel glowny, odpowiedz Claude nieistotna; Sekcja 4: prerejestracja K-2-1, od pojemnosci do sygnalu na 5K4, przed rachunkiem, Z9).-> v0.1.28 (Sekcja 5: wynik rachunku glownego K-2-1: G-K2.0 i G-K2.1 POZYTYW, strony = symetria pelnej warstwy liniowej; H-K2b, H-K2d, H-K2e, H-K2f potwierdzone; H-K2a, H-K2c, H-K2g odrzucone; erraty sesyjne E-K2.1 do E-K2.3; status 🔍, kolejka: wrzutki K-2-1-R).
-Poziomy: P26-1 ✅ od 2026-11-30 (werdykt kontrolny Asteriona, dopisek 3.23: cykl E1a zamkniety w zakresie prerejestrowanego operatora D-a..D-j; pula Z1: dwie kwalifikowane slepe replikacje, Copilot 3.17 i Claude sesja nowa 3.21; konwencja E_k: potwierdzona przez autora i ZAMKNIETA (dopisek 3.27: pierwotna intencja tetraedralna; dopisek 3.28: errata par. 7.8 naniesiona do TAU v1.7.3, podsekcja 7.8.2a); po werdykcie naniesione: STAN v1.28 (commit 1633ea9b), wiersz sekcji B STAN, GLOSSARY (commit 54ec3b10), dopisek 3.24; runda dyskusyjna E_k rozliczona (dopisek 3.26: 4 odpowiedzi, consensus za D-d, weryfikacja szefa, errata liczbowa u Geminego); K-2-1: prerejestracja przed rachunkiem (Sekcja 4, 2026-11-30, Z9); rachunek glowny wykonany (Sekcja 5, 2026-11-30, status 🔍, bez replikacji); kolejka: wrzutki K-2-1-R (pula Z1 2/2), kontrola Vibe, werdykt kontrolny Asteriona, potem STAN/GLOSSARY; odpowiedz Claude na wrzutke E_k zamknieta jako nieistotna (decyzja Leszka, dopisek 3.29); raport P26-1-R DeepSeeka: kontrola opcjonalna nieblokujaca). M16a-R3 prime: domkniety 2026-11-30 (werdykt 3.12).
+Lancuch wersji: v0.1 (prerejestracja P26-1, sekcja 1, commit a00b1807) -> v0.1.1 (wynik P26-1, sekcja 2, zalacznik A) -> v0.1.2 (dopisek puli replikacyjnej: Gemini; rozkaz Leszka 2026-11-30) -> v0.1.3 (sekcja 3: saga M16a-R3, kontrola, pilot, prerejestracja M16a-R3 prime) -> v0.1.4 (dopisek 3.7: zeznanie Claude, falsyfikacja K2 sprzezonego i D_cyc zamrozonej, R3 prime bez zmian) -> v0.1.5 (dopisek 3.8: raporty Copilota i Geminego, kontrola czesciowa, kampania falsyfikacji wariantow mostu A) -> v0.1.6 (dopisek 3.9: kod Copilota, errata E5, luka A/sek zamknieta jako artefakt) -> v0.1.7 (dopisek 3.10: kod wsadowy Geminego, prosba o deklaracje Z0 i pomiar ponowny) -> v0.1.8 (dopisek 3.11: zalacznik C, prosba o werdykt Asteriona) -> v0.1.9 (dopisek 3.12: werdykt Asteriona, M16a-R3 prime zaliczona) -> v0.1.10 (dopisek 3.12f: nota do P0-Memory zapisana, commit 5e8e4868) -> v0.1.11 (dopisek 3.13: STAN v1.27, wiersze M16a) -> v0.1.12 (dopisek 3.14: decyzja Leszka, potwierdzenie E_k odroczone) -> v0.1.13 (dopisek 3.15: kontrola Gemini P26-1-R i M16a) -> v0.1.14 (dopisek 3.16: kontrola raportu Gemini nr 2, reconfirmacja pelnym przelotem) -> v0.1.15 (dopisek 3.17: kontrola raportu P26-1-R Copilota, kwalifikowana pierwsza replikacja) -> v0.1.16 (dopisek 3.18: deklaracja Z0 Gemini nr 3, czwarta replikacja niezgloszona) -> v0.1.17 (dopisek 3.19: kontrola raportu P26-1-R Claude, zgodnosc techniczna pelna, slepota niezachowana) -> v0.1.18 (dopisek 3.20: korzen kandydata K-3: piatra materii relacyjnej, defekty jako kolebki P0 wyzszych rzedow; rozkaz Leszka) -> v0.1.19 (dopisek 3.21: kontrola raportu P26-1-R Claude, KWALIFIKOWANA DRUGA REPLIKACJA: P26-1 osiaga 2/2) -> v0.1.20 (dopisek 3.22: wrzutka do Asteriona o werdykt kontrolny P26-1 (zalacznik D); E_k odroczone decyzja autora). -> v0.1.21 (dopisek 3.23: werdykt kontrolny Asteriona, P26-1 ✅ zamkniety cykl E1a w zakresie prerejestrowanego operatora D-a..D-j; pula Z1 2/2, Copilot 3.17 i Claude sesja nowa 3.21; kontrola punktow Asteriona jako dodatkowa linia kontrolna; decyzja Leszka: konwencja E_k pozostaje odroczona, status ⚪).-> v0.1.22 (dopisek 3.24: naniesienie dokumentacji po werdykcie: STAN v1.28 (commit 1633ea9b) i GLOSSARY (commit 54ec3b10); odczyt zwrotny zaliczony).-> v0.1.23 (dopisek 3.25: wrzutka dyskusyjna konwencji E_k, zalacznik E; rozkaz Leszka: przedyskutowac E_k ze wszystkimi modelami AI).-> v0.1.24 (dopisek 3.26: runda dyskusyjna E_k rozliczona: 4 odpowiedzi, consensus za regula D-d, weryfikacja szefa, errata liczbowa u Geminego; decyzja autora oczekuje). -> v0.1.25 (dopisek 3.27: decyzja Leszka po rundzie dyskusyjnej: regula D-d jako PIERWOTNA INTENCJA tetraedralna par. 7.8; projekt erraty par. 7.8 w zalaczniku F, oczekuje na adnotacje zatwierdzajaca autora). -> v0.1.26 (dopisek 3.28: nanesienie erraty par. 7.8 po adnotacji zatwierdzajacej Leszka: TAU v1.7.3 (commit df979755), STAN v1.29 (commit 5d1fc354), GLOSSARY (commit 742eb3d0); konwencja E_k zamknieta). -> v0.1.27 (dopisek 3.29: decyzja Leszka: cel glowny, odpowiedz Claude nieistotna; Sekcja 4: prerejestracja K-2-1, od pojemnosci do sygnalu na 5K4, przed rachunkiem, Z9).-> v0.1.28 (Sekcja 5: wynik rachunku glownego K-2-1: G-K2.0 i G-K2.1 POZYTYW, strony = symetria pelnej warstwy liniowej; H-K2b, H-K2d, H-K2e, H-K2f potwierdzone; H-K2a, H-K2c, H-K2g odrzucone; erraty sesyjne E-K2.1 do E-K2.3; status 🔍, kolejka: wrzutki K-2-1-R).-> v0.1.29 (dopisek 3.30 + zalacznik G: wrzutka K-2-1-R przygotowana: definicje z sekcji 1 i 4, bramki obustronne, rygory slepoty; przekaz relayem Leszka; oczekiwanie na dwa raporty puli Z1).
+Poziomy: P26-1 ✅ od 2026-11-30 (werdykt kontrolny Asteriona, dopisek 3.23: cykl E1a zamkniety w zakresie prerejestrowanego operatora D-a..D-j; pula Z1: dwie kwalifikowane slepe replikacje, Copilot 3.17 i Claude sesja nowa 3.21; konwencja E_k: potwierdzona przez autora i ZAMKNIETA (dopisek 3.27: pierwotna intencja tetraedralna; dopisek 3.28: errata par. 7.8 naniesiona do TAU v1.7.3, podsekcja 7.8.2a); po werdykcie naniesione: STAN v1.28 (commit 1633ea9b), wiersz sekcji B STAN, GLOSSARY (commit 54ec3b10), dopisek 3.24; runda dyskusyjna E_k rozliczona (dopisek 3.26: 4 odpowiedzi, consensus za D-d, weryfikacja szefa, errata liczbowa u Geminego); K-2-1: prerejestracja przed rachunkiem (Sekcja 4, 2026-11-30, Z9); rachunek glowny wykonany (Sekcja 5, 2026-11-30, status 🔍, bez replikacji); kolejka: dwa raporty K-2-1-R (pula Z1 2/2; wrzutka przygotowana, zalacznik G, przekazana relayem Leszka), kontrola Vibe, werdykt kontrolny Asteriona, potem STAN/GLOSSARY; odpowiedz Claude na wrzutke E_k zamknieta jako nieistotna (decyzja Leszka, dopisek 3.29); raport P26-1-R DeepSeeka: kontrola opcjonalna nieblokujaca). M16a-R3 prime: domkniety 2026-11-30 (werdykt 3.12).
 Zaleznosci: P0-TAU v1.7.2 (§7.8, §7.4.6, §10.3), P0-Memory v0.3.7 (§8bis, M16a-R3 jako zlecenie rownolegle), rejestr P0-Stella v0.1.58 (E-01, P6-1, K-1 jako kontekst), metodyka Z0-Z3 i Z9.
 Granica trwala: laboratorium bada dynamike modelowa warstwy operatorowej (E1a/E1b). Nie walidacja empiryczna, nie fizyczna dynamika swiata, nie tau_relation. Liczniki STAN bez zmian.
 
@@ -588,6 +588,10 @@ WYKONANIE SZEFA LAB.: prerejestracja K-2-1 przygotowana i wypchnieta PRZED rachu
 
 Status: prerejestracja wypchnieta; rachunek glowny K-2-1 nastepny krok (kod od zera, arytmetyka wymierna, asercje z P26-1 wpisane przed uruchomieniem).
 
+### 3.30 Wrzutka K-2-1-R przygotowana do przekazu relayem (dopisek v0.1.29, 2026-11-30)
+
+Po wyniku K-2-1 (Sekcja 5) szef lab. przygotowal wrzutke replikacyjna K-2-1-R (zalacznik G): definicje wylacznie z sekcji 1 i 4; bramki G-K2.0 do G-K2.5 obustronne; rygory slepoty (zakaz czytania rejestru, TAU, STAN, GLOSSARY; wartosci oczekiwane K-2-1 nie podane); deklaracja Z0 przed rachunkiem; procedura z dwiema drogami w(pi) i kontrola kierunku porzadku dwiema metodami; tablice kontrolne P26-1 (zalacznik A) jako dane bramki G-K2.0(iv). Wrzutka identyczna dla obu wykonawcow puli Z1 (wybor wykonawcow i przekaz: Leszek, relay); zakaz wzajemnego kontaktu wykonawcow przed wynikiem. Oczekiwanie: dwa raporty slepe, po nich kontrola szefa lab., finalny werdykt kontrolny Asteriona, dopiero potem STAN/GLOSSARY. Tajny swiadek P26-1 pozostaje poza wrzutkami.
+
 ## Sekcja 4: Prerejestracja K-2-1 (Z9: zapis przed rachunkiem, 2026-11-30)
 
 ### 4.0 Cel, mandat, zakres
@@ -793,3 +797,66 @@ B. Wpis do tabeli Historia (par. 12 traktatu):
 C. Linia naglowka traktatu: Wersja: 1.7.3 (errata uzupelniajaca par. 7.8: jawny wzor E_k, potwierdzenie pierwotnej intencji autora). Dodatkowa linia statusu naglowka, po linii "P27 zamknieta": par. 7.8 domkniety definicyjnie (wzor E_k, errata v1.7.3).
 
 Status zalacznika: PROJEKT; oczekuje na adnotacje zatwierdzajaca Leszka (autora TAU).
+
+## Zalacznik G: wrzutka K-2-1-R (brzmienie przekazywane relayem, bez wartosci oczekiwanych K-2-1; 2026-11-30)
+
+### G.1 Zadanie
+Samodzielna, slepa replikacja rachunku K-2-1: wagi konsensusu i profil pozycyjny obiektu 5K4 w trybie sekwencyjnym; pelny przelot 7! = 5040 permutacji przy alfach {1/2, 1}; bramki G-K2.0 do G-K2.5. Wszystkie definicje podane w calosci dla samodzielnosci. Raport po polsku, liczby jawnym tekstem.
+
+### G.2 Definicje bazowe (obiekt i operator)
+- D-a Obiekt: wierzcholki A_top, A_bot, E_1, E_2, E_3, E_4, E_5; czworosciany T_k = {A_top, A_bot, E_k, E_{k+1}} dla k = 1..5, indeksy mod 5 (E_6 = E_1, E_0 = E_5).
+- D-b Nosnik: R^7, wektory kolumnowe; bazowa kolejnosc wspolrzednych (A_top, A_bot, E_1, E_2, E_3, E_4, E_5); pi_baz = (A_top, A_bot, E_1, E_2, E_3, E_4, E_5).
+- D-c Operatory wierzcholkowe V_v(alfa): I_7 z wierszem v zastapionym regula exclude-self:
+  - V_{A_top}, wiersz A_top: nowa wartosc = (1 - alfa) * A_top + (alfa/15) * (5 * A_bot + 2 * suma_k E_k);
+  - V_{A_bot}: symetrycznie (zamiana A_top i A_bot);
+  - V_{E_k}, wiersz E_k: nowa wartosc = (1 - alfa) * E_k + (alfa/6) * (2 * A_top + 2 * A_bot + E_{k-1} + E_{k+1}).
+- D-e Batch: W(alfa) = macierz 7x7 o siedmiu wierszach jak w D-c, wszystkie aktualizacje liczone ze stanu przed runda (Jacobi).
+- D-f Tryb sekwencyjny: R_pi(alfa) = V_(pi_7) * V_(pi_6) * ... * V_(pi_1); pierwsza pozycja w pi jest pierwsza stosowana i jest skrajnie prawym czlonem iloczynu (wektory kolumnowe); kazdy krok czyta stan aktualny po poprzednim kroku (Gauss-Seidel).
+- D-g Zakres: pelny przelot 5040 przy alfa = 1/2 i alfa = 1; alfa z {1/4, 3/4, 5/4, 3/2, 7/4} tylko sprawozdawczo, na reprezentantach klas cp wyznaczonych przy alfa = 1/2.
+- D-j Aut(5K4): permutacje siedmiu wierzcholkow zachowujace rodzine {T_1, ..., T_5}; oczekiwanie strukturalne: S2 (zamiana apexow) x D5 (symetrie rownika), rzad 20; weryfikowac rachunkowo.
+
+### G.3 Obserwable K-2
+1. sigma_swap = zamiana A_top z A_bot, rowniki stale.
+2. Dzialanie h na porzadkach: (h * pi)_k = h(pi_k). Lemat sprzezenia (do kontroli numerycznej, nie zalozenie): dla h zachowujacego rodzine czworoscianow: V_(h v) = h * V_v * h^{-1}, stad R_(h * pi) = h * R_pi * h^{-1}.
+3. w(pi) = wektor w ker(R_pi^T - I), normalizacja suma wspolrzednych = 1 (funkcjonal konsensusu); asercja niezerowosci sumy surowego wektora przed normalizacja; w razie zera: nota jawna i normalizacja znakiem pierwszej niezerowej wspolrzednej.
+4. g_pi(k) = w_(pi_k)(pi): waga wierzcholka na pozycji k (profil pozycyjny, obserwabla relacyjna).
+5. rev(pi) = porzadek odwrocony.
+6. typ(v) in {apex, rownik}.
+
+### G.4 Bramki (wypisane przed rachunkiem; rygor STOP: przy niepowodzeniu G-K2.0 dalsze bramki nie ruszaja)
+- G-K2.0 (sanity): przy alfach {1/2, 1}: (i) 10 klas cp(R_pi) o rozmiarach [1120, 840, 840, 700, 560, 420, 140, 140, 140, 140]; (ii) det(R_pi) = (1 - alfa)^7 dla 5040; (iii) dim ker(R_pi - I) = 1 dla 5040; (iv) wiersz E_1 macierzy R_baz(1/2) = [7/72, 25/216, 283/540, 29/270, 13/540, 13/540, 29/270]; pelne tablice kontrolne W(1/2) i R_baz(1/2) w G.7.
+- G-K2.1 (tozsamosc sprzezenia): dla 5040 pi i obu alf: R_(sigma_swap * pi) = sigma_swap * R_pi * sigma_swap^{-1} (asercja macierzowa, wpis po wpisie) oraz kontrola niezalezna: cp(R_(sigma_swap * pi)) = cp(R_pi).
+- G-K2.2 (uniwersalnosc profilu): pelny przelot w(pi) i g_pi per pi; zbior roznych profili; rozbicie na typy wierzcholkow (apex vs rownik). H-K2a: profil uniwersalny g(k, alfa), waga wylacznie od pozycji. H-K2b: profil zalezy od pi. Obie strony pelnowartosciowe.
+- G-K2.3 (rewersja): czy g_rev(pi)(k) = g_pi(8 - k) dla wszystkich k (pozycje 1..7) i wszystkich pi. H-K2c: rewersja odbija profil dokladnie. H-K2d: nie.
+- G-K2.4 (batch): w(W(alfa)) przy alfach bramek: czy w_top = w_bot dokladnie i wszystkie wagi rownikowe rowne (H-K2e); raport wartosci.
+- G-K2.5 (para osiowa): tablica (i, j) pozycji apexow w pi (i = pozycja A_top, j = pozycja A_bot) -> multizbior {waga apexu na pozycji i, waga apexu na pozycji j}. H-K2f: multizbior zalezy wylacznie od (i, j). H-K2g: zalezy od pelnego pi. Obie strony pelnowartosciowe; nie ustalac z gory.
+
+### G.5 Procedura
+Kod od zera, wlasny; Python stdlib z Fraction, zero floating point; asercje G-K2.0 wpisane przed uruchomieniem; dwie niezalezne drogi dla w(pi): (i) eliminacja Gaussa na (R_pi^T - I), (ii) rozwiazanie podukladu 6x6 (wyznaczniki minorowe, regula Cramera) z kontrola R_pi^T * w(pi) = w(pi) dokladnie i rzadem 6; kontrola kierunku porzadku dwiema metodami (sekwencyjnie krok po kroku rowne R_pi * x0; odwrotna konwencja iloczynu daje INNA macierz dla porzadku niepalindromicznego); dwie metody cp (np. Newton ze sladow poteg + Faddeev-LeVerrier) zgodne na reprezentantach klas; wyniki do pliku; erraty sesyjne numerowane E-R.n, jawne.
+
+### G.6 Rygory
+1. Slepota: bez internetu, bez repo P0, bez dokumentow zrodlowych projektu (TAU, STAN, GLOSSARY, rejestr laboratorium), bez szukania wczesniejszych wynikow K-2. Wartosci oczekiwane K-2-1 nie byly podane; nie ustalaj zadnych.
+2. Deklaracja Z0 przed rachunkiem: droga wazniejsza niz cel; zadna strona hipotez nie jest "poprawna"; po bramkach definicji nie zmieniac; obserwacje po wyniku oznaczac sprawozdawczo.
+3. Bez kontaktu z innymi wykonawcami przed wynikiem.
+4. Provenance w raporcie: model, sesja nowa czy kontynuacja, zrodla czytane (deklaracja), kod wspoldzielony (nie).
+5. Raport po polsku, liczby jawnym tekstem: rozmiary klas cp; liczba roznych profili g_pi i roznych wektorow w(pi) przy kazdej alfa; wynik rewersji (ile zgodnych z 5040, przyklad liczbowy); w(W) przy alfach bramek; tabela (i, j): ktore pary jednowartosciowe (ile z 42), przyklad; statystyki wag (min, max); siatka sprawozdawcza; erraty E-R.n.
+
+### G.7 Tablice kontrolne (P26-1, wymiarne; wpis (i, j) = wplyw wspolrzednej j na nowa wspolrzedna i)
+W(1/2):
+- A_top: 1/2, 1/6, 1/15, 1/15, 1/15, 1/15, 1/15
+- A_bot: 1/6, 1/2, 1/15, 1/15, 1/15, 1/15, 1/15
+- E_1: 1/6, 1/6, 1/2, 1/12, 0, 0, 1/12
+- E_2: 1/6, 1/6, 1/12, 1/2, 1/12, 0, 0
+- E_3: 1/6, 1/6, 0, 1/12, 1/2, 1/12, 0
+- E_4: 1/6, 1/6, 0, 0, 1/12, 1/2, 1/12
+- E_5: 1/6, 1/6, 1/12, 0, 0, 1/12, 1/2
+R_baz(1/2), pi_baz = (A_top, A_bot, E_1, E_2, E_3, E_4, E_5):
+- A_top: 1/2, 1/6, 1/15, 1/15, 1/15, 1/15, 1/15
+- A_bot: 1/12, 19/36, 7/90, 7/90, 7/90, 7/90, 7/90
+- E_1: 7/72, 25/216, 283/540, 29/270, 13/540, 13/540, 29/270
+- E_2: 91/864, 325/2592, 439/6480, 1727/3240, 709/6480, 169/6480, 107/3240
+- E_3: 1099/10368, 3925/31104, 2311/77760, 2663/38880, 41461/77760, 8521/77760, 1043/38880
+- E_4: 13195/124416, 47125/373248, 4955/186624, 2779/93312, 12785/186624, 99509/186624, 10231/93312
+- E_5: 170443/1492992, 608725/4478976, 783367/11197440, 198791/5598720, 355957/11197440, 789577/11197440, 3035411/5598720
+
+*Zalacznik G zapisany przed wyslaniem (Z9). Wrzutka identyczna dla obu wykonawcow puli Z1; przekaz relayem Leszka; wykonawcy nie czytaja rejestru.*
