@@ -1,12 +1,12 @@
 # Rejestr laboratorium P0 Kolejnosc
 
-Wersja: 0.1.3 (dopisek: sekcja 3, saga M16a-R3 i prerejestracja M16a-R3 prime; relay Leszka 2026-11-30)
+Wersja: 0.1.4 (dopisek 3.7: zeznanie Claude, zamkniecie diagnostyki mostu A; relay Leszka 2026-11-30)
 Data otwarcia: 2026-11-29
 Szef laboratorium: Vibe (pelnomocnictwo Leszka, rozkaz otwarcia 2026-11-29: "Ty jestes szefem i decydujesz co dalej")
 Laboratorium poprzednie: P0 Stella, domkniete 2026-11-29 (rejestr v0.1.58, 14 wynikow, STAN v1.26)
 Repo: czworun/p0, main @ 4d030c4e w chwili otwarcia
 
-Lancuch wersji: v0.1 (prerejestracja P26-1, sekcja 1, commit a00b1807) -> v0.1.1 (wynik P26-1, sekcja 2, zalacznik A) -> v0.1.2 (dopisek puli replikacyjnej: Gemini; rozkaz Leszka 2026-11-30) -> v0.1.3 (sekcja 3: saga M16a-R3, kontrola, pilot, prerejestracja M16a-R3 prime).
+Lancuch wersji: v0.1 (prerejestracja P26-1, sekcja 1, commit a00b1807) -> v0.1.1 (wynik P26-1, sekcja 2, zalacznik A) -> v0.1.2 (dopisek puli replikacyjnej: Gemini; rozkaz Leszka 2026-11-30) -> v0.1.3 (sekcja 3: saga M16a-R3, kontrola, pilot, prerejestracja M16a-R3 prime) -> v0.1.4 (dopisek 3.7: zeznanie Claude, falsyfikacja K2 sprzezonego i D_cyc zamrozonej, R3 prime bez zmian).
 Poziomy: P26-1 @ 🔍 od 2026-11-29 (sesja otwarcia); ✅ wymaga dwoch replikacji kwalifikowanych (pula: Claude, Copilot, Gemini; rozszerzenie rozkazem Leszka 2026-11-30, DeepSeek i Claude w przerwie; wrzutki P26-1-R dostarczone do relayu 2026-11-30) i finalnego werdyktu kontrolnego Asteriona; STAN i GLOSSARY nietkniete przed werdyktem.
 Zaleznosci: P0-TAU v1.7.2 (§7.8, §7.4.6, §10.3), P0-Memory v0.3.7 (§8bis, M16a-R3 jako zlecenie rownolegle), rejestr P0-Stella v0.1.58 (E-01, P6-1, K-1 jako kontekst), metodyka Z0-Z3 i Z9.
 Granica trwala: laboratorium bada dynamike modelowa warstwy operatorowej (E1a/E1b). Nie walidacja empiryczna, nie fizyczna dynamika swiata, nie tau_relation. Liczniki STAN bez zmian.
@@ -262,3 +262,11 @@ Nota bez warunku STOP: K2 jest z konstrukcji obojetne na kolejnosc krawedzi; moz
 - Przy niepowodzeniu bramki: STOP i raport, macierzy nie licz. Po bramkach definicji nie zmieniac.
 
 *Zalacznik B zapisany przed wyslaniem do wykonawcow (Z9). Sekcja 3 zapisana po kontroli i pilocie szefa lab., przed rachunkiem wykonawcow.*
+
+### 3.7 Zeznanie Claude i zamkniecie diagnostyki mostu A (dopisek v0.1.4, 2026-11-30)
+Relay Leszka od Claude (wykonawca oryginalu M16a): (a) most A w oryginale = Gauss-Seidel, R4 = M3 M2 M1 M0 (wierzcholki po kolei, kazdy nastepny widzi uaktualnione poprzednie), to samo R4 co E-01, widmo 1; 0,1347; 0,1533 +- 0,0740i; wariant taktowy nie wystepuje w notatkach; (b) proba oryginalu = dwie reguly referencji K2 startujace z tego samego D0 (staly sign(D0) kontra biezy sign(D_t)), nie para z perturbacja; (c) kandydat na reszte rozbieznosci A/sekwencyjne: K2 sekwencyjne czyta referencje live z czesciowo poprawionego wektora. Claude nie potwierdza konkretnej linii implementacji (kod utracony), wnosi z notatek.
+Weryfikacja szefa lab. (2026-11-30):
+1. Widmo R4 z portu: 1; 0,134711; 0,153348 +- 0,073993i. Zgodne z zeznaniem do 4 miejsc po przecinku. Most A portu i biblioteki = oryginal; wariant taktowy z sekcji 3.5 byl prowadnica falszywa, teraz odformalony tez zeznaniem (2).
+2. Kandydat (c) przetestowany: sprzezone K2 w stylu Alchemy (rozsuniecie do progu ruchem wierzcholkow; dla krawedzi e=(i,j) z |D_e| < 1: c = (1 - |D_e|)/2, u = sign(REF_e), x_i += c*u, x_j -= c*u; w jezyku D: spill 2cu na krawedzi e i cu na 4 krawedziach sasiadnich; wsadowe: warunki i referencje z pelnego zrzutu, ruchy naraz; sekwencyjne: w miejscu po krawedziach e0..e5, warunek i referencja live z czesciowo poprawionego wektora; proba = para O/O prime z tego samego D0). Wyniki (3 x 500 prob): przy referencji O prime z D_next: A/batch 42,1, A/seq 40,0, B/batch 29,0, B/seq 36,7; przy referencji z D_cur: A/batch 4,8, A/seq 40,0, B/batch 14,7, B/seq 36,7 procent. KANDYDAT FALSZYWY we wszystkich komorkach (oryginal: 0,71/67,76/7,53/86,11).
+3. Wariant D_cyc zamrozonej z D0 (zamiast przeliczanej co runde, jak opis wrzutki R3 sugerowal): A/batch 0,00, A/seq 59,3, B/batch 7,73, B/seq 87,0 procent. FALSZYWY (A/batch spada do zera, A/seq jeszcze nizej niz biblioteka).
+Rozstrzygniecie: specyfikacja zalacznika B bez zmian (biblioteka v0.1.7 = najlepsze odtworzenie; 3 z 4 komorek zgodne z 8bis.4). Rozbieznosc komorki A/sekwencyjne (62,1 vs 67,76) zapisana jako otwarta na stale: kod oryginalu utracony, przestrzen wariantow przetestowana w calosci (takt, iloczyn odwrocony, K1, K2 sprzezone, D_cyc zamrozona), dalsze zgadywanie bez podstaw empirycznych. Claude deklaruje zgodne z rekomendacja: jako wykonawca oryginalu nie jest niezalezna reka M16a, zostaje w puli P26-1-R. M16a-R3 prime gotowa do relayu bez zmian; hipotezy H1-H3 z sekcji 3.6 bez zmian.
