@@ -831,6 +831,7 @@ Wstepny rachunek kontrolny szefa (czysty Python, Fraction; skrypty efemeryczne, 
 E. WRZUTKA K-3-SOND-R: pelne brzmienie = zalacznik M; przekaz relayem Leszka 1:1 do dwoch wykonawcow puli Z1: Copilot (proba o swieza sesje) i Claude; tresc identyczna, zmienia sie wylacznie adresat; zakaz kontaktu miedzy wykonawcami; kryterium odtwarzalnosci raportow (dop. 3.15-3.16) obowiazuje. Po raportach: kontrola szefa (trzy linie, wzorzec dop. 3.44/3.45), potem wrzutka do Asteriona o rozliczenie sondy, dopiero potem decyzja o prerejestracji K-3-S1.
 
 F. STATUS BEZ ZMIAN: sondaz korzenia K-3 pozostaje sprawozdawczy, jedna reka, zero statusow, zero bramek; Z9 nietkniete; STAN, GLOSSARY i INDEKS nietkniete; liczniki STAN 1/8 i 0/8 bez zmian. Kolejka: (1) przekaz zalacznika M relayem do obu wykonawcow; (2) dwa slepe raporty K-3-SOND-R; (3) kontrola szefa; (4) werdykt kontrolny Asteriona o sondzie; (5) decyzja: prerejestracja K-3-S1 albo poprawka korzenia. Obserwable fazowe STALK zawieszone bez zmian.
+
 ### Dopisek 3.49: kontrola pierwszego raportu K-3-SOND-R (Claude): KWALIFIKOWANA PIERWSZA REPLIKACJA sondy, pula Z1 1/2 (szef lab., 2026-12-02)
 
 A. Podstawa. Relay Leszka 2026-12-02: pierwszy slepy raport K-3-SOND-R od Claude (Sonnet 5.5) z dolaczonym skryptem k3sond_r.py (czysty Python, fractions; 113 linii). Wrzutka = zalacznik M (dop. 3.48), przekaz relayem 1:1.
