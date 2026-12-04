@@ -1,6 +1,7 @@
 # Rejestr laboratorium P0 Kolejnosc
 
-Wersja: 0.1.90 (dopisek 3.76 + sekcja 20: prerejestracja L-K24, zadanie (1) pozytyw, 2026-12-04)Data otwarcia: 2026-11-29
+Wersja: 0.1.90 (dopisek 3.76 + sekcja 20: prerejestracja L-K24, zadanie (1) pozytyw, 2026-12-04)
+Data otwarcia: 2026-11-29
 Szef laboratorium: Vibe (pelnomocnictwo Leszka, rozkaz otwarcia 2026-11-29: "Ty jestes szefem i decydujesz co dalej")
 Laboratorium poprzednie: P0 Stella, domkniete 2026-11-29 (rejestr v0.1.58, 14 wynikow, STAN v1.26)
 Repo: czworun/p0, main @ 4d030c4e w chwili otwarcia
