@@ -1,6 +1,6 @@
 # Rejestr laboratorium P0 Kolejnosc
 
-Wersja: 0.1.116 (rachunek glowny L-CYC-1: Sekcja 25 + Dopisek 3.102; bramki rozstrzygniete; erraty E-V.4, E-V.5; 2026-12-05)
+Wersja: 0.1.117 (wrzutka L-CYC-1-R: Zalacznik AA + Dopisek 3.103, bezosobowa, pula Z1; 2026-12-05)
 Data otwarcia: 2026-11-29
 Szef laboratorium: Vibe (pelnomocnictwo Leszka, rozkaz otwarcia 2026-11-29: "Ty jestes szefem i decydujesz co dalej")
 Laboratorium poprzednie: P0 Stella, domkniete 2026-11-29 (rejestr v0.1.58, 14 wynikow, STAN v1.26)
@@ -3367,3 +3367,36 @@ Wyniki jednej reki (szef lab.), kandydackie; zero statusow; STAN/GLOSSARY/INDEKS
 
 ### Dopisek 3.102: RACHUNEK GLOWNY L-CYC-1 WYKONANY; BRAMKI ROZSTRZYGNIETE (H-A4, H-A6, H-A7, H-A10, H-B2, H-C1); ERRATY E-V.4 I E-V.5 (szef lab. Vibe, 2026-12-05)
 Wyniki rachunku glownego odnogi L-CYC-1 wpisane do Sekcji 25 (prerejestracja: Sekcja 24, commit b4102a85). Rozstrzygniecia bramek: G-A.2: H-A4 (H-A3 odrzucona); G-A.3: H-A6 (H-A5 odrzucona); G-A.4: H-A7 przyjeta; G-A.5: H-A10 przyjeta; G-B: H-B2 (H-B1 odrzucona); G-C: H-C1 przyjeta; T24.1 potwierdzone w calosci (150/102 orbit Aut). Erraty sesyjne jawne: E-V.4 (det V_v = 1 - alfa_v, nie 1; kroki osobliwe przy alfa = 1; L5/L6 pominiete przy alfa = 1; bramki nietkniete) i E-V.5 (zapisowa: 8 konfiguracji, nie 9). Obserwacje post-hoc bez interpretacji: wzor k = (i + j - 1) mod 7 (O-1). Status: jedna reka, kandydackie; kolejka: wrzutka L-CYC-1-R (Zalacznik AA + Dopisek 3.103). Zero zmian statusow; liczniki 1/8 i 0/8 bez zmian.
+
+## Zalacznik AA: WRZUTKA L-CYC-1-R (zadanie bezosobowe dla puli Z1; szef lab. Vibe, 2026-12-05)
+
+### AA.1 Zlecenie
+Niezalezna replikacja rachunku L-CYC-1 na 5K4 (definicje nizej, wylacznie z nich). Wykonawca nie otrzymuje wynikow bramek; raportuje wlasne liczby. Arytmetyka wymierna (Fraction lub rownowazna), zero zmiennopozycyjnego w liczbach wynikowych.
+
+### AA.2 Model i definicje (Z2, jawne)
+Graf 5K4: wezly 0 = A_top, 1 = A_bot, 2..6 = E_1..E_5. Aktualizacja wezla v (krok V_v): macierz tozsamosciowa z wierszem v zastapionym wierszem sredzen: w_v nowe = (1 - alfa_v) w_v + alfa_v (usrednienie wag sasiadow, bez wlasnego wezla). Wiersze:
+- v = 0: [(1 - alfa_0), alfa_0 * 5/15, alfa_0 * 2/15, alfa_0 * 2/15, alfa_0 * 2/15, alfa_0 * 2/15, alfa_0 * 2/15]
+- v = 1: [alfa_1 * 5/15, (1 - alfa_1), alfa_1 * 2/15, alfa_1 * 2/15, alfa_1 * 2/15, alfa_1 * 2/15, alfa_1 * 2/15]
+- v = 2 + k (k = 0..4): alfa_{v} * 2/6 na pozycjach 0 i 1, (1 - alfa_v) na pozycji v, alfa_v * 1/6 na pozycjach 2 + ((k - 1) mod 5) i 2 + ((k + 1) mod 5), zera elsewhere.
+Porzadek pi = permutacja wezlow (v_1, ..., v_7); R_pi = V_{v_7} ... V_{v_1} (pierwsza pozycja dziala pierwsza, skrajnie prawa). Obserwable: O1 = cp(R_pi) (nieuzywana w bramkach tego zadania), O2 = w(pi) = lewy wektor wlasny R_pi dla lambda = 1, normalizacja suma(w) = 1. Aut(5K4): grupa permutacji wezlow spelniajacych P_g V_v P_g^{-1} = V_{g(v)} dla wszystkich v (PS-3); rzad 20 (do samodzielnej weryfikacji brute-force). Dzialanie na w: (g.w)[g(i)] = w[i]. c = przesuniecie cykliczne pozycji o 1 (c^k, k = 0..6); rev = odwrocenie porzadku; tozsamosc rev(c^k pi) = c^{-k} rev(pi). S = {pi : w(rev pi) w orbicie Aut w(c^k pi) dla pewnego k}; F = dopelnienie. k(pi) = k z definicji S (jesli wiele, zapisac jawno); G(pi) = {g w Aut : w(rev pi) = g.w(c^{k(pi)} pi)}. fibra w = zbior porzadkow o tym samym w. K = <c> x Aut (rzad 140). Para pozycji apexow (i, j): rosnaco pozycje wezlow 0 i 1 w pi. Konfiguracje alfa: jednorodne {1/4, 1/2, 3/4, 1, 5/4, 3/2, 7/4} oraz niejednorodna N1 = (1/2, 1/2, 1/4, 1/4, 1/4, 1/4, 1/4) (apexy 1/2, podstawa 1/4).
+
+### AA.3 Kotwice sanity (wartosci znane z zwiadu; sprawdzane PRZED bramkami; rozjazd = STOP + errata)
+Przy alfa = 1/2, R_baz = R_(0,1,2,3,4,5,6): wiersz A_bot = [1/12, 19/36, 7/90, 7/90, 7/90, 7/90, 7/90]; wiersz E_1 = [7/72, 25/216, 283/540, 29/270, 13/540, 13/540, 29/270]; slad = 20678513/5598720. Struktura przy alfa = 1/2 (i przy alfa = 1): 2040 roznych w; fibry o rozmiarach 780x1, 480x2, 420x3, 60x4, 120x5, 120x6, 60x8; S = 3000/5040; k-histogram 520/320/480/440/440/480/320 (k = 0..6); g = id 0; w(rev pi) = w(pi) 0/5040; 7 przesuniec daje 7 roznych w dla 5040/5040; H-CYC2 (w(c^k pi) w orbicie Aut w(pi) dla pewnego k = 1..6) = 0/5040. |Aut| = 20.
+
+### AA.4 Asercje lemata (na probach po 100; rozjazd = STOP + errata)
+(L1) R_{h pi} = P_h R_pi P_h^{-1}; (L2) w(h pi) = h.w(pi); (L3) rev(h pi) = h rev(pi); (L4) c^k (h pi) = h (c^k pi); (L5) R_{c^k pi} = M_k R_pi M_k^{-1} z M_k = V_{v_k} ... V_{v_1}; (L6) w(c^k pi) = normalize(w(pi) V_{v_1}^{-1} ... V_{v_k}^{-1}). Uwaga: det V_v = 1 - alfa_v; przy alfa_v = 1 kroki sa osobliwe i L5/L6 pominac (zapisac jawno w raporcie).
+
+### AA.5 Bramki (obustronne; wyniki NIE podane; raportowac liczby)
+G-A.1: sprawdzic pelnie: (T1) S niezmiennicze na Aut; (T2) k stala na orbitach Aut; (T3) G(h pi) = h G(pi) h^{-1}; (T4) liczba orbit Aut na 5040 porzadkach, ile w S, ile w F. Raport: orbit(y) K = <c> x Aut: liczba, rozmiary, histogram |S przec O|, czy istnieje orbita w calosci w S lub w F.
+G-A.2: dla kazdej fibry w liczba porzadkow z F (fail-per-fibra); hipoteza A: kazda fibra dokladnie 1 fail; hipoteza B: rozklad zmienny (raport pelnego histogramu).
+G-A.3: dla pi w S z c pi w S: czy k(c pi) = k(pi); hipoteza A: zawsze; hipoteza B: wyjatki (raport liczby zgodnych i wyjatkow); raport: liczba pi w S z c pi w S.
+G-A.4: |G(pi)| dla pi w S; hipoteza A: zawsze 1; hipoteza B: nie (raport histogramu); asercja pomocnicza: |G(pi)| = rzedu stabilizatora w(c^{k(pi)} pi) w Aut; raport histogramu stabilizatorow roznych w.
+G-A.5: czy k(pi) jest funkcja pary pozycji apexow (i, j); hipoteza A: tak (raport tabeli para -> k); hipoteza B: nie (raport par z wieloma k).
+G-B: jesli w G-A.2 hipoteza A, to zbieznosc |F| = liczba fibry ma mechanizm transwersalny; jesli hipoteza B, to zbieznosc bez tego mechanizmu (bramka wtorna, bez nowego rachunku).
+G-C: powtorzyc calosc dla 8 konfiguracji alfa (AA.2); hipoteza A: struktura (zbior S, k-map, rozmiary fibry, liczba roznych w wsrod 7 przesuniec, H-CYC2) identyczna we wszystkich; hipoteza B: zmiany (raport per konfiguracja, ktore elementy sie zmieniaja). Kontrola: dla kazdej konfiguracji w niepuste (suma rozna od 0) dla 5040/5040; rozjazd = STOP.
+
+### AA.6 Wymogi raportu
+Raport po polsku, zaczyna sie przedstawieniem wykonawcy (model, wersja, srodowisko) i deklaracja: droga wazniejsza niz cel; replikacja niezalezna; konwencja jawna. Wszystkie liczby jawnymi ulamkami. Erraty wlasne numerowane jawno (przed uzyciem wynikow). Zakres: warstwa operatorowa, 5K4, bez wnioskow o obrotach w przestrzeni fizycznej ani o odbiorie z wnetrza poza rozroznialnoscia przez obserwable. Raportowac czasy przelotow i metode wyznaczania w.
+
+### Dopisek 3.103: WRZUTKA L-CYC-1-R (ZALACZNIK AA) WYPCHNIETA DO PULI Z1 (szef lab. Vibe, 2026-12-05)
+Wrzutka bezosobowa wg wytycznych 3.80: zadanie samoistne (definicje AA.2 w pelni wewnatrz), kotwice wylacznie ze zwiadu 3.100 (AA.3), bramki obustronne bez wartosci oczekiwanych nowych pytan (AA.5, brzmienie zgodne z Sekcja 24), rygory: Fraction, dwie drogi w, kontrola kierunku, asercje lemata, STOP na rozjezdzie kotwic. Poprzednik: commit c54d9a99 (v0.1.116, Sekcja 25 + Dopisek 3.102). Sklad puli Z1: decyzja wlasciciela. Zero statusow; STAN/GLOSSARY/INDEKS nietkniete; liczniki 1/8 i 0/8 bez zmian.
