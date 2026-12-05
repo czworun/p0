@@ -1,6 +1,6 @@
 # Rejestr laboratorium P0 Kolejnosc
 
-Wersja: 0.1.113 (dopisek 3.99: decyzja wlasciciela: luka 2 (sekcja 14 monografii) zostaje bez zmian, relaje do Claude i Asteriona odwolane; luka pozostaje otwarta bezterminowo; zero zmian statusow; 2026-12-05)
+Wersja: 0.1.114 (dopisek 3.100: zwiad L-CYC przyjety do rejestru jako sprawozdawczy, kontrola szefa zaliczona; 2026-12-05)
 Data otwarcia: 2026-11-29
 Szef laboratorium: Vibe (pelnomocnictwo Leszka, rozkaz otwarcia 2026-11-29: "Ty jestes szefem i decydujesz co dalej")
 Laboratorium poprzednie: P0 Stella, domkniete 2026-11-29 (rejestr v0.1.58, 14 wynikow, STAN v1.26)
@@ -3272,3 +3272,25 @@ A. DECYZJA. Wlasciciel (2026-12-05): sekcja 14 monografii zostaje tak jak jest; 
 B. SKUTEK. Luka 2 pozostaje otwarta bezterminowo; jedyna sciezka domkniecia: tekst od autora. Zero akcji oczekujacych przy luce 2; na liczniki i statusy brak wplywu (luka 2 nie jest liczona jako aktywna tura).
 
 C. STATUS I KOLEJKA. Zero zmian statusow; liczniki STAN 1/8 i 0/8 bez zmian; STAN/GLOSSARY/INDEKS nietkniete. Kolejka po odwolaniu relajow: obserwable fazowe STALK, odnoga GEN-2a (nie ruszac), wypelnianie traktatu T-EXT (klaster algebraiczny pierwszy).
+
+### Dopisek 3.100: ZWIAD L-CYC (ODNODA CYKLICZNA) PRZYJETY DO REJESTRU JAKO SPRAWOZDAWCZY; KONTROLA SZEFA ZALICZONA (szef lab. Vibe, 2026-12-05)
+
+A. ZRODLO I DEFINICJE. Przekazowka Claude v2 (relay Leszka, 2026-12-05): odnoga L-CYC, zwiad na 5K4, status sprawozdawczy, jedna reka (Claude), BEZ prerejestracji (Z9 nietkniete; zwiad NIE jest wynikiem laboratorium). Definicje wylacznie z Sekcji 1 rejestru (D-a..D-j, konwencja E_k z erraty TAU v1.7.3): R_pi = V_{v7}...V_{v1}, pierwsza pozycja dziala pierwsza; obserwable O1 = cp(R_pi), O2 = w(pi) (lewy wektor wlasny dla lambda = 1, normalizacja suma = 1); Aut(5K4) = 20 wyliczone brute-force; dzialanie na w: (g.w)[g(i)] = w[i]; arytmetyka wymierna (Fraction); alfa = 1/2 i 1. Decyzja autora (Leszek) wpisana w przekazowce: cykl = kolejnosc dzialania relacji w rundzie (przesuniecie cykliczne pi i odwrocenie), nie ruch po krawedziach grafu. Skrypty: lcyc_5k4_cyc.py (glowny), lcyc_5k4_rozbicie.py (rozbicie H-CYC3; wymaga pierwszego w tym samym katalogu).
+
+B. WYNIKI ZWIADU (identyczne przy alfa = 1/2 i 1; sprawozdawczo, zero statusow, zero bramek):
+- H-CYC1: cp(R_{c(pi)}) = cp(R_pi) dla 5040/5040 (z tozsamosci cp(XY) = cp(YX); bez wartosci nowej; zgodne z niezmiennicznoscia cykliczna zarejestrowana w 3.19).
+- H-CYC2: dla zadnego pi wagi po przesunieciu k = 1..6 nie leza w orbicie Aut wag w(pi): 0/5040; 7 przesuniec (k = 0..6) daje 7 roznych w dla 5040/5040. Przesuniecie cykliczne nie jest obrotem (w sensie obserwabli O2).
+- H-CYC3: w(rev pi) w orbicie Aut w(c^k pi) dla pewnego k: 3000/5040; dla kazdego takiego pi dokladnie jedno k (k = 0: 520, k = 1: 320, k = 2: 480, k = 3: 440, k = 4: 440, k = 5: 480, k = 6: 320), zawsze z g roznym od id (rownosc dokladna w(rev pi) = w(c^k pi) nigdy; w(rev pi) = w(pi) tez 0/5040); 2040 porzadkow poza zasiegiem.
+- Kontrole konwencji przed przelotem: wiersze A_bot i E_1 R_baz(1/2) oraz slad 20678513/5598720 zgodne z zalacznikiem A; 10 klas cp o rozmiarach 1120/840/840/700/560/420/140x4; 2040 roznych w; w niepuste (suma rozna od 0) 5040/5040; fibry w: 780x1, 480x2, 420x3, 60x4, 120x5, 120x6, 60x8.
+- Uwaga obserwacyjna BEZ interpretacji: 3000 = 5040 - 2040 (2040 = liczba roznych w). Moze byc zbieznoscia liczb; nie badane.
+
+C. KONTROLA SZEFA (trzy linie):
+1. RZETELNOSC: skrypty wykonawcy uruchomione 1:1 bez zmian (lcyc_5k4_cyc.py: 25,6 s przy 1/2, 20,8 s przy 1; lcyc_5k4_rozbicie.py przy obu alfa); wydruki zgodne z przekazowka co do wszystkich liczb.
+2. RECONFIRMACJA NIEZALEZNA (kontrola_vibe_zwiad.py; konstrukcja odmienna: R_pi budowana ewolucja bazy kanonicznej zamiast iloczynow macierzy; Aut charakteryzowana PS-3 (P_g V_v P_g^{-1} = V_{g(v)}) krzyzowo z rodzina czworoscianow, 20 = 20; w przez eliminacje ukladu (R^T - I) w = 0 z normalizacja i weryfikacja wR = w; kierunek porzadku dwiema metodami plus kontrola konwencji odwrotnej): wszystkie liczby zwiadu potwierdzone przy OBU alfa (2040 roznych w; fibry 780/480/420/60/120/120/60; H-CYC2 0/5040; H-CYC3 3000/5040 z identycznymi k-zbiorami; g = id 0; k = 0 520; 7 roznych w wsrod przesuniec 5040/5040; w(rev pi) = w(pi) 0).
+3. ERRATY KONTROLI (wlasne, wychwycone asercjami przed uzyciem wynikow, wzorzec jawny): E-V.2 porownanie krotka/lista w tescie PS-3 (asercja zawsze falszywa, wykryta przed rozstrzygnieciem; poprawiona); E-V.3 weryfikacja wR = w czytala zmienna globalna zamiast parametru funkcji (wykryta asercja przy pierwszym przesunieciu; lot w(5040) przeszedl wczesniej, bo zmienna byla wtedy przypisywana poprawnie w tej samej iteracji). Skutek na liczby: zero (asercje kontrolne, nie rachunek).
+
+D. PROCES (uwaga z przekazowki, przyjeta przez szefa lab.): prerejestracja H-CYC2/H-CYC3 w starym brzmieniu bylaby post-hoc (zasada 9; wynik juz znany); prerejestrowane beda NOWE pytania, ktorych wynik nie jest znany: (a) mechanizm dopasowania rewersji (struktura zbioru dopasowan, predykcja k i g z pi bez przelotu), (b) wyjasnienie 3000 vs 2040 albo odrzucenie jako zbieznosci, (c) odpornosc na alfa poza {1/2, 1}, pelna siatka D-h i alfa niejednorodne, (d) analog stelli (kandydat L-CYC-2; operatory stelli bez postaci A_i, L-REV ich nie obejmuje). Zakres i granica: warstwa operatorowa E1a, 5K4, bez wnioskow o obrotach w przestrzeni fizycznej ani o odbiorze z wnetrza poza rozroznialnoscia przez O1/O2; liczniki 1/8 i 0/8 bez zmian.
+
+E. LITERATURA (nie blokuje; material dla bibliotekarza): zwiad wyrywkowy Claude: odwrocenie sweepu = transpozycja macierzy iteracji znane w Kaczmarzu (arXiv:1906.07470 Prop. 2.6; arXiv:2601.07498) i w iloczynach rzutow (Netyanun-Solmon); L-REV (K = C.S, osobliwe S) wyglada na uogolnienie; przed publikacja przeglad zbMATH/MathOverflow.
+
+F. STATUS I KOLEJKA. Zwiad pozostaje sprawozdawczy: jedna reka (Claude) plus kontrola szefa; zero statusow, zero bramek; STAN/GLOSSARY/INDEKS nietkniete; liczniki STAN 1/8 i 0/8 bez zmian. Kolejka: prerejestracja L-CYC-1 (Sekcja 24; pytania (a)-(c), Z9 przed rachunkiem) -> rachunek glowny (Sekcja 25) -> wrzutka L-CYC-1-R puli Z1 (bezosobowa wg wytycznych 3.80; wybor wykonawcow wlasciciela) -> kontrola szefa -> werdykt kontrolny Asteriona -> dopiero STAN/GLOSSARY. Skrypty zwiadu i kontroli w archiwum labu (efemeryczne; odtwarzalne z Sekcji 1 i B-C niniejszego dopisku).
