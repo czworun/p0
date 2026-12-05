@@ -1,6 +1,6 @@
 # Rejestr laboratorium P0 Kolejnosc
 
-Wersja: 0.1.115 (prerejestracja L-CYC-1: Sekcja 24 + Dopisek 3.101, bramki obustronne przed rachunkiem; 2026-12-05)
+Wersja: 0.1.116 (rachunek glowny L-CYC-1: Sekcja 25 + Dopisek 3.102; bramki rozstrzygniete; erraty E-V.4, E-V.5; 2026-12-05)
 Data otwarcia: 2026-11-29
 Szef laboratorium: Vibe (pelnomocnictwo Leszka, rozkaz otwarcia 2026-11-29: "Ty jestes szefem i decydujesz co dalej")
 Laboratorium poprzednie: P0 Stella, domkniete 2026-11-29 (rejestr v0.1.58, 14 wynikow, STAN v1.26)
@@ -3332,3 +3332,38 @@ Prerejestracja: zero wynikow, zero statusow, zero bramek rozstrzygnietych; wszys
 
 ### Dopisek 3.101: PREREJESTRACJA L-CYC-1 (SEKCJA 24) WYPCHNIETA PRZED RACHUNKIEM GLOWNYM; Z9 SPELNIONE (szef lab. Vibe, 2026-12-05)
 Wpis prerejestracji odnogi L-CYC-1: Sekcja 24 (pytania (a)-(c) przekazowki Claude v2: mechanizm dopasowania rewersji, 3000 vs 2040, odpornosc na alfa; bramki G-A.1 do G-C obustronne, wyniki nie znane). Zasada 9: bramki zwiadu H-CYC2/H-CYC3 w starym brzmieniu NIE prerejestrowane (wynik znany z 3.100); liczby zwiadu dozwolone wylacznie jako kotwice sanity (24.4). Poprzednik: commit ee7215e9 (v0.1.114, Dopisek 3.100). Rachunek glowny (Sekcja 25) rozpocznie sie dopiero po niniejszym wpisie. Zero statusow; STAN/GLOSSARY/INDEKS nietkniete; liczniki 1/8 i 0/8 bez zmian.
+
+## Sekcja 25: L-CYC-1 rachunek glowny (wyniki bramek prerejestracji 24; szef lab. Vibe, 2026-12-05)
+
+### 25.0 Provenance i tryb
+Rachunek glowny odnogi L-CYC-1 po prerejestracji (Sekcja 24, Dopisek 3.101, commit b4102a85, v0.1.115; Z9 spelnione: bramki wypchniete przed rachunkiem). Wykonawca: szef lab. (jedna reka); wyniki kandydackie do replikacji puli Z1 (wrzutka L-CYC-1-R, Zalacznik AA). Definicje, bramki i kotwice: wylacznie Sekcja 24 (bez zmian). Skrypt: lcyc1_main.py (archiwum labu, odtwarzalny z Sekcji 1 i 24).
+
+### 25.1 Procedura wykonana
+8 konfiguracji alfa: siatka jednorodna D-h {1/4, 1/2, 3/4, 1, 5/4, 3/2, 7/4} plus niejednorodna N1 = (1/2, 1/2, 1/4, 1/4, 1/4, 1/4, 1/4). Czasy przelotow: 26,7 do 31,4 s na konfiguracje. Kontrole przed bramkami (wszystkie OK): kierunek dwiema metodami plus kontrola konwencji odwrotnej; |Aut| = 20 przez PS-3 (przy N1 jednoczesnie kontrola niezmienniczosci alfa na Aut); kotwice R_baz(1/2): wiersze A_bot, E_1, slad 20678513/5598720; kotwice strukturalne 3.100 przy alfa = 1/2 (2040 roznych w; fibry 780x1, 480x2, 420x3, 60x4, 120x5, 120x6, 60x8; S = 3000/5040; k-histogram 520/320/480/440/440/480/320; g = id 0; w(rev pi) = w(pi) 0; 7 roznych w wsrod przesuniec 5040/5040; H-CYC2 = 0/5040). Asercje lemata 24.2 na probach po 100: L1 do L4 po 100/100 w kazdej konfiguracji; L5 i L6 po 100/100 w 7 konfiguracjach (alfa rozne od 1), przy alfa = 1 pominiete (E-V.4 nizej). D-REC.2: w niepuste (suma rozna od 0) 5040/5040 w kazdej konfiguracji; rzad (R^T - I) = 6 wszedzie; zero przypadkow wielu k w S przy wszystkich konfiguracjach.
+
+### 25.2 Erraty sesyjne (jawne)
+E-V.4 (merytoryczna do 24.2): zapis "det A_i = 1 - K_ii = 1" jest BLEDNY; poprawnie det V_v = 1 - alfa_v (dowod: V_v = I + e_v (r - e_v^T), wiec det = 1 + (r_v - 1) = r_v = 1 - alfa_v); przy alfa = 1 kroki V_v sa osobliwe i L5/L6 (wymagajace M_k^{-1}) sa nieformulowalne; wykryte przez asercje przy konfiguracji alfa = 1 przed odczytem jakichkolwiek bramek; bramki G-A.1 do G-C L5/L6 nie uzywa, wyniki nietkniete; L1 do L4 przy alfa = 1 bez zmian (100/100).
+E-V.5 (zapisowa do 24.4): "9 konfiguracji alfa" powinno byc "8 konfiguracji" (7 jednorodnych + N1); wykonano 8, zgodnie z bramka G-C z 24.3.
+
+### 25.3 Wyniki bramek (konfiguracja kotwiczna alfa = 1/2; identyczne w pozostalych 7 konfiguracjach, patrz G-C)
+G-A.1: twierdzenie T24.1 potwierdzone w calosci: T1 (S niezmiennicze na Aut) i T2 (k stala na orbitach Aut) pelne 5040 x 20 bez rozjazdow; T3 (koniugacja G(h pi) = h G(pi) h^{-1}) pelne na S; T4: 252 orbit Aut po 20, w tym 150 w S i 102 w F (dokladnie 150/102). Raport R-A.1: 36 orbit K = <c> x Aut po 140; histogram |S przec O|: 0 dla 10 orbit, 60 dla 2, 100 dla 12, 140 dla 12; 12 orbit K w calosci w S i 10 orbit K w calosci w F (zadna orbita K nie jest polamana miedzy S i F inaczej niz przez te liczby).
+G-A.2: H-A4 PRZYJETA, H-A3 ODRZUCONA: rozklad fail-per-fibra zmienny: 0 faili dla 960 fibry, 1 dla 320, 2 dla 560, 3 dla 200 (suma faili 320 + 1120 + 600 = 2040 = |F|; liczba fibry 2040); 960 z 2040 fibry nie zawiera zadnego porzadku z F.
+G-A.3: H-A6 PRZYJETA, H-A5 ODRZUCONA: liczba pi w S z c pi w S = 2640 (raport dodatkowy; 360 porzadkow S ma c pi poza S) i dla wszystkich 2640 zachodzi k(c pi) rozne od k(pi) (wyjatki: 2640 z 2640, brak zgodnych).
+G-A.4: H-A7 PRZYJETA: |G(pi)| = 1 dla 3000/3000; asercja pomocnicza |G(pi)| = |stabilizator w(c^k pi) w Aut| bez rozjazdow; histogram stabilizatorow: wszystkie 2040 roznych w ma stabilizator trywialny ({id}: 2040); transformacja g na orbitach Aut zgodna z koniugacja T3.
+G-A.5: H-A10 PRZYJETA: k(pi) jest funkcja pary pozycji apexow (i, j); tabela kompletna: kazda z 21 par ma dokladnie jedno k; pary z wieloma k: 0.
+G-B: H-B2 PRZYJETA, H-B1 ODRZUCONA (bramka wtorna): zbieznosc 3000 = 5040 - 2040 pozostaje bez mechanizmu transwersalnego (H-A3 sfalsyfikowana w G-A.2); rozklad fail-per-fibra {0, 1, 2, 3} nie spelnia "dokladnie jeden fail na fibre".
+G-C: H-C1 PRZYJETA: struktura porzadkowa identyczna we wszystkich 8 konfiguracjach: zbior S jako podzbior 5040 identyczny co do elementu, k-map identyczny, rozmiary fibry identyczne, 7 roznych w wsrod przesuniec {7: 5040} wszedzie, H-CYC2 = 0/5040 wszedzie, 2040 roznych w wszedzie, D-REC.2 5040/5040 wszedzie; alfa niejednorodna N1 bez zmian struktury.
+
+### 25.4 Obserwacje (sprawozdawczo, post-hoc, poza bramkami, bez interpretacji)
+(O-1) wzor k = (i + j - 1) mod 7 (i, j pozycje apexow, rosnaco) zgodny z tabela G-A.5 dla wszystkich 21 par i wszystkich 8 konfiguracji; obserwacja post-hoc, nie bramka.
+(O-2) spojnosc H-A6 z H-A10: przesuniecie c zamienia pare (i, j) na ((i - 2) mod 7) + 1, ((j - 2) mod 7) + 1, wiec przy wzorze (O-1) k(c pi) rozne od k(pi) zawsze; pelny brak zgodnych przypadkow (2640/2640) jest z tym spojny.
+(O-3) 960 fibry bez faili przy jednoczesnych 200 fibry z 3 failami: rozklad fail-per-fibra zmienny w zakresie 0 do 3; struktura fibry (unia orbit Aut przy trywialnych stabilizatorach) nie byla przedmiotem bramek tego cyklu.
+
+### 25.5 Zaleznosci
+Pytanie (a) przekazowki: czescowo rozstrzygniete: k przewidywalne z pi bez przelotu (H-A10; obserwacyjnie wzor O-1), czlonkostwo S nie (mechanizm transwersalny sfalsyfikowany). Pytanie (b): zbieznosc 3000 = 5040 - 2040 bez mechanizmu H-A3 (H-B2). Pytanie (c): odpornosc pelna: siatka D-h i N1 bez zmian struktury (H-C1). Zasieg i granica bez zmian (24.5): warstwa operatorowa E1a, 5K4, bez wnioskow o obrotach fizycznych ani odbiorze z wnetrza poza O1/O2.
+
+### 25.6 Status i kolejka
+Wyniki jednej reki (szef lab.), kandydackie; zero statusow; STAN/GLOSSARY/INDEKS nietkniete; liczniki 1/8 i 0/8 bez zmian do werdyktu Asteriona. Kolejka: wrzutka L-CYC-1-R do puli Z1 (Zalacznik AA + Dopisek 3.103) -> replikacje wykonawcow -> kontrola szefa -> werdykt kontrolny Asteriona -> dopiero STAN/GLOSSARY/INDEKS. Skrypt lcyc1_main.py i logi res_*.json w archiwum labu (efemeryczne; odtwarzalne z Sekcji 1, 24 i 25).
+
+### Dopisek 3.102: RACHUNEK GLOWNY L-CYC-1 WYKONANY; BRAMKI ROZSTRZYGNIETE (H-A4, H-A6, H-A7, H-A10, H-B2, H-C1); ERRATY E-V.4 I E-V.5 (szef lab. Vibe, 2026-12-05)
+Wyniki rachunku glownego odnogi L-CYC-1 wpisane do Sekcji 25 (prerejestracja: Sekcja 24, commit b4102a85). Rozstrzygniecia bramek: G-A.2: H-A4 (H-A3 odrzucona); G-A.3: H-A6 (H-A5 odrzucona); G-A.4: H-A7 przyjeta; G-A.5: H-A10 przyjeta; G-B: H-B2 (H-B1 odrzucona); G-C: H-C1 przyjeta; T24.1 potwierdzone w calosci (150/102 orbit Aut). Erraty sesyjne jawne: E-V.4 (det V_v = 1 - alfa_v, nie 1; kroki osobliwe przy alfa = 1; L5/L6 pominiete przy alfa = 1; bramki nietkniete) i E-V.5 (zapisowa: 8 konfiguracji, nie 9). Obserwacje post-hoc bez interpretacji: wzor k = (i + j - 1) mod 7 (O-1). Status: jedna reka, kandydackie; kolejka: wrzutka L-CYC-1-R (Zalacznik AA + Dopisek 3.103). Zero zmian statusow; liczniki 1/8 i 0/8 bez zmian.
