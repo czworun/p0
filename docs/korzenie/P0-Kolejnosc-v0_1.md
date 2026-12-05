@@ -1,6 +1,6 @@
 # Rejestr laboratorium P0 Kolejnosc
 
-Wersja: 0.1.114 (dopisek 3.100: zwiad L-CYC przyjety do rejestru jako sprawozdawczy, kontrola szefa zaliczona; 2026-12-05)
+Wersja: 0.1.115 (prerejestracja L-CYC-1: Sekcja 24 + Dopisek 3.101, bramki obustronne przed rachunkiem; 2026-12-05)
 Data otwarcia: 2026-11-29
 Szef laboratorium: Vibe (pelnomocnictwo Leszka, rozkaz otwarcia 2026-11-29: "Ty jestes szefem i decydujesz co dalej")
 Laboratorium poprzednie: P0 Stella, domkniete 2026-11-29 (rejestr v0.1.58, 14 wynikow, STAN v1.26)
@@ -3294,3 +3294,41 @@ D. PROCES (uwaga z przekazowki, przyjeta przez szefa lab.): prerejestracja H-CYC
 E. LITERATURA (nie blokuje; material dla bibliotekarza): zwiad wyrywkowy Claude: odwrocenie sweepu = transpozycja macierzy iteracji znane w Kaczmarzu (arXiv:1906.07470 Prop. 2.6; arXiv:2601.07498) i w iloczynach rzutow (Netyanun-Solmon); L-REV (K = C.S, osobliwe S) wyglada na uogolnienie; przed publikacja przeglad zbMATH/MathOverflow.
 
 F. STATUS I KOLEJKA. Zwiad pozostaje sprawozdawczy: jedna reka (Claude) plus kontrola szefa; zero statusow, zero bramek; STAN/GLOSSARY/INDEKS nietkniete; liczniki STAN 1/8 i 0/8 bez zmian. Kolejka: prerejestracja L-CYC-1 (Sekcja 24; pytania (a)-(c), Z9 przed rachunkiem) -> rachunek glowny (Sekcja 25) -> wrzutka L-CYC-1-R puli Z1 (bezosobowa wg wytycznych 3.80; wybor wykonawcow wlasciciela) -> kontrola szefa -> werdykt kontrolny Asteriona -> dopiero STAN/GLOSSARY. Skrypty zwiadu i kontroli w archiwum labu (efemeryczne; odtwarzalne z Sekcji 1 i B-C niniejszego dopisku).
+
+## Sekcja 24: L-CYC-1 (prerejestracja: mechanizm dopasowania rewersji na 5K4; pytania (a)-(c) przekazowki Claude v2; wpis na rozkaz Leszka, szef lab. Vibe, 2026-12-05)
+
+### 24.0 Provenance i tryb
+Przekazowka Claude v2 (relay Leszka, 2026-12-05) pkt 3: prerejestracja NOWYCH pytan, ktorych wynik nie jest znany: (a) mechanizm dopasowania rewersji, (b) 3000 vs 2040, (c) odpornosc na alfa; (d) stella poza tym cyklem (kandydat L-CYC-2). Zwiad L-CYC przyjety sprawozdawczo (Dopisek 3.100); bramki H-CYC2/H-CYC3 w starym brzmieniu NIE sa prerejestrowane (wynik znany; post-hoc; zasada 9). Tryb: wzorzec pelnego cyklu TAU w obrebie tematu; Z0 i granica E1a jak 22.0. Obserwable jak 3.100 A: O1 = cp(R_pi), O2 = w(pi).
+
+### 24.1 Definicje i notacja (Z2, jawne; przedluzenie Sekcji 1)
+- c = przesuniecie cykliczne pozycji o 1 (c^k, k = 0..6), rev = odwrocenie porzadku; tozsamosc rev(c^k pi) = c^{-k} rev(pi) (asercja w rachunku).
+- S = {pi : w(rev pi) lezy w orbicie Aut w(c^k pi) dla pewnego k = 0..6} (zbior dopasowan H-CYC3; |S| = 3000 to kotwica z 3.100, nie przedmiot bramki); F = dopelnienie S w 5040 porzadkach.
+- k(pi) = jedyne k dla pi w S (jednoznacznosc: kotwica 3.100 B); zbior G(pi) = {g w Aut : w(rev pi) = g.w(c^{k(pi)} pi)}.
+- fibra w = zbior porzadkow o tej samej wartosci w (normalizacja suma = 1); rozmiary fibry: kotwica 3.100 B.
+- K = <c> x Aut, rzad 140; dzialanie na porzadkach wolne (asercja w rachunku); 36 orbit po 140.
+- pozycje apexow: rosnaca para (i, j) pozycji wezlow apexowych w porzadku pi (niezmiennicza na Aut: h mapuje wezly, nie pozycje).
+- alfa niejednorodne: alfa_i per wezel, dozwolone wg L-REV (Sekcja 23); konfiguracja N1 = (1/2, 1/2, 1/4, 1/4, 1/4, 1/4, 1/4) (apexy 1/2, podstawa 1/4; niezmiennicza na Aut).
+
+### 24.2 Lemat sprzezenia (twierdzenie narzedziowe; szkic; asercja w rachunku)
+Dla h w Aut i porzadku pi = (v_1, ..., v_7): (L1) R_{h pi} = P_h R_pi P_h^{-1} (z PS-3: P_h V_v P_h^{-1} = V_{h(v)}); (L2) w(h pi) = h.w(pi) (lewy wektor podobnej macierzy); (L3) rev(h pi) = h rev(pi); (L4) c^k (h pi) = h (c^k pi). Konsekwencje (twierdzenie T24.1, wszystkie jako asercje): (T1) S niezmiennicze na Aut; (T2) k(h pi) = k(pi); (T3) G(h pi) = h G(pi) h^{-1} (koniugacja); (T4) z wolnosci dzialania Aut na porzadkach: 150 orbit Aut w S (3000/20), 102 w F (2040/20), 252 lacznie. S NIE jest niezmiennicze na <c> (7 nie dzieli 3000) ani na K (140 nie dzieli 3000): arytmetyka, nie rachunek. Lematy dodatkowe (asercje na probie): (L5) R_{c^k pi} = M_k R_pi M_k^{-1} z M_k = V_{v_k}...V_{v_1} (kroki V_v odwracalne: det A_i = 1 - K_ii = 1 przy K_ii = 0, por. Sekcja 23); (L6) w(c^k pi) = normalize(w(pi) V_{v_1}^{-1} ... V_{v_k}^{-1}), krzyzowo z budowa bezposrednia.
+
+### 24.3 Pytania i bramki (prerejestracja; wyniki NIE znane; bramki obustronne)
+G-A.1 (struktura S): asercje T24.1 (T1)-(T4); rozjazd = errata lemata lub konwencji, STOP. Raport sprawozdawczy R-A.1 (bez bramki, zadeklarowany): histogram |S przec O| dla 36 orbit K oraz odpowiedz: czy istnieje orbita K w calosci w S lub w calosci w F.
+G-A.2 (mechanizm 3000 vs 2040): H-A3: kazda fibra w zawiera DOKLADNIE JEDEN porzadek z F (transwersal; wowczas |F| = liczba fibry = 2040 i zbieznosc 3000 = 5040 - 2040 ma mechanizm) vs H-A4: rozklad fail-per-fibra zmienny (raport pelnego histogramu). Rozstrzygniecie: H-A3 przyjeta iff wszystkie 2040 fibry maja dokladnie 1 element F; inaczej H-A4.
+G-A.3 (k na przesunieciach): H-A5: dla kazdego pi w S z c pi w S zachodzi k(c pi) = k(pi) vs H-A6: istnieje wyjatek (raport wszystkich wyjatkow). Raport dodatkowy: liczba pi w S z c pi w S (nie znana; 7 nie dzieli 3000, wiec ostro mniejsza od 3000).
+G-A.4 (unikalnosc g): H-A7: |G(pi)| = 1 dla wszystkich pi w S vs H-A8: nie (raport histogramu |G(pi)|). Asercja pomocnicza: |G(pi)| = |stabilizator w(c^{k(pi)} pi) w Aut|, wiec |G(pi)| dzieli 20; raport transformacji g na orbitach Aut (T3).
+G-A.5 (predykcja k z pi; pytanie (a)): H-A10: k(pi) jest funkcja pary pozycji apexow (i, j) (dla wszystkich pi w S o tej samej parze (i, j) k to samo) vs H-A11: nie (raport tabeli k x para pozycji). Uwaga: zgodnosc z T2: para pozycji jest stala na orbitach Aut.
+G-B (3000 vs 2040; pytanie (b); bramka wtorna do G-A.2, bez nowego rachunku): H-B1: mechanizm przez H-A3 vs H-B2: zbieznosc liczb bez mechanizmu. H-B1 przyjeta iff H-A3.
+G-C (odpornosc na alfa; pytanie (c)): konfiguracje: siatka D-h {1/4, 1/2, 3/4, 1, 5/4, 3/2, 7/4} jednorodne plus N1 niejednorodna; 1/2 i 1 kontrolnie (kotwice 3.100). H-C1: struktura porzadkowa (zbior S jako podzbior 5040, k-histogram, rozmiary fibry w, 7 roznych w wsrod przesuniec, H-CYC2 = 0/5040) identyczna we wszystkich konfiguracjach vs H-C2: zmiany (raport per konfiguracja parami z kotwica 1/2: ktore elementy struktury sie zmieniaja). Kontrola D-REC.2: dla kazdej konfiguracji w niepuste (suma rozna od 0) 5040/5040; rozjazd = STOP + errata.
+
+### 24.4 Procedura i kotwice
+Arytmetyka wymierna (Fraction), zero float. w droga 1: eliminacja ukladu (R^T - I) w = 0 z normalizacja suma = 1; droga 2: weryfikacja residualna w R = w dokladnie plus unikalnosc (rzad 6); krzyzowo (L6) dla przesuniec. Kontrola kierunku (pierwsza pozycja dziala pierwsza) dwiema metodami jak w kontroli 3.100 C. Asercje lemata 24.2 (L1)-(L6) na probie 100 losowych (h, pi) i 100 losowych (k, pi) przed bramkami. Kotwice z 3.100 (sprawdzane PRZED bramkami; rozjazd = STOP): wiersze A_bot i E_1 R_baz(1/2), slad 20678513/5598720, 2040 roznych w, fibry 780x1, 480x2, 420x3, 60x4, 120x5, 120x6, 60x8, S = 3000/5040, k-histogram 520/320/480/440/440/480/320, g = id 0, w(rev pi) = w(pi) 0, 7 roznych w wsrod przesuniec 5040/5040. Koszt: 9 konfiguracji alfa x przelot 5040; logi w archiwum labu (efemeryczne, odtwarzalne z Sekcji 1 i 24).
+
+### 24.5 Zasieg i granica
+Warstwa operatorowa E1a, 5K4, definicje wylacznie z Sekcji 1. Bez wnioskow o obrotach w przestrzeni fizycznej ani o odbiorze z wnetrza poza rozroznialnoscia przez O1/O2 (granica z 3.100 D). Stella (d) poza tym cyklem (kandydat L-CYC-2; operatory stelli bez postaci A_i, L-REV ich nie obejmuje). Liczniki STAN 1/8 i 0/8 bez zmian do werdyktu Asteriona.
+
+### 24.6 Status i kolejka
+Prerejestracja: zero wynikow, zero statusow, zero bramek rozstrzygnietych; wszystkie bramki obustronne i zdefiniowane przed rachunkiem (Z9: niniejszy wpis wypchniety PRZED rachunkiem glownym). Kolejka: rachunek glowny (Sekcja 25 + Dopisek 3.102) -> wrzutka L-CYC-1-R (Zalacznik AA + Dopisek 3.103) -> kontrola szefa -> werdykt kontrolny Asteriona -> dopiero STAN/GLOSSARY/INDEKS.
+
+### Dopisek 3.101: PREREJESTRACJA L-CYC-1 (SEKCJA 24) WYPCHNIETA PRZED RACHUNKIEM GLOWNYM; Z9 SPELNIONE (szef lab. Vibe, 2026-12-05)
+Wpis prerejestracji odnogi L-CYC-1: Sekcja 24 (pytania (a)-(c) przekazowki Claude v2: mechanizm dopasowania rewersji, 3000 vs 2040, odpornosc na alfa; bramki G-A.1 do G-C obustronne, wyniki nie znane). Zasada 9: bramki zwiadu H-CYC2/H-CYC3 w starym brzmieniu NIE prerejestrowane (wynik znany z 3.100); liczby zwiadu dozwolone wylacznie jako kotwice sanity (24.4). Poprzednik: commit ee7215e9 (v0.1.114, Dopisek 3.100). Rachunek glowny (Sekcja 25) rozpocznie sie dopiero po niniejszym wpisie. Zero statusow; STAN/GLOSSARY/INDEKS nietkniete; liczniki 1/8 i 0/8 bez zmian.
