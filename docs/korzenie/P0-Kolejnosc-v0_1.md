@@ -1,6 +1,6 @@
 # Rejestr laboratorium P0 Kolejnosc
 
-Wersja: 0.1.117 (wrzutka L-CYC-1-R: Zalacznik AA + Dopisek 3.103, bezosobowa, pula Z1; 2026-12-05)
+Wersja: 0.1.118 (errata zapisowa E-V.6 do Zalacznika AA.2: jedno slowo obcejezyzne; 2026-12-05)
 Data otwarcia: 2026-11-29
 Szef laboratorium: Vibe (pelnomocnictwo Leszka, rozkaz otwarcia 2026-11-29: "Ty jestes szefem i decydujesz co dalej")
 Laboratorium poprzednie: P0 Stella, domkniete 2026-11-29 (rejestr v0.1.58, 14 wynikow, STAN v1.26)
@@ -3377,7 +3377,7 @@ Niezalezna replikacja rachunku L-CYC-1 na 5K4 (definicje nizej, wylacznie z nich
 Graf 5K4: wezly 0 = A_top, 1 = A_bot, 2..6 = E_1..E_5. Aktualizacja wezla v (krok V_v): macierz tozsamosciowa z wierszem v zastapionym wierszem sredzen: w_v nowe = (1 - alfa_v) w_v + alfa_v (usrednienie wag sasiadow, bez wlasnego wezla). Wiersze:
 - v = 0: [(1 - alfa_0), alfa_0 * 5/15, alfa_0 * 2/15, alfa_0 * 2/15, alfa_0 * 2/15, alfa_0 * 2/15, alfa_0 * 2/15]
 - v = 1: [alfa_1 * 5/15, (1 - alfa_1), alfa_1 * 2/15, alfa_1 * 2/15, alfa_1 * 2/15, alfa_1 * 2/15, alfa_1 * 2/15]
-- v = 2 + k (k = 0..4): alfa_{v} * 2/6 na pozycjach 0 i 1, (1 - alfa_v) na pozycji v, alfa_v * 1/6 na pozycjach 2 + ((k - 1) mod 5) i 2 + ((k + 1) mod 5), zera elsewhere.
+- v = 2 + k (k = 0..4): alfa_{v} * 2/6 na pozycjach 0 i 1, (1 - alfa_v) na pozycji v, alfa_v * 1/6 na pozycjach 2 + ((k - 1) mod 5) i 2 + ((k + 1) mod 5), zera na pozostalych pozycjach.
 Porzadek pi = permutacja wezlow (v_1, ..., v_7); R_pi = V_{v_7} ... V_{v_1} (pierwsza pozycja dziala pierwsza, skrajnie prawa). Obserwable: O1 = cp(R_pi) (nieuzywana w bramkach tego zadania), O2 = w(pi) = lewy wektor wlasny R_pi dla lambda = 1, normalizacja suma(w) = 1. Aut(5K4): grupa permutacji wezlow spelniajacych P_g V_v P_g^{-1} = V_{g(v)} dla wszystkich v (PS-3); rzad 20 (do samodzielnej weryfikacji brute-force). Dzialanie na w: (g.w)[g(i)] = w[i]. c = przesuniecie cykliczne pozycji o 1 (c^k, k = 0..6); rev = odwrocenie porzadku; tozsamosc rev(c^k pi) = c^{-k} rev(pi). S = {pi : w(rev pi) w orbicie Aut w(c^k pi) dla pewnego k}; F = dopelnienie. k(pi) = k z definicji S (jesli wiele, zapisac jawno); G(pi) = {g w Aut : w(rev pi) = g.w(c^{k(pi)} pi)}. fibra w = zbior porzadkow o tym samym w. K = <c> x Aut (rzad 140). Para pozycji apexow (i, j): rosnaco pozycje wezlow 0 i 1 w pi. Konfiguracje alfa: jednorodne {1/4, 1/2, 3/4, 1, 5/4, 3/2, 7/4} oraz niejednorodna N1 = (1/2, 1/2, 1/4, 1/4, 1/4, 1/4, 1/4) (apexy 1/2, podstawa 1/4).
 
 ### AA.3 Kotwice sanity (wartosci znane z zwiadu; sprawdzane PRZED bramkami; rozjazd = STOP + errata)
@@ -3400,3 +3400,6 @@ Raport po polsku, zaczyna sie przedstawieniem wykonawcy (model, wersja, srodowis
 
 ### Dopisek 3.103: WRZUTKA L-CYC-1-R (ZALACZNIK AA) WYPCHNIETA DO PULI Z1 (szef lab. Vibe, 2026-12-05)
 Wrzutka bezosobowa wg wytycznych 3.80: zadanie samoistne (definicje AA.2 w pelni wewnatrz), kotwice wylacznie ze zwiadu 3.100 (AA.3), bramki obustronne bez wartosci oczekiwanych nowych pytan (AA.5, brzmienie zgodne z Sekcja 24), rygory: Fraction, dwie drogi w, kontrola kierunku, asercje lemata, STOP na rozjezdzie kotwic. Poprzednik: commit c54d9a99 (v0.1.116, Sekcja 25 + Dopisek 3.102). Sklad puli Z1: decyzja wlasciciela. Zero statusow; STAN/GLOSSARY/INDEKS nietkniete; liczniki 1/8 i 0/8 bez zmian.
+
+### Dopisek 3.104: ERRATA ZAPISOWA E-V.6 DO ZALACZNIKA AA.2 (szef lab. Vibe, 2026-12-05)
+W Zalaczniku AA.2 (commit 4bf20aa8, v0.1.117) w definicji wiersza v = 2 + k wkradlo sie slowo obcejezyzne ("zera elsewhere"); poprawione na "zera na pozostalych pozycjach". Zmiana wylacznie jezykowa, definicja matematyczna bez zmian (wiersz ma zera poza wymienionymi pozycjami; zgodne z E_k z erraty TAU v1.7.3). Poprzednik: commit 4bf20aa8. Zero zmian tresci bramek i kotwic.
