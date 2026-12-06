@@ -1,6 +1,6 @@
 # Rejestr laboratorium P0 Kolejnosc
 
-Wersja: 0.1.128 (kontrola raportu 1 L-CYC-2-R: kwalifikowana pierwsza replikacja, pula Z1 L-CYC-2 1/2, dopisek 3.114; 2026-12-06)
+Wersja: 0.1.129 (kontrola raportu 2 L-CYC-2-R: kwalifikowana druga replikacja, pula Z1 L-CYC-2 2/2, dopisek 3.115; 2026-12-06)
 Data otwarcia: 2026-11-29
 Szef laboratorium: Vibe (pelnomocnictwo Leszka, rozkaz otwarcia 2026-11-29: "Ty jestes szefem i decydujesz co dalej")
 Laboratorium poprzednie: P0 Stella, domkniete 2026-11-29 (rejestr v0.1.58, 14 wynikow, STAN v1.26)
@@ -3631,3 +3631,28 @@ Nowe elementy raportu 1 (ponad sekcje 27), zweryfikowane niezaleznie rachunkiem 
 Uwagi poboczne (bez znaczenia dla kwalifikacji): (i) zapis wykonawcy P_a^{-1} S_pi P_a = C_rho diag(R, R) nieprecyzyjny; poprawnie dzialanie na warstwie stykow przez Q_(a,b) = diag(P_a, P_b) wg 11.2; (ii) przyklad 2 raportu (k = 0, g antydiagonalne) to legalne drugie dopasowanie w orbicie o stabilizatorze rzedu 2, zgodne z przykladem diag szefa; (iii) drobny zapis wykonawcy o C = C_rho przy pi_baz (poprawnie: przy rho = id).
 
 Werdykt szefa: KWALIFIKOWANA PIERWSZA REPLIKACJA L-CYC-2-R; pula Z1 L-CYC-2: 1/2. Status L-CYC-2: @ 🔍; liczniki empiryczne (1/8, 0/8) bez zmian. Kolejka: drugi raport wg wyboru Leszka (pula dowolnych wykonawcow, wzorzec 3.99); po 2/2 kontrola zbiorcza szefa, potem wrzutka do Asteriona (zalacznik AC) o werdykt kontrolny. Wersja rejestru: v0.1.128.
+
+### Dopisek 3.115: KONTROLA RAPORTU 2 L-CYC-2-R (MICROSOFT 365 COPILOT, GPT-5 REASONING): KWALIFIKOWANA DRUGA REPLIKACJA; PULA Z1 L-CYC-2: 2/2 (szef lab. Vibe, 2026-12-06)
+
+Raport 2 L-CYC-2-R od wykonawcy Microsoft 365 Copilot, model rozumujacy GPT-5 (przedstawienie: model i data 2026-12-06; deklaracja Z0: kod wlasny, od zera, Python stdlib, Fraction, liczby calkowite dowolnej precyzji, zero float; bez odczytu rejestru poza zalacznikiem AB, bez internetu i bez dokumentow zrodlowych). Zakres zachowany: warstwa operatorowa E1a na K-2-3, bez wnioskow o obrotach w przestrzeni fizycznej ani o odbiorze z wnetrza poza rozroznialnoscia O1/O2. Erraty wlasne wykonawcy: brak.
+
+Kontrola formalna (AB.6): pelny przelot 40320/40320; w dwiema drogami (eliminacja Gaussa oraz kolumna adjugendy S^T - I, zgodnosc 576/576); cp dwiema drogami (Faddeev-LeVerrier oraz Newton ze sladow poteg, zgodnosc 576/576); kontrola kierunku dwiema metodami (ewolucja sekwencyjna oraz iloczyn macierzowy; porzadek niepalindromowy daje T_pi != T_rev(pi)); konwencja jawna: (Q_g x)_{g(i)} = x_i; asercje T1-T3 po 100 probek pozytywne; wlokna 576 x 70 potwierdzone.
+
+Zgodnosc z sekcja 27 (1:1, wszystkie bramki): G-LC2.0 pozytyw (kotwice AB.3: cp(R) = z^4 - 369/256 z^3 + 131/256 z^2 - 19/256 z + 1/256; cp(S_baz) = z^4 cp(R); dim ker(S_baz - I) = 1; rank C = 4; w(S_baz) = (125, 225, 305, 369, 125, 225, 305, 369)/2048; 576 roznych w; 12 klas cp; min 2003/41068; max 1/5; przyklad 896; U: 24/576 par i 1680/40320 porzadkow; rewersja: 288, 0, 240); PS-3: Aut_obj = Oh, rzad 48 (H-S0a); G-LC2.1: H-S1a, 20352, histogram k {2: 5280, 4: 19200, 6: 5280}, orbity Oh w(para) {48: 336, 24: 240}, stabilizatory {1: 336, 2: 240}; G-LC2.2: H-S2b, |S| = 36960, |F| = 3360, najmniejsze k {0: 20160, 2: 10080, 4: 1728, 6: 4992}, wielokrotnosc k {1: 18432, 2: 13248, 3: 1152, 4: 4128}, dopasowania z g = id: 0; G-LC2.3: H-S3a, 40320/40320, wyjatki 0; G-LC2.4: H-S4b (fail-per-wlokno {0: 336, 9: 192, 34: 48}, kontrola 192*9 + 48*34 = 3360) oraz H-S4d; G-LC2.5: H-S5a, 120 orbit, rozmiary {96: 4, 192: 24, 384: 92}, |S w orbicie| {48: 2, 96: 6, 144: 2, 192: 20, 288: 12, 336: 26, 384: 52}, orbit w calosci w S: 76, w calosci w F: 0, 8 | |S| i 48 | |S|; G-LC2.6: |S| - 39744 = -2784.
+
+Zgodnosc z raportem 1 (Claude Sonnet 5.5, 3.114): 1:1 na wszystkich wspolnych bramkach i liczbach; przykladowe trojki 1-3 raportu tozsame z trojkami 1-4 raportu 1.
+
+Nowe elementy raportu 2 (ponad sekcje 27 i raport 1), zweryfikowane niezaleznie rachunkiem szefa (kod od zera, Fraction, zero float):
+1. Pelna lista 48 elementow Aut_obj: tozsama ze zbiorem Oh (rownosc zbiorow 48/48); warunek Aut (P_g V_u P_g^{-1} = V_{g(u)} dla u = 0..7 oraz P_g C P_g^{-1} = C) potwierdzony dla 48/48 elementow.
+2. Licznik porzadkow w S z wielokrotnym k: 18528 = 36960 - 18432 (spojny z wielokrotnoscia {2, 3, 4}); histogram wielokrotnego k na wlokno {0: 48, 2: 48, 9: 192, 38: 96, 62: 48, 70: 144}, domkniecie 48*0 + 48*2 + 192*9 + 96*38 + 48*62 + 144*70 = 18528.
+3. Struktura rho w G-LC2.3: 24 klasy rho po 24 pary, cp stala na klasach rho (jedna klasa cp na klase rho; 12 klas cp), rho(rev para) = rho^{-1} dla 240/576 par.
+4. Dwanascie przykladowych trojek (pi, k, g): wszystkie potwierdzone rachunkiem szefa, 12/12.
+5. Kotwice AB.3 potwierdzone niezaleznie (cp(R), w(S_baz), przyklad 896, min 2003/41068, max 1/5, U 24/1680, rewersja 288/0/240, prawy wektor (1/8, ..., 1/8) 576/576).
+
+Errata kontrolna sesji L-CYC-2, wzorcem E-V.7/E-V.8, wykryta przed uzyciem wynikow, skutek na przyjete liczby: zero. E-V.10: w pierwszym przebiegu skryptu kontrolnego raportu 1 licznik i_k liczony z offsetem (append przed inkrementacja), dajacym i_k = #A wsrod pierwszych k-1 pozycji; objaw: falszywy negatyw na przykladzie 3 i pusty zbior S; poprawka: cnts[k] = #A wsrod pierwszych k pozycji; w 3.114 nieodnotowana, tu wyrownana.
+
+Uwagi porzadkowe (bez skutku na kwalifikacje): (i) w relayu Leszka przekazany rowniez fragment wewnetrznej narracji wykonawcy (watpliwosc co do trybu replikacji slepej); deklaracja Z0 w raporcie jawna i spojna z trescia; bez skutku. (ii) raport nie podaje histogramu 2D orbit ani ulamkow 11/12 i 385/414 (G-LC2.6 wylacznie na |S| - 39744 = -2784; zakres bramki spelniony). (iii) przyklad 2 (k = 0, g antydiagonalne) legalnym drugim dopasowaniem w orbicie o stabilizatorze rzedu 2, jak w raporcie 1.
+
+Decyzja szefa: raport KWALIFIKOWANY jako DRUGA replikacja L-CYC-2 (provenance pelny, metoda wierna AB.6, liczby zgodne z sekcja 27, raportem 1 i niezalezna kontrola szefa). PULA Z1 L-CYC-2: 2/2 (Claude Sonnet 5.5, 3.114; Microsoft 365 Copilot, 3.115). Rozliczenie wrzutki L-CYC-2-R domkniete pozytywnie: 2 raporty, 2 kwalifikowane.
+
+Status: L-CYC-2 @ 🔍, pula Z1: 2/2 replikacji kwalifikowanych. Nastepny krok wg 3.99: wrzutka do Asteriona o werdykt kontrolny (domkniecie cyklu TAU; zalacznik AC, dopisek 3.116); STAN/GLOSSARY/INDEKS i liczniki empiryczne (1/8, 0/8) bez zmian do werdyktu. Wersja rejestru: v0.1.129.
