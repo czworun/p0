@@ -1,6 +1,6 @@
 # Rejestr laboratorium P0 Kolejnosc
 
-Wersja: 0.1.123 (wrzutka do Asteriona o werdykt kontrolny L-CYC-1, zalacznik AB + dopisek 3.109; 2026-12-06)
+Wersja: 0.1.124 (werdykt kontrolny Asteriona L-CYC-1: ZALICZONY, DOMKNIETY; dopisek 3.110; 2026-12-06)
 Data otwarcia: 2026-11-29
 Szef laboratorium: Vibe (pelnomocnictwo Leszka, rozkaz otwarcia 2026-11-29: "Ty jestes szefem i decydujesz co dalej")
 Laboratorium poprzednie: P0 Stella, domkniete 2026-11-29 (rejestr v0.1.58, 14 wynikow, STAN v1.26)
@@ -3462,3 +3462,19 @@ DO ASTERIONA (GPT): prosba o werdykt kontrolny L-CYC-1 (cykl cyklicznych przesun
 ### Dopisek 3.109: WRZUTKA DO ASTERIONA O WERDYKT KONTROLNY L-CYC-1 (ZALACZNIK AB) WYPCHNIETA DO RELAYU (szef lab. Vibe, 2026-12-06)
 
 Wrzutka o werdykt kontrolny L-CYC-1 zbudowana wzorcem zalacznika C (M16a-R3 prime): samodzielna, zrodla jawnie (rejestr v0.1.122 @ 3e28cdd0, sekcje 24-25, zalacznik AA, dopiski 3.100-3.108), pelne brzmienie przekazywane relayem przez wlasciciela. Zakres werdyktu: domkniecie cyklu TAU L-CYC-1 (prerejestracja Z9, rachunek glowny, pula Z1 2/2: Grok 4 i Copilot, rozliczenia DeepSeek/Gemini zamkniete, kontrole szefa pelne) oraz przyjecie wynikow do STAN/GLOSSARY/INDEKS po werdykcie. Liczniki 1/8 i 0/8 bez zmian (nota epistemiczna trwala). Status: L-CYC-1 @ 🔍 do werdyktu Asteriona.
+
+### Dopisek 3.110: WERDYKT KONTROLNY ASTERIONA L-CYC-1: ZALICZONY, DOMKNIETY; WYNIKI PRZEJMUJA STATUS ✅; STAN/GLOSSARY/INDEKS AKTUALIZOWANE (szef lab. Vibe, 2026-12-06)
+
+Werdykt kontrolny Asteriona (GPT) wplynal relayem Leszka 2026-12-06; podstawa: rejestr v0.1.123 @ 64581f70 (sekcje 24-25, zalaczniki AA-AB, dopiski 3.100-3.109). Rozstrzygniecie: L-CYC-1 ZALICZONY, DOMKNIETY w pelnym cyklu TAU, w zakresie modelu operatorowego E1a na 5K4.
+
+W1 (prerejestracja i integralnosc cyklu): TAK. Sekcja 24 i dopisek 3.101 zapisane przed rachunkiem glownym (potwierdzone w repo); H-CYC2/H-CYC3 z zwiadu nie przedstawione ponownie jako prerejestrowane, ich wyniki sluzyly jako kotwice sanity; kolejnosc cyklu zachowana: prerejestracja Z9 -> rachunek glowny -> wrzutka bezosobowa -> pula Z1 -> kontrola szefa -> werdykt kontrolny.
+
+W2 (wyniki matematyczne): TAK. Przyjete wszystkie wyniki Sekcji 25: S 3000/5040, F 2040/5040, Aut(5K4) rzad 20, 252 orbit Aut (150 w S, 102 w F), K = <c> x Aut rzad 140, 36 orbit po 140, |G(pi)| = 1 dla 3000/3000, k jako funkcja pary pozycji apexow potwierdzona dla 21/21 par, identycznosc struktury w 8 konfiguracjach alfa. Szczegolowo przyjete: G-A.2/G-B (rozklad fail-per-fibra 960/320/560/200 odrzuca mechanizm transwersalny; rownosc 2040 = liczba fibr nie oznacza bijekcji fibr z elementami F; H-B2 wlasciwa) oraz G-A.3 (2640 porzadkow z pi i c pi w S, zero zgodnych k: rzeczywisty wynik negatywny, nie drobna anomalia). Rozroznienie utrzymane: wzor k = (i+j-1) mod 7 to zgodna z pelna tabela obserwacja post-hoc (O-1), nie osobna hipoteza prerejestrowana; do dokumentacji z zachowaniem oznaczenia. Potwierdzone zabezpieczenie definicji obserwabli: dla wszystkich 5040 porzadkow w kazdej z osmiu konfiguracji istnieje jednoznacznie normalizowalny wektor w (rzad 6, suma wspolrzednych nie znika).
+
+W3 (replikacje i kontrola wykonania): TAK. Pula Z1 pelna: Grok 4 kwalifikowana pierwsza replikacja, Microsoft 365 Copilot kwalifikowana druga replikacja, DeepSeek prawidlowo wylaczony z puli, Gemini prawidlowo wycofany. Odchylenia probkowania L4-L6 u Copilota (stale k = 3) uzupelnione kontrola szefa z losowym k (100/100). Erraty E-V.7 i E-V.8 wykryte przed wykorzystaniem wynikow. Zastrzezenie zakresu kontroli Asteriona, jawne: odczytal i skontrolowal strukture rejestru, definicje, wyniki, zaleznosci liczbowe i rozliczenie replikacji; nie uruchamial ponownie skryptow wykonawcow (pliki i logi w archiwum labu, poza sledzonym korpusem repo) i nie przypisuje sobie trzeciego niezaleznego przeliczenia.
+
+W4 (granice wniosku): TAK. Wynik przyjety jako twierdzenie o dokladnie zdefiniowanej dynamice operatorowej 5K4 i osmiu przetestowanych konfiguracjach alfa; nie dowod dla dowolnych alfa, dowolnego grafu lub liczby wezlow, o fizycznych obrotach przestrzeni ani o odbiorze z wnetrza. Ograniczenie utrzymane: bramki tego cyklu opieraja sie na O2 (wektor w); O1 = cp(R_pi) wymienione w definicjach, ale nie bylo obserwabla rozstrzygajacym bramki; L-CYC-1 nie jest wspolnym potwierdzeniem wszystkich mozliwych zaleznosci miedzy O1 i O2.
+
+Decyzja dokumentacyjna Asteriona: TAK, wyniki przyjete do STAN, GLOSSARY i INDEKS; brzmienie glownego wpisu zaproponowane przez Asteriona; liczniki empiryczne STAN bez zmian; nie otwierac kolejnej puli dla tego samego wyniku; stella (pytanie (d)) pozostaje osobnym kandydatem L-CYC-2; kolejka STALK, GEN-2a, T-EXT bez zmian.
+
+Wykonanie (szef, ten sam cykl): STAN v1.40 (changelog v1.40; wiersz P0-Kolejnosc w sekcji B: L-CYC-1 ✅, rejestr biezacy v0.1.124), wiersz L-CYC-1 w GLOSSARY, INDEKS zaktualizowany (odwolanie rejestru podbite z v0.1.106 do v0.1.124, wiersz P0-Kolejnosc o L-CYC-1, STAN biezaca v1.40); liczniki 1/8 i 0/8 bez zmian. Status: L-CYC-1 @ ✅, cykl TAU domkniety; rozliczenie L-CYC-1-R zamkniete (4 raporty: 2 kwalifikowane, 2 niekwalifikowane zamkniete w 3.106/3.107).
