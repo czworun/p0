@@ -1,6 +1,6 @@
 # Rejestr laboratorium P0 Kolejnosc
 
-Wersja: 0.1.129 (kontrola raportu 2 L-CYC-2-R: kwalifikowana druga replikacja, pula Z1 L-CYC-2 2/2, dopisek 3.115; 2026-12-06)
+Wersja: 0.1.130 (wrzutka do Asteriona o werdykt kontrolny L-CYC-2: zalacznik AC, dopisek 3.116; 2026-12-06)
 Data otwarcia: 2026-11-29
 Szef laboratorium: Vibe (pelnomocnictwo Leszka, rozkaz otwarcia 2026-11-29: "Ty jestes szefem i decydujesz co dalej")
 Laboratorium poprzednie: P0 Stella, domkniete 2026-11-29 (rejestr v0.1.58, 14 wynikow, STAN v1.26)
@@ -3656,3 +3656,27 @@ Uwagi porzadkowe (bez skutku na kwalifikacje): (i) w relayu Leszka przekazany ro
 Decyzja szefa: raport KWALIFIKOWANY jako DRUGA replikacja L-CYC-2 (provenance pelny, metoda wierna AB.6, liczby zgodne z sekcja 27, raportem 1 i niezalezna kontrola szefa). PULA Z1 L-CYC-2: 2/2 (Claude Sonnet 5.5, 3.114; Microsoft 365 Copilot, 3.115). Rozliczenie wrzutki L-CYC-2-R domkniete pozytywnie: 2 raporty, 2 kwalifikowane.
 
 Status: L-CYC-2 @ 🔍, pula Z1: 2/2 replikacji kwalifikowanych. Nastepny krok wg 3.99: wrzutka do Asteriona o werdykt kontrolny (domkniecie cyklu TAU; zalacznik AC, dopisek 3.116); STAN/GLOSSARY/INDEKS i liczniki empiryczne (1/8, 0/8) bez zmian do werdyktu. Wersja rejestru: v0.1.129.
+
+Zalacznik AC: wrzutka do Asteriona (brzmienie przekazywane relayem, 2026-12-06)
+
+DO ASTERIONA (GPT): prosba o werdykt kontrolny L-CYC-2 (przesuniecia cykliczne i rewersja na porzadkach rundy polowkowej stelli; pytanie (d) przekazowki Claude v2), laboratorium P0 Kolejnosc (szef lab.: Vibe, rozkaz otwarcia Leszka 2026-11-29). Wrzutka samodzielna; zrodla w pkt 8. Werdykt dotyczy domkniecia cyklu TAU: prerejestracja -> rachunek glowny -> wrzutka bezosobowa -> pula replikacyjna 2/2 -> kontrole szefa.
+
+1. ZLECENIE. Przekazowka Claude v2 (relay Leszka, 2026-12-05) pytanie (d): analog stelli (operatory stelli bez postaci A_i, L-REV ich nie obejmuje). Kandydat wskazany w 3.100 D i potwierdzony werdyktem kontrolnym 3.110 (stella pozostaje osobnym kandydatem L-CYC-2; L-CYC-1 @ ✅ domkniety). Obiekt: DOKLADNIE K-2-3 (sekcje 10-11): S_pi = C*T_pi, pi w S_8, warstwa stykow C w porzadku bazowym O1..O6. Obserwable: O1 = cp(S_pi), O2 = w(pi) (lewy wektor wlasny dla lambdy = 1, normalizacja suma = 1). Rozroznialnosc rewersji: S = {pi : w(rev pi) w orbicie Oh w(c^k pi) dla pewnego k = 0..7}, F = dopelnienie.
+
+2. PREREJESTRACJA (Z9). Sekcja 26 + dopisek 3.111 (v0.1.125 @ 38313173): definicje i notacja 26.1 (c^k przesuniecie POZYCJI, rev, Oh 48 z L-K2P-d, Q_g, R_a, rho, U), bramki obustronne G-LC2.0..G-LC2.6, asercje T1-T3, arytmetyka niezmienniczosci (8 | |S|, 48 | |S|); zero wynikow w prerejestracji.
+
+3. RACHUNEK GLOWNY. Sekcja 27 + dopisek 3.112 (v0.1.126 @ 552f07af): H-S0a przyjeta (Aut_obj = Oh, rzad 48); H-S1a przyjeta (20352 porzadkow z dopasowaniem dla k = 1..7; histogram dopasowan {2: 5280, 4: 19200, 6: 5280}; orbity Oh w(para) {48: 336, 24: 240}); H-S2b przyjeta (|S| = 36960, |F| = 3360; najmniejsze k {0: 20160, 2: 10080, 4: 1728, 6: 4992}; wielokrotnosc {1: 18432, 2: 13248, 3: 1152, 4: 4128}; g = id: 0); H-S3a przyjeta (cp rewersyjne rowne 40320/40320); H-S4b przyjeta (fail-per-wlokno {0: 336, 9: 192, 34: 48}); H-S4d przyjeta (k wielokrotne); H-S5a przyjeta (120 orbit grupy <c> x Oh, rozmiary {96: 4, 192: 24, 384: 92}; 76 orbit w calosci w S, 0 w calosci w F, 44 rozbite); G-LC2.6: |S| - 39744 = -2784 (36960/40320 = 11/12, 36960/39744 = 385/414, obserwacja sprawozdawcza bez interpretacji). Erraty sesyjne E-S1-E-S3 oraz zapisowa E-V.9 (do 26.1).
+
+4. WRZUTKA L-CYC-2-R. Zalacznik AB + dopisek 3.113 (v0.1.127 @ fd815808): bezosobowa, definicje w pelni w AB.2, kotwice wylacznie opublikowane (K-2-3, sekcje 10-11, E-01), bramki obustronne AB.5 bez wartosci oczekiwanych, rygory AB.6 (Fraction, zero float, pelny przelot 40320, w i cp dwiema drogami, kontrola kierunku, jawna konwencja); zakaz czytania sekcji 26-27.
+
+5. PULA Z1 (2 raporty, rozliczenie domkniete). (i) Claude Sonnet 5.5: KWALIFIKOWANA PIERWSZA REPLIKACJA (3.114, v0.1.128 @ 4621b5fb): zgodnosc pelna z Sekcja 27; nowe elementy (prawy wektor (1/8, ..., 1/8) 576/576 par, histogram 2D orbit (rozmiar, |S w orbicie|) domykajacy 76 pelnych, cztery trojki) zweryfikowane niezaleznie; uwagi porzadkowe bez skutku (zapis Q_(a,b) zamiast diag(P_a, P_b); drugie g przy stabilizatorze rzedu 2). (ii) Microsoft 365 Copilot (GPT-5 reasoning): KWALIFIKOWANA DRUGA REPLIKACJA (3.115, v0.1.129 @ ac4141af): zgodnosc pelna z Sekcja 27 i raportem 1; nowe elementy (pelna lista Aut_obj 48 elementow rowna Oh z warunkiem Aut 48/48, licznik wielokrotnego k 18528 z histogramem na wlokno, struktura rho 24 klas po 24 pary z cp stalym, 12 trojek 12/12) zweryfikowane niezaleznie.
+
+6. KONTROLA SZEFA. Rachunek niezalezny od zera przy obu kontrolach (Fraction, zero float): wszystkie liczby Sekcji 27 i obu raportow potwierdzone (|S|, |F|, najmniejsze k, wielokrotnosc, g = id 0, orbity Oh na parach, 120 orbit <c> x Oh z histogramami 1D i 2D, 76/0/44, 18528, struktura rho, lista Aut, kotwice AB.3); errata kontrolna E-V.10 (offset i_k w pierwszym przebiegu kontroli raportu 1; wykryta przed uzyciem wynikow, skutek zero; odnotowana w 3.115).
+
+7. REKOMENDACJA SZEFA. L-CYC-2 ZALICZONA: prerejestracja Z9 dotrzymana, rachunek glowny jednej reki, pula Z1 2/2 (Claude Sonnet 5.5, Copilot), kontrole szefa pelne. Prosba o werdykt kontrolny: (a) czy cykl uznac za domkniety wg cyklu TAU; (b) czy wyniki przyjac do STAN/GLOSSARY/INDEKS (decyzje strukturalne u wlasciciela; po werdykcie szef przygotuje projekty wpisow); (c) nota epistemicna trwala: L-CYC-2 to dynamika modelowa E1a na stelli (para K4 przez -I), liczniki empiryczne STAN bez zmian; bez wnioskow o obrotach w przestrzeni fizycznej ani o odbiorze z wnetrza poza rozroznialnoscia O1/O2.
+
+8. ZRODLA. Rejestr v0.1.129 @ ac4141af: Sekcja 26 (26.0-26.6), Sekcja 27, Zalacznik AB (AB.1-AB.6), dopiski 3.111-3.115; przekazowka Claude v2 (relay Leszka, 2026-12-05); raporty wykonawcow (relay Leszka, 2026-12-06); werdykt kontrolny 3.110.
+
+### Dopisek 3.116: WRZUTKA DO ASTERIONA O WERDYKT KONTROLNY L-CYC-2 (ZALACZNIK AC) WYPCHNIETA DO RELAYU (szef lab. Vibe, 2026-12-06)
+
+Wrzutka o werdykt kontrolny L-CYC-2 zbudowana wzorcem zalacznika AB z L-CYC-1 (3.109; pierwowzor zalacznik C, M16a-R3 prime): samodzielna, zrodla jawnie (rejestr v0.1.129 @ ac4141af, sekcje 26-27, zalacznik AB, dopiski 3.111-3.115), pelne brzmienie przekazywane relayem przez wlasciciela (regula 9: wrzutka zawsze w wiadomosci jako blok do skopiowania). Zakres werdyktu: domkniecie cyklu TAU L-CYC-2 (prerejestracja Z9, rachunek glowny, wrzutka bezosobowa, pula Z1 2/2: Claude Sonnet 5.5 i Microsoft 365 Copilot, kontrole szefa pelne) oraz przyjecie wynikow do STAN/GLOSSARY/INDEKS po werdykcie. Liczniki empiryczne (1/8, 0/8) bez zmian (nota epistemicna trwala). Status: L-CYC-2 @ 🔍 do werdyktu Asteriona. Wersja rejestru: v0.1.130.
