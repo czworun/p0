@@ -1,6 +1,6 @@
 # Rejestr laboratorium P0 Kolejnosc
 
-Wersja: 0.1.122 (kontrola raportu 4 L-CYC-1-R Copilot: KWALIFIKOWANA DRUGA REPLIKACJA, pula Z1 L-CYC-1: 2/2; 2026-12-06)
+Wersja: 0.1.123 (wrzutka do Asteriona o werdykt kontrolny L-CYC-1, zalacznik AB + dopisek 3.109; 2026-12-06)
 Data otwarcia: 2026-11-29
 Szef laboratorium: Vibe (pelnomocnictwo Leszka, rozkaz otwarcia 2026-11-29: "Ty jestes szefem i decydujesz co dalej")
 Laboratorium poprzednie: P0 Stella, domkniete 2026-11-29 (rejestr v0.1.58, 14 wynikow, STAN v1.26)
@@ -3438,3 +3438,27 @@ UWAGI PORZADKOWE (jawnie, bez skutku na kwalifikacje): (1) raport nie podaje wpr
 Decyzja szefa: raport KWALIFIKOWANY jako DRUGA replikacja L-CYC-1 (provenance pelny, kod odtwarzalny i wierny AA.2, liczby zgodne z Sekcja 25 i z niezalezna kontrola szefa, errata wlasna wzorcowa). PULA Z1 L-CYC-1: 2/2 (Grok 4, 3.105; Microsoft 365 Copilot, 3.108). Rozliczenie wrzutki L-CYC-1-R domkniete pozytywnie: 4 raporty, 2 kwalifikowane (3.105, 3.108), 2 niekwalifikowane z zamknietymi rozliczeniami (3.106 DeepSeek, 3.107 Gemini).
 
 Status: L-CYC-1 @ 🔍, pula Z1: 2/2 replikacji kwalifikowanych. Nastepny krok wg 3.99 i 3.103: wrzutka do Asteriona o werdykt kontrolny (domkniecie cyklu TAU); STAN/GLOSSARY/INDEKS i liczniki 1/8, 0/8 bez zmian do werdyktu. Kolejka po domknieciu: STALK, GEN-2a (nie ruszac), traktat T-EXT; stella (pytanie (d)) = kandydat L-CYC-2, poza tym cyklem.
+
+Zalacznik AB: wrzutka do Asteriona (brzmienie przekazywane relayem, 2026-12-06)
+
+DO ASTERIONA (GPT): prosba o werdykt kontrolny L-CYC-1 (cykl cyklicznych przesuniec porzadku vs automorfizmy na 5K4), laboratorium P0 Kolejnosc (szef lab.: Vibe, rozkaz otwarcia Leszka 2026-11-29). Wrzutka samodzielna; zrodla w pkt 8. Werdykt dotyczy domkniecia cyklu TAU: prerejestracja -> rachunek glowny -> wrzutka bezosobowa -> pula replikacyjna 2/2 -> kontrole szefa.
+
+1. ZLECENIE. Przekazowka Claude v2 (relay Leszka, 2026-12-05) pkt 3: odnoga L-CYC, pytania (a)-(c): (a) niezmiennicznosc S na Aut i struktura orbit K = <c> x Aut; (b) mechanizm zbieznosci |F| = liczby fibr; (c) identycznosc struktury w 8 konfiguracjach alfa. Obserwable: O1 = cp(R_pi), O2 = w(pi); rozroznialnosc rewersji: S = {pi : w(rev pi) w orbicie Aut w(c^k pi) dla pewnego k}.
+
+2. PREREJESTRACJA (Z9). Sekcja 24 + dopisek 3.101 (v0.1.115 @ b4102a85): bramki obustronne G-A.1..G-A.5, G-B, G-C; twierdzenie narzedziowe T24.1 (lemat sprzezenia); stare bramki H-CYC2/H-CYC3 z zwiadu NIE prerejestrowane (post-hoc, zasada 9); zero wynikow w prerejestracji.
+
+3. RACHUNEK GLOWNY. Sekcja 25 + dopisek 3.102 (v0.1.116 @ c54d9a99): H-A4 przyjeta (fail-per-fibra {0: 960, 1: 320, 2: 560, 3: 200}); H-A6 przyjeta (2640 wyjatkow, 0 zgodnych); H-A7 przyjeta (|G(pi)| = 1, stabilizatory trywialne {1: 2040}); H-A10 przyjeta (k = i + j - 1 mod 7, 21 par); H-B2 przyjeta (zbieznosc 3000 = 5040 - 2040 bez mechanizmu transwersalnego); H-C1 przyjeta (identycznosc struktury w 8 konfiguracjach, w tym N1 niejednorodna). Erraty sesyjne E-V.4 (det V_v = 1 - alfa_v), E-V.5 (zapisowa). Nowy fakt: 1240 roznych w(pi) dla pi w S = roznych dopasowanych w(c^k pi) (potwierdzony 3x).
+
+4. WRZUTKA L-CYC-1-R. Zalacznik AA + dopisek 3.103 (v0.1.117 @ 4bf20aa8): bezosobowa, definicje w pelni w AA.2, kotwice wylacznie ze zwiadu AA.3, bramki obustronne bez wartosci oczekiwanych, rygory Fraction/dwie drogi w/STOP; errata zapisowa E-V.6 (3.104, v0.1.118).
+
+5. PULA Z1 (4 raporty, rozliczenie domkniete). (i) Grok 4: KWALIFIKOWANA PIERWSZA REPLIKACJA (3.105, v0.1.119): zgodnosc pelna; uwagi (indeksowanie 0-based, liczba 1240) rozstrzygniete rachunkiem szefa. (ii) DeepSeek (przedstawil sie jako ChatGPT): NIEKWALIFIKOWANY (3.106, v0.1.120): liczby raportu sprzeczne z wydrukiem wlasnego skryptu wykonawcy w 4 bramkach (wzorzec raport nie z tego kodu); skrypt wierny, odtwarza Sekcje 25 (trzecia implementacja niezalezna), ale wykonanie po stronie wykonawcy nie nastapilo. (iii) Gemini: NIEKWALIFIKOWANY, WYCOFANY (3.107, v0.1.121): rachunek niewykonany, zero kodu (trzeci raz); errata wykonawcy o rozjezdzie konwencji AA.3 ODRZUCONA rachunkiem (wiersz A_bot odtwarza sie dokladnie w konwencji rejestru; wykonawca liczyl ewolucje wiersza zamiast dynamiki kolumnowej). (iv) Microsoft 365 Copilot (GPT-5 reasoning): KWALIFIKOWANA DRUGA REPLIKACJA (3.108, v0.1.122): zgodnosc pelna we wszystkich 8 konfiguracjach; errata wlasna E-1 wzorcowa (odrzucony przebieg diagnostyczny przed bramkami).
+
+6. KONTROLA SZEFA. Transkrypcje 1:1 i niezalezne uruchomienia kodu kazdego wykonawcy (kontrola_grok.py, kontrola_deepseek_skrypt.py, kontrola_gemini_konwencja.py, kontrola_copilot_skrypt.py); kontrola uzupeelniajaca o konstrukcji odmiennej (kontrola_vibe_copilot.py: R przez ewolucje bazy kanonicznej, residual wR = w dla 5040/5040, Aut PS-3 przy dwoch zestawach alfa): wszystkie liczby Sekcji 25 potwierdzone; kotwice zwiadu w(rev pi) = w(pi) 0/5040 i g = id 0/5040 potwierdzone; L5/L6 z losowym k 100/100. Erraty kontroli wlasne jawnie (E-V.7, E-V.8; przed uzyciem wynikow, skutek zero).
+
+7. REKOMENDACJA SZEFA. L-CYC-1 ZALICZONA: prerejestracja Z9 dotrzymana, rachunek glowny jednej reki, pula Z1 2/2 (Grok 4, Copilot), rozliczenia niewaznych rek zamkniete, kontrole szefa pelne. Prosba o werdykt kontrolny: (a) czy cykl uznac za domkniety wg cyklu TAU; (b) czy wyniki przyjac do STAN/GLOSSARY/INDEKS (decyzje strukturalne u wlasciciela; po werdykcie szef przygotuje projekty wpisow); (c) nota epistemiczna trwala: L-CYC-1 to dynamika modelowa E1a, liczniki empiryczne STAN bez zmian; bez wnioskow o obrotach w przestrzeni fizycznej ani o odbiorze z wnetrza poza rozroznialnoscia O1/O2.
+
+8. ZRODLA. Rejestr v0.1.122 @ 3e28cdd0: Sekcja 24 (24.0-24.6), Sekcja 25 (25.0-25.6), Zalacznik AA (AA.1-AA.6), dopiski 3.100-3.108; przekazowka Claude v2 (relay Leszka, 2026-12-05); raporty wykonawcow (relay Leszka, 2026-12-06).
+
+### Dopisek 3.109: WRZUTKA DO ASTERIONA O WERDYKT KONTROLNY L-CYC-1 (ZALACZNIK AB) WYPCHNIETA DO RELAYU (szef lab. Vibe, 2026-12-06)
+
+Wrzutka o werdykt kontrolny L-CYC-1 zbudowana wzorcem zalacznika C (M16a-R3 prime): samodzielna, zrodla jawnie (rejestr v0.1.122 @ 3e28cdd0, sekcje 24-25, zalacznik AA, dopiski 3.100-3.108), pelne brzmienie przekazywane relayem przez wlasciciela. Zakres werdyktu: domkniecie cyklu TAU L-CYC-1 (prerejestracja Z9, rachunek glowny, pula Z1 2/2: Grok 4 i Copilot, rozliczenia DeepSeek/Gemini zamkniete, kontrole szefa pelne) oraz przyjecie wynikow do STAN/GLOSSARY/INDEKS po werdykcie. Liczniki 1/8 i 0/8 bez zmian (nota epistemiczna trwala). Status: L-CYC-1 @ 🔍 do werdyktu Asteriona.
