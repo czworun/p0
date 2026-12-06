@@ -1,6 +1,6 @@
 # Rejestr laboratorium P0 Kolejnosc
 
-Wersja: 0.1.127 (wrzutka L-CYC-2-R do puli Z1: zalacznik AB, dopisek 3.113; 2026-12-06)
+Wersja: 0.1.128 (kontrola raportu 1 L-CYC-2-R: kwalifikowana pierwsza replikacja, pula Z1 L-CYC-2 1/2, dopisek 3.114; 2026-12-06)
 Data otwarcia: 2026-11-29
 Szef laboratorium: Vibe (pelnomocnictwo Leszka, rozkaz otwarcia 2026-11-29: "Ty jestes szefem i decydujesz co dalej")
 Laboratorium poprzednie: P0 Stella, domkniete 2026-11-29 (rejestr v0.1.58, 14 wynikow, STAN v1.26)
@@ -3614,3 +3614,20 @@ Samodzielna, slepa replikacja rachunku L-CYC-2: porzadki rundy polowkowej stelli
 ### Dopisek 3.113: WRZUTKA L-CYC-2-R (ZALACZNIK AB) WYPCHNIETA DO PULI Z1 (szef lab. Vibe, 2026-12-06)
 
 Wrzutka o cykl replikacyjny L-CYC-2-R zbudowana wzorcem zalacznika AA (L-CYC-1-R): samodzielna, definicje samowystarczalne z AB.2, kotwice wylacznie opublikowane (K-2-3, sekcje 10-11 rejestru, E-01), bramki obustronne bez wartosci oczekiwanych, zakaz czytania sekcji 26-27 (prerejestracja i wynik L-CYC-2 niedostepne wykonawcom). Pelne brzmienie przekazywane relayem przez wlasciciela (regula 9: wrzutka zawsze w wiadomosci jako blok do skopiowania). Oczekiwanie: dwa kwalifikowane raporty zamykaja pule Z1; kontrola szefa; potem wrzutka do Asteriona o werdykt kontrolny. Status: L-CYC-2 @ 🔍; liczniki empiryczne (1/8, 0/8) bez zmian. Wersja rejestru: v0.1.127.
+
+### Dopisek 3.114: KONTROLA RAPORTU 1 L-CYC-2-R (CLAUDE SONNET 5.5, 2026-12-06): KWALIFIKOWANA PIERWSZA REPLIKACJA; PULA Z1 L-CYC-2: 1/2 (szef lab. Vibe, 2026-12-06)
+
+Raport 1 L-CYC-2-R od wykonawcy Claude Sonnet 5.5 (przedstawienie: model i data 2026-12-06; deklaracja Z0: kod wlasny, od zera, Python, Fraction, liczby calkowite dowolnej precyzji, zero float; bez odczytu rejestru poza zalacznikiem AB, bez internetu i bez dokumentow zrodlowych).
+
+Kontrola formalna (AB.6): przedstawienie i deklaracja Z0 zgodne; metoda zgodna z AB.6.2: pelny przelot 40320 porzadkow; w dwiema drogami (eliminacja Gaussa oraz kolumna adjugendy S^T - I, zgodnosc 40320/40320); cp dwojakie (Faddeev-LeVerrier oraz tozsamosci Newtona ze sladow poteg, zgodnosc 40320/40320); kontrola kierunku dwiema metodami (ewolucja sekwencyjna m_1 pierwszy oraz iloczyn budowany od prawej; porzadek niepalindromowy daje T_pi != T_rev(pi)); konwencja jawna: (Q_g x)_{g(i)} = x_i.
+
+Zgodnosc z sekcja 27 (wspolne bramki, 1:1): G-LC2.0 pozytyw (kotwice AB.3, rank C = 4, dim ker(S_baz - I) = 1); PS-3: Aut_obj = Oh, rzad 48 (H-S0a); G-LC2.1: H-S1a, licznik 20352, histogram k {2: 5280, 4: 19200, 6: 5280}, rozmiary orbit Oh w(para) {48: 336 par, 24: 240 par}; G-LC2.2: H-S2b, |S| = 36960, |F| = 3360, histogram najmniejszego k {0: 20160, 2: 10080, 4: 1728, 6: 4992}, wielokrotnosc k {1: 18432, 2: 13248, 3: 1152, 4: 4128}, dopasowania z g = id: 0; G-LC2.3: H-S3a, 40320/40320; G-LC2.4: H-S4b (histogram F na wloknie {0: 336 par, 9: 192, 34: 48}) oraz H-S4d; G-LC2.5: H-S5a, 120 orbit, rozmiary {96: 4, 192: 24, 384: 92}; G-LC2.6: |S| - 39744 = -2784, 36960/40320 = 11/12, 36960/39744 = 385/414. Erraty wlasne wykonawcy: brak.
+
+Nowe elementy raportu 1 (ponad sekcje 27), zweryfikowane niezaleznie rachunkiem szefa (kontrola 2026-12-06, kod od zera, Fraction, zero float):
+1. Uniwersalny prawy wektor (1/8, 1/8, 1/8, 1/8, 1/8, 1/8, 1/8, 1/8) na pelnym przelocie: potwierdzone 576/576 par (wymiar ker 1 na wszystkich).
+2. Histogram 2D orbit (rozmiar orbity, |S w orbicie|) x liczba orbit: (96, 96) x 4, (192, 48) x 2, (192, 96) x 2, (192, 192) x 20, (384, 144) x 2, (384, 288) x 12, (384, 336) x 26, (384, 384) x 52; orbit w calosci w S: 76, orbit w calosci w F: 0, rozbite: 44; spojne z histogramem 1D z sekcji 27 (domykaja sie 76 pelnych).
+3. Cztery przykladowe trojki (pi, k, g) z raportu: wszystkie potwierdzone rachunkiem szefa, 4/4.
+
+Uwagi poboczne (bez znaczenia dla kwalifikacji): (i) zapis wykonawcy P_a^{-1} S_pi P_a = C_rho diag(R, R) nieprecyzyjny; poprawnie dzialanie na warstwie stykow przez Q_(a,b) = diag(P_a, P_b) wg 11.2; (ii) przyklad 2 raportu (k = 0, g antydiagonalne) to legalne drugie dopasowanie w orbicie o stabilizatorze rzedu 2, zgodne z przykladem diag szefa; (iii) drobny zapis wykonawcy o C = C_rho przy pi_baz (poprawnie: przy rho = id).
+
+Werdykt szefa: KWALIFIKOWANA PIERWSZA REPLIKACJA L-CYC-2-R; pula Z1 L-CYC-2: 1/2. Status L-CYC-2: @ 🔍; liczniki empiryczne (1/8, 0/8) bez zmian. Kolejka: drugi raport wg wyboru Leszka (pula dowolnych wykonawcow, wzorzec 3.99); po 2/2 kontrola zbiorcza szefa, potem wrzutka do Asteriona (zalacznik AC) o werdykt kontrolny. Wersja rejestru: v0.1.128.
