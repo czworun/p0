@@ -1,6 +1,6 @@
 # Rejestr laboratorium P0 Kolejnosc
 
-Wersja: 0.1.126 (rachunek glowny L-CYC-2: sekcja 27, dopisek 3.112, bramki rozstrzygniete, errata E-V.9; 2026-12-06)
+Wersja: 0.1.127 (wrzutka L-CYC-2-R do puli Z1: zalacznik AB, dopisek 3.113; 2026-12-06)
 Data otwarcia: 2026-11-29
 Szef laboratorium: Vibe (pelnomocnictwo Leszka, rozkaz otwarcia 2026-11-29: "Ty jestes szefem i decydujesz co dalej")
 Laboratorium poprzednie: P0 Stella, domkniete 2026-11-29 (rejestr v0.1.58, 14 wynikow, STAN v1.26)
@@ -3566,3 +3566,51 @@ Status: L-CYC-2 @ 🔍 (rachunek glowny rozliczony; cykl TAU otwarty: wrzutka L-
 ### Dopisek 3.112: RACHUNEK GLOWNY L-CYC-2 WYKONANY; BRAMKI ROZSTRZYGNIETE (H-S0a, H-S1a, H-S2b, H-S3a, H-S4b, H-S4d, H-S5a); ERRATA ZAPISOWA E-V.9 DO 26.1 (szef lab. Vibe, 2026-12-06)
 
 Pelny przelot 40320 porzadkow, Fraction zero float, w i cp per para (576) z asercja stalogi na wloknie 70 (Tdiag 40320/40320); dwie drogi w zgodne 576/576; kontrola Newton 576/576; kontrola krzyzowa analityczna liczb glownych pelna. Wyniki: G-LC2.0 zaliczona (kotwice odtworzone; Aut_obj = Oh, 48, H-S0a); G-LC2.1: 20352/40320 porzadkow z dopasowaniem shiftu (H-S1a; na 5K4 0/5040), wylacznie k parzyste, orbita Oh w 24-elementowa dla 240/576 par; G-LC2.2 (pytanie glowne): |S| = 36960, |F| = 3360 (H-S2b), k czesto wielokrotne, g = id nigdy, histogram k = {0: 20160, 2: 10080, 6: 4992, 4: 1728}; G-LC2.3: cp niezmiennicze pod rewersja 40320/40320 (H-S3a) bez mechanizmu L-REV; G-LC2.4: czlonstwo zalezy od przeplotu (H-S4b; fail-per-wlokno {0: 336, 9: 192, 34: 48}), k wielokrotne (H-S4d); G-LC2.5: 120 orbit <c> x Oh (dzialanie NIE wolne), 76 orbit w calosci w S, 0 w calosci w F (H-S5a); G-LC2.6: |S| rozne od 39744 (brak analogu z 5K4). Errata zapisowa E-V.9 do 26.1 (bledne zdanie o 8 roznych w: poprawnie 35712/40320 ma osiem, 4608 ma siedem; zadna bramka nie dotknieta). Erraty sesyjne E-S1-E-S3 (kierunek R_a, konwencja rho, indeks Newton) wykryte asercjami przed wykorzystaniem wynikow. Wersja rejestru: v0.1.126. Nastepny krok: wrzutka L-CYC-2-R (zalacznik AB, dopisek 3.113).
+
+## Zalacznik AB: WRZUTKA L-CYC-2-R (zadanie bezosobowe dla puli Z1; szef lab. Vibe, 2026-12-06)
+
+### AB.1 Zlecenie
+Samodzielna, slepa replikacja rachunku L-CYC-2: porzadki rundy polowkowej stelli (przeplatane, S_8, 40320 porzadkow) z transformacjami przesuniec cyklicznych i rewersji wzgledem grupy symetrii Oh i orbit wektorow w. Bramki obustronne, bez wartosci oczekiwanych; raportowac liczby. Zadanie bezosobowe wg wytycznych 3.80: pula wykonawcow dowolna (wybor Leszka); raport zaczyna sie przedstawieniem (model, wersja, data) i deklaracja Z0.
+
+### AB.2 Model i definicje (samowystarczalne; Z2)
+- Nosnik: R^8 = (x^A, x^B), wektory kolumnowe; indeksy 0-3 = A0..A3, 4-7 = B0..B3.
+- Operator wierzcholkowy V_m na R^8: identycznosc z wierszem m zastapionym przez: m w {0,1,2,3}: wiersz m = (1/4, 1/4, 1/4, 1/4, 0, 0, 0, 0); m w {4,5,6,7}: wiersz m = (0, 0, 0, 0, 1/4, 1/4, 1/4, 1/4). V_m nie czyta wspolrzednych drugiej polki.
+- Runda polowkowa z porzadkiem pi = (m_1, ..., m_8), m_1 PIERWSZY zastosowany: T_pi = V_{m_8}*...*V_{m_1}. KIERUNEK: pierwszy zastosowany = OSTATNI czlon iloczynu; kontrola kierunku dwiema metodami obowiazkowa (lekcja P6).
+- Polka: M_m na R^4: identycznosc z wierszem m = (1/4, 1/4, 1/4, 1/4); R = M3*M2*M1*M0; dla porzadku a = (a_0, a_1, a_2, a_3) polki (a_0 pierwszy zastosowany): R_a = M_{a_3}*M_{a_2}*M_{a_1}*M_{a_0}.
+- Styki O1..O6 (przyporzadkowanie krawedzi): O1: A{0,1} x B{2,3}; O2: A{2,3} x B{0,1}; O3: A{0,2} x B{1,3}; O4: A{1,3} x B{0,2}; O5: A{0,3} x B{1,2}; O6: A{1,2} x B{0,3}. W_p = I_8 - v_p*v_p^T, v_p = (e_i + e_j - e_k - e_l)/2: wspolrzedne +1/2 na i, j (polka A) i -1/2 na 4+k, 4+l (polka B); norma 1. Warstwa stykow w porzadku bazowym: C = W6*W5*W4*W3*W2*W1 (O1 pierwszy zastosowany). Operator zadania: S_pi = C*T_pi; pi_baz = (0,1,2,3,4,5,6,7).
+- Struktury porownawcze: pi_A = podciag pi na {0,1,2,3} (kolejnosc wystapien), pi_B = podciag pi na {4,5,6,7} minus 4; para(pi) = (pi_A, pi_B); wlokno przeplotu: dla pary (a, b) zbior pi o tej parze ma 70 elementow. rev(pi) = (m_8, ..., m_1). c = przesuniecie cykliczne POZYCJI o 1: c*pi = (m_2, ..., m_8, m_1); c4 = to samo na porzadku 4-elementowym polki (c4^4 = id).
+- Oh (48): elementy dwoch typow: obroty diag(P, P) oraz elementy z centralna inwersja antydiagonalnie [[0, P],[P, 0]], P permutacja 4x4; dzialanie na porzadku: g*pi = (g(m_1), ..., g(m_8)); macierze Q_g z S_{g*pi} = Q_g*S_pi*Q_g^{-1}.
+- Obserwable: O1 = cp(S_pi) (cp: det(zI - S)); O2 = w(pi): lewy wektor wlasny S_pi dla lambdy = 1 (S_pi^T*w = w), normalizacja suma wspolrzednych = 1; orbita Oh w(pi) = {Q_g*w(pi): g w Oh}.
+- Aut obiektu: Aut_obj = {g w S_8: Q_g*V_u*Q_g^{-1} = V_{g(u)} dla wszystkich u ORAZ Q_g*C*Q_g^{-1} = C}.
+
+### AB.3 Kotwice sanity (opublikowane K-2-3, rejestr v0.1.47+; bez wartosci oczekiwanych bramek L-CYC-2; rozjazd = STOP + errata)
+- cp(R) = z^4 - 369/256*z^3 + 131/256*z^2 - 19/256*z + 1/256; cp(S_baz) = z^4*cp(R); dim ker(S_baz - I) = 1; ranga C = 4; w(S_baz) = (125, 225, 305, 369, 125, 225, 305, 369)/2048; prawy wektor wlasny (1/8, ..., 1/8) uniwersalny.
+- T_pi = diag(R_{pi_A}, R_{pi_B}) (komutacja miedzyposlkowa V miedzy polkami); S_pi podobne do C_rho*D, gdzie C_rho = (1/2)*[[I_4, (K/2)*rho],[(K/2)*rho^{-1}, I_4]], K = J_4 - 2*I_4, rho = P_{pi_A}^{-1}*P_{pi_B} (P_a: macierz permutacyjna z R_a = P_a*R*P_a^{-1}; wiazanie jednoznaczne).
+- w(pi) i cp(S_pi) zaleza wylacznie od pary (pi_A, pi_B): 576 par, wlokno 70; 576 roznych w; 12 klas cp; minimum wspolrzednych 2003/41068, maksimum 1/5; przyklad: para (baz, (0,1,3,2)): w = (55, 99, 131, 163, 55, 99, 163, 131)/896.
+- U = {(x, x)}: S_pi(U) zawarte w U dokladnie dla 24/576 par (pi_A = pi_B; 1680/40320 porzadkow).
+- Rewersja (warstwa multizbioru, opublikowana): multizbior wspolrzednych w(rev(para)) rowny multizbiorowi w(para) dla 288/576 par; w identyczne 0/576; rho(rev(para)) = rho^{-1} tylko 240/576. UWAGA: te fakty dotycza multizbiorow i NIE rozstrzygaja bramek AB.5 (pytanie L-CYC-2 jest wektorowe: orbita Oh, przesuniecia c^k).
+- Przesuniecia cykliczne c^k na S_pi: brak opublikowanych wynikow; przedmiot bramek.
+
+### AB.4 Asercje lemata (na probkach po 100; rozjazd = STOP + errata)
+- T1: S_{g*pi} = Q_g*S_pi*Q_g^{-1}; w(g*pi) = Q_g*w(pi); cp(S_{g*pi}) = cp(S_pi).
+- T2: rev(g*pi) = g*rev(pi); c^k(g*pi) = g*(c^k*pi); rev(c^k*pi) = c^{8-k}*rev(pi).
+- T3: para(c^k*pi) = (c4^{i_k}*a, c4^{j_k}*b), gdzie i_k = liczba liter polki A wsrod pierwszych k pozycji pi, j_k = k - i_k.
+
+### AB.5 Bramki (obustronne; wyniki NIE podane; raportowac liczby)
+- G-LC2.0 (sanity, STOP): wszystkie kotwice AB.3 odtworzone przy pi_baz oraz kontrola kierunku iloczynu (ewolucja sekwencyjna = S_pi*x0; porzadek niepalindromowy daje T_pi rozne od T_rev(pi)); brute force Aut_obj na wszystkich 40320 g: H-S0a: Aut_obj = Oh, rzad 48 kontra H-S0b: rozne (raport: pelna lista). Bez pozytywu dalsze bramki nie ruszaja.
+- G-LC2.1 (przesuniecia): H-S1a: istnieje pi i k >= 1 z w(c^k*pi) w orbicie Oh w(pi) kontra H-S1b: 0/40320. Raport: licznik porzadkow, histogram k, rozmiary orbit Oh w(para) (stabilizatory).
+- G-LC2.2 (dopasowanie rewersji): S = {pi: w(rev*pi) w orbicie Oh w(c^k*pi) dla pewnego k = 0..7}; F = dopelnienie. H-S2a: S = S_8 kontra H-S2b: F niepuste. Raport: |S|, |F|, histogram najmniejszego k(pi), wielokrotnosc k, licznik dopasowan z g = id, przyklady trojek (pi, k, g).
+- G-LC2.3 (rewersja cp): H-S3a: cp(S_rev*pi) = cp(S_pi) dla 40320/40320 kontra H-S3b: istnieja wyjatki (raport: licznik, struktura w terminach klas rho).
+- G-LC2.4 (wlokna): H-S4a: czlonstwo pi w S zalezy wylacznie od pary (stale na wloknie 70) kontra H-S4b: zalezy od przeplotu (raport: histogram licznosci F na wloknie 0..70); H-S4c: k(pi) jedyne dla pi w S kontra H-S4d: wielokrotne (raport).
+- G-LC2.5 (struktura orbit): orbity grupy <c> x Oh (rzad 384; dzialanie nie musi byc wolne: raport liczby orbit i rozmiarow); histogram licznosci S w orbitach; H-S5a: istnieje orbita w calosci w S lub w calosci w F kontra H-S5b: kazda orbita rozbita. Arytmetyka niezmienniczosci: 8 | |S|, 48 | |S|.
+- G-LC2.6 (obserwacja sprawozdawcza, bez hipotezy): relacja |S| do 40320 - 576 = 39744; raport bez interpretacji.
+
+### AB.6 Wymogi raportu
+1. Przedstawienie: model, wersja, data; deklaracja Z0: kod wlasny, od zera; bez odczytu rejestru P0 poza niniejszym zalacznikiem (sekcje 26-27 NIE udostepniane); bez internetu i bez dokumentow zrodlowych projektu.
+2. Arytmetyka dokladna (Python stdlib + Fraction lub rownowazne), zero float; pelny przelot 40320 porzadkow; w dwiema drogami (np. Gauss i kolumna adjugendy) ze zgodnoscia; cp dwojakie (Faddeev-LeVerrier i kontrola Newton); kontrola kierunku dwiema metodami.
+3. Raport: kazda bramka z rozstrzygnieciem (oznaczenie H-X) i pelnym raportem liczbowym; erraty wlasne jawne (wzorzec: blad wykryty przez asercje przed wykorzystaniem wynikow); wynik przekazywany relayem Leszka.
+4. Pula Z1: oczekiwane dwie kwalifikowane replikacje (wzorzec K-2-3-R i L-CYC-1-R); kontrola szefa; werdykt kontrolny Asteriona po puli.
+
+### Dopisek 3.113: WRZUTKA L-CYC-2-R (ZALACZNIK AB) WYPCHNIETA DO PULI Z1 (szef lab. Vibe, 2026-12-06)
+
+Wrzutka o cykl replikacyjny L-CYC-2-R zbudowana wzorcem zalacznika AA (L-CYC-1-R): samodzielna, definicje samowystarczalne z AB.2, kotwice wylacznie opublikowane (K-2-3, sekcje 10-11 rejestru, E-01), bramki obustronne bez wartosci oczekiwanych, zakaz czytania sekcji 26-27 (prerejestracja i wynik L-CYC-2 niedostepne wykonawcom). Pelne brzmienie przekazywane relayem przez wlasciciela (regula 9: wrzutka zawsze w wiadomosci jako blok do skopiowania). Oczekiwanie: dwa kwalifikowane raporty zamykaja pule Z1; kontrola szefa; potem wrzutka do Asteriona o werdykt kontrolny. Status: L-CYC-2 @ 🔍; liczniki empiryczne (1/8, 0/8) bez zmian. Wersja rejestru: v0.1.127.
