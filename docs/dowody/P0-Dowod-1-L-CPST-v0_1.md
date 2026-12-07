@@ -1,8 +1,8 @@
 # Dowód 1 (L-CPST): rewersja zachowuje wielomian charakterystyczny
 
-Wersja: v0.1 (2026-12-07; errata redakcyjna tego samego dnia: pełne diakrytyki wg stylu plików warsztatu, treść matematyczna bez zmian)
+Wersja: v0.2 (2026-12-07: werdykt kontrolny Asteriona po live-audycie pliku: podtrzymanie ZALICZENIA w E1a, dodatkowa kontrola dokładna; errata D1.1 brzmienia kroku 4; poprzednie: v0.1 2026-12-07 z erratą redakcyjną diakrytyków, treść matematyczna bez zmian)
 Gałąź dowodowa P₀: pozycja 1 (nowa linia dokumentów docs/dowody; rozkaz Leszka Papiernika 2026-12-07)
-Status twierdzenia: ✅ (poziom E1a; pełny cykl protokołu: prerejestracja Z9, rachunek główny, pula Z1 2/2 z nadmiarem, kontrkontrola szefa, finalny werdykt kontrolny Asteriona 2026-12-06)
+Status twierdzenia: ✅ (poziom E1a; pełny cykl protokołu: prerejestracja Z9, rachunek główny, pula Z1 2/2 z nadmiarem, kontrkontrola szefa, finalny werdykt kontrolny Asteriona 2026-12-06; podtrzymany live-audycją pliku i dodatkową kontrolą dokładną Asteriona 2026-12-07)
 Podstawa (SSOT): rejestr laboratorium P0-Kolejność (docs/korzenie/P0-Kolejnosc-v0_1.md), sekcja 28 (definicje, tezy T1-T7, szkielet dowodu, kontrola szefa, granice), dopiski 3.118-3.127, załączniki AD/AE/AF; rejestr zamrożony na v0.1.139 (dop. 3.127: werdykt), nota zamrożenia v0.1.140 (dop. 3.128); STAN v1.42 (nota zamrożenia v1.43). Rejestr i STAN pozostają podstawą i historią; ta gałąź rozwija się bez ich powiększania.
 Konwencja znaków (Z2, jawna): polszczyzna z diakrytykami, zero em-dash (styl plików warsztatu: STAN, GLOSSARY, INDEKS, traktat), minus U+2212, indeksy górne i ¼ dopuszczalne; kotwice podawane wg wersji i dopiska rejestru.
 
@@ -20,7 +20,7 @@ Krok 2 (poziom porządku półki i most H, T4): iloczyn tożsamości po czynnika
 
 Krok 3 (kompresja, T1-T2): C jest rzutem rangi 4 (C = Fi·Psi z jawnymi odwzorowaniami Fi, Psi w 28.2); dla S_pair = C·diag(R_a, R_b) zachodzi cp(S_pair) = z⁴·cp(M(a,b)) przy M(a,b) = (H·R_a·H + R_b)/2 (faktoryzacja rangi C i tożsamość Sylvestera). Obserwable 8-wymiarowe redukują się do operatora 4-wymiarowego; cztery zera pochodzą z rangi C.
 
-Krok 4 (poziom ρ, T7): sprzężenie dokładne P_a⁻¹·Mbar(a,b)·P_a = N(ρ) przy ρ = P_a⁻¹·P_b i Mbar(a,b) = (R_a + R_b)/2; przy tym cp(M(a,b)) = cp(Mbar(a,b)), bo (M − Mbar)ᵀ·Z = 0: oba operatory mają ten sam operator sprzężony na ilorazie i wspólną wartość 1 na span(1). Rewersja porządku: ρ(rev) = P_w·ρ·P_w = w.ρ.w.
+Krok 4 (poziom ρ, T7): sprzężenie dokładne P_a⁻¹·Mbar(a,b)·P_a = N(ρ) przy ρ = P_a⁻¹·P_b i Mbar(a,b) = (R_a + R_b)/2; przy tym cp(M(a,b)) = cp(Mbar(a,b)), bo (M − Mbar)ᵀ·Z = 0: oba operatory indukują ten sam operator na ilorazie oraz mają wspólną wartość 1 na span(1). Rewersja porządku: ρ(rev) = P_w·ρ·P_w = w.ρ.w.
 
 Krok 5 (iloraz i podobieństwo, T5-T6): Z symetryczna, ranga 3, ker Z = span(1); N(ρ)·1 = 1, więc prosta stała 1 jest wspólną linią niezmienniczą. Na ilorazie Q = R⁴/span(1) forma indukowana przez Z (w rejestrze: Zbar) jest niezdegenerowana, a operatory obniżone spełniają [N(w.ρ.w)] = Zbar⁻¹·[N(ρ)]ᵀ·Zbar: rewersja jest sprzężeniem względem formy na ilorazie. Trzy wartości własne poza span(1) równe z podobieństwa ilorazowego, czwarta (= 1) wspólna: cp(N(w.ρ.w)) = cp(N(ρ)) bez transferu całego widma i bez rozbioru krotności; struktury Jordana i pełne widma nie są objęte twierdzeniem.
 
@@ -48,4 +48,14 @@ Pytanie badawcze (otwarte, niezależne): kiedy osobliwa forma dwuliniowa o jądr
 
 ## 6. Karta dowodowa
 
-Rejestr: sekcja 28 (28.1 definicje, 28.2 tezy T1-T7, 28.3 szkielet dowodu, 28.4 kontrola szefa, 28.5 status i granice); dopiski 3.118-3.127; załączniki AD (zadanie typu A), AE (zadanie typu B), AF (wrzutka werdyktowa); rejestr zamrożony: v0.1.140 (dop. 3.128: nota zamrożenia, rozkaz Leszka 2026-12-07). STAN: v1.42 (wpis L-CPST), nota zamrożenia v1.43. GLOSSARY: wiersz L-CPST, wiersz mechanizmu osobliwej formy i rewersji (W3), wiersz gałęzi dowodowej. INDEKS: odsyłacz do gałęzi dowodowej. Liczby kontrolne: 576/576, 40320/40320, włókna 70, 24 ρ / 12 cp.
+Rejestr: sekcja 28 (28.1 definicje, 28.2 tezy T1-T7, 28.3 szkielet dowodu, 28.4 kontrola szefa, 28.5 status i granice); dopiski 3.118-3.127; załączniki AD (zadanie typu A), AE (zadanie typu B), AF (wrzutka werdyktowa); rejestr zamrożony: v0.1.140 (dop. 3.128: nota zamrożenia, rozkaz Leszka 2026-12-07). STAN: v1.42 (wpis L-CPST), nota zamrożenia v1.43. GLOSSARY: wiersz L-CPST, wiersz mechanizmu osobliwej formy i rewersji (W3), wiersz gałęzi dowodowej. INDEKS: odsyłacz do gałęzi dowodowej. Werdykt kontrolny po live-audycie pliku: sekcja 7 niniejszego dokumentu (v0.2, 2026-12-07). Liczby kontrolne: 576/576, 40320/40320, włókna 70, 24 ρ / 12 cp.
+
+## 7. Werdykt kontrolny po live-audycie pliku (Asterion, 2026-12-07; naniesiony w v0.2)
+
+Kontroler przeczytał ten plik bezpośrednio w repozytorium (odczyt udany; w odróżnieniu od tury werdyktu rejestrowego z notą proweniencji o braku live-audytu, dop. 3.127) i wykonał dodatkową kontrolę rachunkową kluczowych elementów dowodu w arytmetyce dokładnej na ułamkach, bez przybliżeń zmiennoprzecinkowych: lemat czynnikowy 4/4; rewersja 24/24; konstrukcja C z sześciu jawnie podanych styków: dokładnie rzutnik rangi 4, zgodny z postacią blokową używaną w dowodzie (kompresja zweryfikowana konstrukcyjnie, nie tylko symbolicznie); relacja ilorazowa 24/24; równość wielomianów charakterystycznych par połówkowych 576/576. Werdykt: PODTRZYMANIE ZALICZENIA w zakresie E1a (algebra modelowa pary K₄ stelli octangula; bez walidacji empirycznej i bez uogólnienia na dowolne osobliwe formy). Nota proweniencji: kontrole zadeklarowane przez kontrolera w relayu (kod poza relayem); wszystkie liczby zgodne z kontrolami szefa i puli Z1 z cyklu rejestrowego (dop. 3.118-3.125), żadnej nowej rozbieżności.
+
+Uwagi kontrolera przyjęte:
+1. (Krok 3) Dokument odwołuje się do pełnych definicji Fi i Psi w sekcji 28.2 rejestru: przyjęte jako celowa architektura zwięzłego dowodu (rozkaz właściciela: dowód zwięzły z odsyłaczami do sekcji 28 i załącznika AF); zamrożenie rejestru stabilizuje kotwice. Granica jawna: dokument nie jest całkowicie samowystarczalny bez rejestru.
+2. (Krok 4) Errata D1.1: brzmienie „oba operatory mają ten sam operator sprzężony na ilorazie” zastąpione przez „oba operatory indukują ten sam operator na ilorazie” (precyzyjniejsze; nie sugeruje dodatkowej operacji sprzężenia). Nanesione w v0.2; poprzednie brzmienie utrzymane w historii wersji.
+
+Obserwacja metodologiczna kontrolera (zapisana sprawozdawczo, bez podnoszenia statusu i bez uogólnień): L-CPST nie jest tylko kolejnym potwierdzeniem niezmiennika; pokazuje konkretny sposób, w jaki utrata nieosobliwości formy nie musi oznaczać utraty informacji potrzebnej do zachowania wielomianu charakterystycznego: wspólna linia niezmiennicza pozwala przeprowadzić redukcję, a właściwa struktura ilorazu odzyskuje relację podobieństwa. Nie zamyka to ogólnego pytania o osobliwe formy (pytanie badawcze z dop. 3.119 pozostaje otwarte i niezależne); daje ścisły przykład mechanizmu, na którym można budować dalsze twierdzenia.
