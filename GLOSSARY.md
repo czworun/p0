@@ -13,7 +13,9 @@ Konwencja drzewa (tura 12): wiedza projektowa rośnie jak drzewo — korzenie �
 | miazga | cambium | laboratorium dowodu i metody — tam powstają nowe słoje |
 | szopa | shed | (odroczona) przyszła archiwizacja implementacji z metadanymi; „kod nie rośnie na drzewie" (Z3) |
 | czworun | primal frame | pierwotny układ współrzędnych z prac sprzed P₀: środek w P₀, osie ku wierzchołkom; od niego nazwa konta GitHub |
-| czworunica | dual frame | dual czworunu: osie ku środkom ścian (w czworościanie foremnym antyrównoległe do osi przeciwległych wierzchołków) |
+| czworunica | dual frame | dualna, przeciwnie skierowana i przeciwnie uporządkowana rama (c_3, c_2, c_1, c_0); definicja Asteriona 2026-12-13 przyjęta przez Leszka, kolejność osi jest częścią definicji obiektu; wektor do środka ściany f_i = −a_i/3 to szczególna realizacja geometryczna dualnej osi, nie definicja (realizacja środków ścian, skala 1/3, pozostaje jako odrębna rama uporządkowana); patrz docs/korzenie/P0-Metryka-v0_1.md |
+| czworun foremny | regular primal frame | niezdegenerowana, wycentrowana rama czterech wektorów w R³ o Gramie H = (r²/3)(4I−J); równoważnie: równe normy r² oraz wszystkie sześć iloczynów pozadiagonalnych −r²/3; równoważnie: S₄ działa na ramie przez O(3) z det(Q_σ) = sign(σ) 24/24; erraty E5/E6 gałęzi Metryka: równe normy i suma zero NIE wymuszają foremności (kontrprzykład kanoniczny: rama T = diag(1,2,3) na standardowej); patrz docs/korzenie/P0-Metryka-v0_1.md |
+| dwiklina | disphenoid frame | szersza klasa ram (termin Claude'a, gałąź Metryka): równe normy, suma zero, trzy pary równych iloczynów przeciwległych (x, y, z niezależne, x+y+z = −r²); czworun foremny = dwiklina z x = y = z = −r²/3; osie rozbiórów diagonalizują każdą dwiklinę (wartości 2(r²+x), 2(r²+y), 2(r²+z)), foremność = degeneracja; patrz docs/korzenie/P0-Metryka-v0_1.md |
 | tura | turn | jednostka pracy warsztatu (jedna sesja zespołu) |
 | errata | errata | format: dokument → § → jest → powinno być → uzasadnienie → status weryfikacji |
 | koncesja | concession | jawne przyznanie własnego błędu przy eracie (wzorzec kultury Z0) |
