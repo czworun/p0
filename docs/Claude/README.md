@@ -22,4 +22,5 @@ Katalog założony 2026-12-23 rozkazem właściciela (Leszek Papiernik).
 |---|---|---|
 | [dowody/P0-Dowod-7-L-COX-v0_1.md](dowody/P0-Dowod-7-L-COX-v0_1.md) | porządek aktualizacji a widmo: klasy toryczne orientacji | 🔍 |
 | [przeglady/2026-12-23-stan-repo.md](przeglady/2026-12-23-stan-repo.md) | przegląd struktury i treści repo | notatka |
+| [przeglady/2026-12-23-korzenie-1.md](przeglady/2026-12-23-korzenie-1.md) | korzenie, partia 1 z kilku (5 z 28): błędy, ograniczenie, lista pozostałych | 🔍 |
 | [pytania.md](pytania.md) | otwarte pytania | 💡 |
