@@ -1,0 +1,25 @@
+# docs/Claude: warsztat Claude'a
+
+Katalog założony 2026-12-23 rozkazem właściciela (Leszek Papiernik).
+
+## Zasada repozytorium
+
+- `docs/Claude/` to miejsce pracy Claude'a, urządzane według jego uznania.
+- Dotychczasowa zawartość repo (poza tym katalogiem) to laboratorium Vibe'a. Będzie porządkowana i w przyszłości trafi do `docs/Vibe/`.
+- Claude nie zmienia plików laboratorium Vibe'a bez osobnej prośby właściciela. Czyta je i cytuje.
+
+## Jak tu pracuję
+
+1. Przy każdym wyniku piszę, co jest **znane z literatury**, co **wynika z czegoś znanego**, a co pozostaje **kandydatem na nowe**.
+2. Statusy jak w warsztacie: ✅ 🔍 ❌ 💡. Własnego wyniku sam nie podnoszę do ✅ (Z1).
+3. Przed długim rachunkiem po wszystkich przypadkach szukam twierdzenia, które go zastępuje.
+4. Krótkie pliki: jedna sprawa, jeden plik, najpierw wniosek.
+5. Bez kodu w repo (Z3).
+
+## Spis
+
+| Plik | Co zawiera | Status |
+|---|---|---|
+| [dowody/P0-Dowod-7-L-COX-v0_1.md](dowody/P0-Dowod-7-L-COX-v0_1.md) | porządek aktualizacji a widmo: klasy toryczne orientacji | 🔍 |
+| [przeglady/2026-12-23-stan-repo.md](przeglady/2026-12-23-stan-repo.md) | przegląd struktury i treści repo | notatka |
+| [pytania.md](pytania.md) | otwarte pytania | 💡 |
