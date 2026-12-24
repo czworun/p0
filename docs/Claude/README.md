@@ -29,4 +29,5 @@ Katalog założony 2026-12-23 rozkazem właściciela (Leszek Papiernik).
 | [przeglady/2026-12-24-korzenie-5.md](przeglady/2026-12-24-korzenie-5.md) | korzenie, partia 5: tetralogia, Philosophy, Applications, Experiments | 🔍 |
 | [przeglady/2026-12-24-korzenie-6.md](przeglady/2026-12-24-korzenie-6.md) | korzenie, partia 6: Alchemy, AI, Estrada, przedmowa Dominika | 🔍 |
 | [przeglady/2026-12-24-korzenie-7.md](przeglady/2026-12-24-korzenie-7.md) | korzenie, partia 7: Stella; kolizja 5K₄, krótki dowód P2, 575 klas cp dla ikosaedru | 🔍 |
+| [przeglady/2026-12-24-korzenie-8.md](przeglady/2026-12-24-korzenie-8.md) | korzenie, partia 8 (ostatnia): Kolejnosc; błąd definicji w K-3-S1, wzór na wagi konsensusu, L-CPST w trzech krokach | 🔍 |
 | [pytania.md](pytania.md) | otwarte pytania | 💡 |
