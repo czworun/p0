@@ -31,4 +31,5 @@ Katalog założony 2026-12-23 rozkazem właściciela (Leszek Papiernik).
 | [przeglady/2026-12-24-korzenie-7.md](przeglady/2026-12-24-korzenie-7.md) | korzenie, partia 7: Stella; kolizja 5K₄, krótki dowód P2, 575 klas cp dla ikosaedru | 🔍 |
 | [przeglady/2026-12-24-korzenie-8.md](przeglady/2026-12-24-korzenie-8.md) | korzenie, partia 8 (ostatnia): Kolejnosc; błąd definicji w K-3-S1, wzór na wagi konsensusu, L-CPST w trzech krokach | 🔍 |
 | [errata/2026-12-24-K-3-S1.md](errata/2026-12-24-K-3-S1.md) | errata K-3-S1: luki oktaedryczne; naniesiona w STAN v1.45, GLOSSARY i INDEKS | 🔍 |
+| [zlecenia/2026-12-24-zadanie-fcc.md](zlecenia/2026-12-24-zadanie-fcc.md) | zlecenie ślepej replikacji K-3-S1 z poprawioną definicją; przewidywania w erracie §6 | 💡 |
 | [pytania.md](pytania.md) | otwarte pytania | 💡 |
