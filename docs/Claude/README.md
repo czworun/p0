@@ -26,4 +26,5 @@ Katalog założony 2026-12-23 rozkazem właściciela (Leszek Papiernik).
 | [przeglady/2026-12-24-korzenie-2.md](przeglady/2026-12-24-korzenie-2.md) | korzenie, partia 2: Net, Wave, Memory, Defect; dowód zastępczy W-L, wzór na j | 🔍 |
 | [przeglady/2026-12-24-korzenie-3.md](przeglady/2026-12-24-korzenie-3.md) | korzenie, partia 3: Flow, SERC, TETRA-20, Stalk; L_cyc zależy od orientacji | 🔍 |
 | [przeglady/2026-12-24-korzenie-4.md](przeglady/2026-12-24-korzenie-4.md) | korzenie, partia 4: K3-Piętra, Lattice, Metryka, Relacje | 🔍 |
+| [przeglady/2026-12-24-korzenie-5.md](przeglady/2026-12-24-korzenie-5.md) | korzenie, partia 5: tetralogia, Philosophy, Applications, Experiments | 🔍 |
 | [pytania.md](pytania.md) | otwarte pytania | 💡 |
