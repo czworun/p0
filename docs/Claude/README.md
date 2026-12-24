@@ -27,4 +27,5 @@ Katalog założony 2026-12-23 rozkazem właściciela (Leszek Papiernik).
 | [przeglady/2026-12-24-korzenie-3.md](przeglady/2026-12-24-korzenie-3.md) | korzenie, partia 3: Flow, SERC, TETRA-20, Stalk; L_cyc zależy od orientacji | 🔍 |
 | [przeglady/2026-12-24-korzenie-4.md](przeglady/2026-12-24-korzenie-4.md) | korzenie, partia 4: K3-Piętra, Lattice, Metryka, Relacje | 🔍 |
 | [przeglady/2026-12-24-korzenie-5.md](przeglady/2026-12-24-korzenie-5.md) | korzenie, partia 5: tetralogia, Philosophy, Applications, Experiments | 🔍 |
+| [przeglady/2026-12-24-korzenie-6.md](przeglady/2026-12-24-korzenie-6.md) | korzenie, partia 6: Alchemy, AI, Estrada, przedmowa Dominika | 🔍 |
 | [pytania.md](pytania.md) | otwarte pytania | 💡 |
