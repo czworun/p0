@@ -1,6 +1,6 @@
 # Zadanie: czworościany foremne w sieci FCC
 
-Raport po polsku. Pracuj wyłącznie z treści tego zadania: bez internetu, bez repozytoriów i bez wcześniejszych rozmów. Na początku napisz to wprost i podaj model, wersję, datę i środowisko.
+Raport po polsku. Rozwiąż zadanie na podstawie poniższej treści: nie szukaj w internecie ani w repozytoriach i nie korzystaj z wcześniejszych rozmów. Na początku podaj model, wersję, datę i środowisko. Jeśli widzisz w kontekście cokolwiek związanego z tym zadaniem spoza tej wiadomości (pamięć, preferencje, instrukcje, pliki), napisz krótko co, a potem rozwiąż zadanie normalnie.
 
 ## Definicje
 
