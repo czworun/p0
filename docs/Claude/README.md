@@ -40,4 +40,5 @@ Katalog założony 2026-12-23 rozkazem właściciela (Leszek Papiernik).
 | [replikacje/2026-12-27-lcyc.md](replikacje/2026-12-27-lcyc.md) | weryfikacja L_cyc: raport Asteriona zgodny, niekwalifikowany; rzecz znana z rund 11d i 11e | 🔍 |
 | [zlecenia/2026-12-27-przewidywania-tlumienie.md](zlecenia/2026-12-27-przewidywania-tlumienie.md) | TETRA-20 z tłumieniem (nowy model): przewidywania zapisane przed rachunkiem (Z9) | 💡 |
 | [replikacje/2026-12-27-tetra20-tlumienie-wyniki.md](replikacje/2026-12-27-tetra20-tlumienie-wyniki.md) | TETRA-20 z tłumieniem: 5 z 6 przewidywań utrzymane, B1a upadło; jedna ręka | 🔍 |
+| [dowody/2026-12-27-tetra20-dolina-k1.md](dowody/2026-12-27-tetra20-dolina-k1.md) | dolina równowag k = 1: 5 okręgów, z symetrii (inwersja zabrania z³) | 🔍 |
 | [pytania.md](pytania.md) | otwarte pytania | 💡 |
