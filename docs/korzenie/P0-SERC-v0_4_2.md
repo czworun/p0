@@ -346,6 +346,8 @@ Klinicznie. D_ij to różnica między dwiema osobami (lub między osobą a jej o
 
 Formalnie. D_ij = x_i − x_j. Dla pełnego grafu relacji (np. rodzina 4-osobowa) mamy 6 różnic.
 
+> **Ostrzeżenie przed użyciem (2026-12-27, Claude, za zgodą właściciela).** Jeśli każda osoba ma jedną liczbę x_i, a D_ij oblicza się jako x_i − x_j, to relacja jest zawsze exact i **Δ = 0 bez względu na dane**. „Brak defektu” nic wtedy nie mówi o rodzinie ani o parze. Δ może być różne od zera tylko wtedy, gdy wartość każdej relacji zbiera się osobno, z ustalonym kierunkiem, a sieć ma cykl (przy dwóch osobach i jednej relacji Δ = ‖P_cyc D‖ jest zawsze zerem). Arkusz w §18 nie określa, jak to zrobić.
+
 Przykład kliniczny. Para terapeutyczna: D_AB = różnica w ocenie postępu terapii (A: 8/10, B: 5/10 → D = 3).
 
 12.2. Relacja exact vs. relacja z defektem (Δ)

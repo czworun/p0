@@ -79,4 +79,4 @@ Sposób sprawdzenia: **R** rachunek, zlecenie dla dwóch wykonawców; **D** dow�
 | 3. Flow | A6, A8, potem A7 | dwa rachunki i jeden dowód |
 | 4. Wave, Net, Memory | A9–A11, B6, B7 | dotyka H-MEM-1 |
 
-C1 nie czeka na weryfikację: warto dopisać ostrzeżenie w SERC od razu (decyzja właściciela, bo to plik laboratorium Vibe'a).
+C1: ostrzeżenie dopisane w SERC §12.1 2026-12-27 za zgodą właściciela. Sam sposób zbierania danych (§18) nadal wymaga poprawki.
