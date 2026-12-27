@@ -20,8 +20,8 @@ Sposób sprawdzenia: **R** rachunek, zlecenie dla dwóch wykonawców; **D** dow�
 | A4 | Scalar §6.1 (S-CYCLE) | kontrprzykład: diamond, kolejność (0,1,3,2), widmo rzeczywiste | ✅ → ❌ | R | 1 |
 | A5 | Scalar §4.4.4 (S3b), §6.2 | obalone przez audyt Centroid v5.2, Scalar tego nie uwzględnia | ✅ → ❌ lub zawęzić | L | 1 |
 | A6 | Flow, Twierdzenie 4(a) | γ liniowe w sin θ przeczy tabeli z §5.5.1 | ✅ do cofnięcia w części (a) | R | 3 |
-| A7 | Flow §7.4–7.5 (T_a = Euler–Arnold) | pełny Euler–Arnold z tą metryką nie ma kanału B×B→A; T_a to on cały | zawęzić ✅ | D | 3 |
-| A8 | Flow §5.5.1 (i Defect §12G.4 dla A7) | Hom(V_cyc^⊗3, triv) = 0 jest fałszywe, wymiar 1 | poprawić wyjaśnienie | R | 3 |
+| A7 | Flow §7.4–7.5 (T_a = Euler–Arnold), Defect §12G.4 | pełny Euler–Arnold z tą metryką nie ma kanału B×B→A; T_a to on cały | zawęzić ✅ | D | 3 |
+| A8 | Flow §5.5.1 | Hom(V_cyc^⊗3, triv) = 0 jest fałszywe, wymiar 1 | poprawić wyjaśnienie | R | 3 |
 | A9 | Wave §4.3bis, lemat W-L | wynik się trzyma, dowód przez indukcję (Lematy A, C) jest błędny | ✅ zostaje po wymianie dowodu | D | 2 |
 | A10 | Memory §2.3bis, to samo w Net | R₄ jest bijekcją; liczba klas 1 tylko w ℝ⁴/⟨1⟩ | ✅ „brak orbity mocnej” → ❌; poprawić H-MEM-1 | R | 2 |
 | A11 | Net N9, Wave §6 | na V_ρ stabilizator ma rząd 48, z T rząd 8; na ℝ⁴ dokładnie S₄ | zależy od definicji δ, której nie znalazłem | L, R | 2, 5 |
