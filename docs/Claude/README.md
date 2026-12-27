@@ -34,4 +34,5 @@ Katalog założony 2026-12-23 rozkazem właściciela (Leszek Papiernik).
 | [errata/2026-12-27-lista-korzeni.md](errata/2026-12-27-lista-korzeni.md) | zbiorcza lista errat do korzeni i kolejność weryfikacji | 🔍 |
 | [zlecenia/2026-12-24-zadanie-fcc.md](zlecenia/2026-12-24-zadanie-fcc.md) | zlecenie ślepej replikacji K-3-S1 z poprawioną definicją; przewidywania w erracie §6; wykonane | ✅ |
 | [replikacje/2026-12-27-K-3-S1-fcc.md](replikacje/2026-12-27-K-3-S1-fcc.md) | replikacja K-3-S1: 2 z 2 kwalifikowanych (Grok, DeepSeek), trzy raporty niekwalifikowane | ✅ |
+| [zlecenia/2026-12-27-zadanie-lcyc.md](zlecenia/2026-12-27-zadanie-lcyc.md) | zlecenie ślepej weryfikacji: operator na cyklach ikosaedru i K4; [przewidywania](zlecenia/2026-12-27-przewidywania-lcyc.md) | 🔍 |
 | [pytania.md](pytania.md) | otwarte pytania | 💡 |
