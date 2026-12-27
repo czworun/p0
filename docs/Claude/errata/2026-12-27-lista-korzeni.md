@@ -15,6 +15,7 @@ Sposób sprawdzenia: **R** rachunek, zlecenie dla dwóch wykonawców; **D** dow�
 | nr | gdzie | co jest nie tak | skutek dla statusu | spr. | partia |
 |---|---|---|---|---|---|
 | A1 | TETRA-20 §9.4.7, Stalk §2, TAU | Teksty nie podają, że L_cyc zależy od orientacji. Sam fakt warsztat ustalił już w rundach 11d i 11e; P·L·P nie jest I_h-ekwiwariantny | liczby ważne tylko przy zamrożonej konwencji; dopisać zastrzeżenie; sprawdzić wnioski z symetrii | R | 3 |
+| A1a | TETRA-20 §9–§10 | zapisane równanie zachowuje energię, więc nie ma atraktorów; [notatka](../przeglady/2026-12-27-tetra20-10-4.md) | dotyczy odczytu „22 atraktorów”; najpierw sprawdzić kod | D | dodatek |
 | A2 | TAU §4.1–4.2 | L_cyc(K₄) = {4,4,6} tylko dla części orientacji (24 z 64) | τ_period = 0,500 to własność konwencji | R | 1 |
 | A3 | Lattice §1.1, §2.2 | „6 klas częstości” stoi na widmie z A1 | dopisać tę samą konwencję | L | 4 |
 | A4 | Scalar §6.1 (S-CYCLE) | kontrprzykład: diamond, kolejność (0,1,3,2), widmo rzeczywiste | ✅ → ❌ | R | 1 |
