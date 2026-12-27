@@ -18,3 +18,7 @@
 - Wtedy przedkładam właścicielowi: widmo K (L_cyc) nie jest własnością ikosaedru ani K4, lecz pary graf i orientacja. Dotknięte: TETRA-20 §9.4.7, Stalk §2, TAU §4.1–4.2, Lattice §1.1 i §2.2.
 - Obalenie: dowód lub zgodny rachunek dwóch wykonawców, że widmo nie zależy od orientacji. Wtedy wykreślam A1–A3.
 - Zmiana statusu należy do właściciela. H nie jest przez to automatycznie „właściwym” operatorem: to osobna decyzja.
+
+## Dopisek po pierwszym raporcie (2026-12-27)
+
+Zależność od orientacji dla ikosaedru ustalono już w rundach 11d i 11e; przewidywania nie były więc nowe. Uczestnicy tamtych rund (Claude, GPT/Asterion, Vibe, DeepSeek w sesjach z pamięcią) nie spełniają warunku ślepoty. Świeża sesja bez pamięci i repo może go spełnić. Z potwierdzenia nie wynika „widmo jest błędne”, tylko: należy do modelu z zadeklarowaną orientacją. Stan: [replikacje](../replikacje/2026-12-27-lcyc.md).

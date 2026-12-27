@@ -14,9 +14,9 @@ Sposób sprawdzenia: **R** rachunek, zlecenie dla dwóch wykonawców; **D** dow�
 
 | nr | gdzie | co jest nie tak | skutek dla statusu | spr. | partia |
 |---|---|---|---|---|---|
-| A1 | TETRA-20 §9.4.7, Stalk §2, TAU | L_cyc na ikosaedrze zależy od orientacji i nie jest I_h-ekwiwariantny. Warsztat częściowo to zna (runda 11d) | ✅ dla widma do zawieszenia; 22 atraktory (🔍) i τ_period do powtórzenia | R | 3 |
+| A1 | TETRA-20 §9.4.7, Stalk §2, TAU | Teksty nie podają, że L_cyc zależy od orientacji. Sam fakt warsztat ustalił już w rundach 11d i 11e; P·L·P nie jest I_h-ekwiwariantny | liczby ważne tylko przy zamrożonej konwencji; dopisać zastrzeżenie; sprawdzić wnioski z symetrii | R | 3 |
 | A2 | TAU §4.1–4.2 | L_cyc(K₄) = {4,4,6} tylko dla części orientacji (24 z 64) | τ_period = 0,500 to własność konwencji | R | 1 |
-| A3 | Lattice §1.1, §2.2 | „6 klas częstości” stoi na widmie z A1 | ✅ do zawieszenia | R | 4 |
+| A3 | Lattice §1.1, §2.2 | „6 klas częstości” stoi na widmie z A1 | dopisać tę samą konwencję | L | 4 |
 | A4 | Scalar §6.1 (S-CYCLE) | kontrprzykład: diamond, kolejność (0,1,3,2), widmo rzeczywiste | ✅ → ❌ | R | 1 |
 | A5 | Scalar §4.4.4 (S3b), §6.2 | obalone przez audyt Centroid v5.2, Scalar tego nie uwzględnia | ✅ → ❌ lub zawęzić | L | 1 |
 | A6 | Flow, Twierdzenie 4(a) | γ liniowe w sin θ przeczy tabeli z §5.5.1 | ✅ do cofnięcia w części (a) | R | 3 |
