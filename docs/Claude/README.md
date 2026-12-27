@@ -38,4 +38,5 @@ Katalog założony 2026-12-23 rozkazem właściciela (Leszek Papiernik).
 | [replikacje/2026-12-27-K-3-S1-fcc.md](replikacje/2026-12-27-K-3-S1-fcc.md) | replikacja K-3-S1: 2 z 2 kwalifikowanych (Grok, DeepSeek), trzy raporty niekwalifikowane | ✅ |
 | [zlecenia/2026-12-27-zadanie-lcyc.md](zlecenia/2026-12-27-zadanie-lcyc.md) | zlecenie ślepej weryfikacji: operator na cyklach ikosaedru i K4; [przewidywania](zlecenia/2026-12-27-przewidywania-lcyc.md) | 🔍 |
 | [replikacje/2026-12-27-lcyc.md](replikacje/2026-12-27-lcyc.md) | weryfikacja L_cyc: raport Asteriona zgodny, niekwalifikowany; rzecz znana z rund 11d i 11e | 🔍 |
+| [zlecenia/2026-12-27-przewidywania-tlumienie.md](zlecenia/2026-12-27-przewidywania-tlumienie.md) | TETRA-20 z tłumieniem (nowy model): przewidywania zapisane przed rachunkiem (Z9) | 💡 |
 | [pytania.md](pytania.md) | otwarte pytania | 💡 |
