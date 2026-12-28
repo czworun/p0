@@ -42,4 +42,5 @@ Katalog założony 2026-12-23 rozkazem właściciela (Leszek Papiernik).
 | [replikacje/2026-12-27-tetra20-tlumienie-wyniki.md](replikacje/2026-12-27-tetra20-tlumienie-wyniki.md) | TETRA-20 z tłumieniem: 5 z 6 przewidywań utrzymane, B1a upadło; jedna ręka | 🔍 |
 | [dowody/2026-12-27-tetra20-dolina-k1.md](dowody/2026-12-27-tetra20-dolina-k1.md) | dolina równowag k = 1: 5 okręgów, z symetrii (inwersja zabrania z³) | 🔍 |
 | [zlecenia/2026-12-27-zadanie-rundy.md](zlecenia/2026-12-27-zadanie-rundy.md) | zlecenie ślepej weryfikacji: rundy uśredniania (Scalar); przewidywania poza repo do czasu raportów, SHA-256 `f90396887b8d0abfe57c511a385bd57ac09cca825f913633623bf58d9c451859` | 🔍 |
+| [sieci/2026-12-28-siec-dwoch-sieci.md](sieci/2026-12-28-siec-dwoch-sieci.md) | dwie przenikające się sieci i stelle: symulacje, przewidywania z porażkami, pułapki, następne kroki | 🔍 |
 | [pytania.md](pytania.md) | otwarte pytania | 💡 |
